@@ -138,72 +138,26 @@ public class UI_InventorySlot : MonoBehaviour, IPointerEnterHandler, IPointerExi
         }
     }
 
-    // ===== HOVER TOOLTIP (DI CHUỘT) =====
-    public void OnPointerEnter(PointerEventData eventData)
-    {
-        if (slotData != null && !slotData.IsEmpty())
-        {
-            // Tô sáng
-            if (background != null)
-            {
-                background.color = highlightColor;
-            }
-
-            // Hiển thị tooltip
-            ShowTooltip(slotData.Item);
-        }
-    }
-
+    // ===== HOVER — không dùng trên mobile, chỉ giữ interface =====
+    public void OnPointerEnter(PointerEventData eventData) { }
     public void OnPointerExit(PointerEventData eventData)
     {
-        // Bỏ tô sáng (chỉ khi không phải là ô đang được chọn)
+        // Reset highlight khi rời ô (nếu không phải slot đang chọn)
         if (background != null && SelectedSlot != this)
-        {
-            if (slotData != null && !slotData.IsEmpty())
-            {
-                background.color = filledColor;
-            }
-            else
-            {
-                background.color = emptyColor;
-            }
-        }
-
-        // Ẩn tooltip
-        HideTooltip();
+            background.color = (slotData != null && !slotData.IsEmpty()) ? filledColor : emptyColor;
     }
 
-    private void ShowTooltip(ItemData item)
-    {
-        // TODO: Triển khai hệ thống tooltip
-        // Tạm thời chỉ debug log
-        Debug.Log($"Tooltip: {item.itemName} (ID: {item.id})");
-    }
-
-    private void HideTooltip()
-    {
-        // TODO: Ẩn UI tooltip
-    }
-
-    // ===== CLICK ĐỂ DÙNG / TRANG BỊ / CHỌN =====
+    // ===== TAP ĐỂ XEM THÔNG TIN (MOBILE) =====
     public void OnPointerClick(PointerEventData eventData)
     {
         if (slotData == null || slotData.IsEmpty()) return;
 
-        // Chuột phải: Dùng ngay lập tức (dành cho PC)
-        if (eventData.button == PointerEventData.InputButton.Right)
-        {
-            if (InventoryManager.Instance != null)
-            {
-                InventoryManager.Instance.UseItem(slotIndex);
-                Deselect(); // Dùng xong thì bỏ chọn
-            }
-        }
-        // Chuột trái (Tab trên Mobile): Chọn item
-        else if (eventData.button == PointerEventData.InputButton.Left)
-        {
-            SelectThisSlot();
-        }
+        // Tap vào ô có item → chọn slot và hiện thông tin ngay lập tức
+        SelectThisSlot();
+        if (UI_ItemInfoPanel.Instance != null)
+            UI_ItemInfoPanel.Instance.Show(slotData.Item);
+        else
+            Debug.LogWarning("[UI_InventorySlot] UI_ItemInfoPanel.Instance là null! Hãy thêm script UI_ItemInfoPanel vào scene.");
     }
 
     private void SelectThisSlot()

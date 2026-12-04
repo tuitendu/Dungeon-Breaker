@@ -1,0 +1,40 @@
+﻿SkillTree Batch 1 | In-Game Canvas Nested Prefab QA
+Source Canvas: Assets/Prefabs/TuitenDu/Canvas/Canvas.prefab
+PASS Nested Branch 0 -> Branch_Warrior_32x32
+PASS Nested Branch 1 -> Branch_Luck_32x32
+PASS Nested Branch 2 -> Branch_Defense_32x32
+PASS Nested Branch 3 -> Branch_Mystic_32x32
+PASS NodeUI_war_t1_cobap | status frame=Node_Locked_64x64
+PASS NodeUI_war_t1_luyenkiem | status frame=Node_Locked_64x64
+PASS NodeUI_war_t1_nhanchien | status frame=Node_Locked_64x64
+PASS NodeUI_war_t2_chimangsau | status frame=Node_Locked_64x64
+PASS NodeUI_war_t2_luoisacben | status frame=Node_Locked_64x64
+PASS NodeUI_war_t2_thoibay | status frame=Node_Locked_64x64
+PASS NodeUI_war_t3_bannangchien | status frame=Node_Locked_64x64
+PASS NodeUI_war_t3_tuyetkyst | status frame=Node_Locked_64x64
+PASS NodeUI_luck_t1_conmatloi | status frame=Node_Locked_64x64
+PASS NodeUI_luck_t1_nhatexp | status frame=Node_Locked_64x64
+PASS NodeUI_luck_t1_nhatvang | status frame=Node_Locked_64x64
+PASS NodeUI_luck_t2_hochoinhanh | status frame=Node_Locked_64x64
+PASS NodeUI_luck_t2_tayvang | status frame=Node_Locked_64x64
+PASS NodeUI_luck_t2_vanhoi | status frame=Node_Locked_64x64
+PASS NodeUI_luck_t3_haoquangmayman | status frame=Node_Locked_64x64
+PASS NodeUI_luck_t3_phuquy | status frame=Node_Locked_64x64
+PASS NodeUI_luck_t3_thientai | status frame=Node_Locked_64x64
+PASS NodeUI_def_t1_giapday | status frame=Node_Locked_64x64
+PASS NodeUI_def_t1_giapphep | status frame=Node_Locked_64x64
+PASS NodeUI_def_t1_thechat | status frame=Node_Locked_64x64
+PASS NodeUI_def_t2_daday | status frame=Node_Locked_64x64
+PASS NodeUI_def_t2_hoiphuc | status frame=Node_Locked_64x64
+PASS NodeUI_def_t2_ychisat | status frame=Node_Locked_64x64
+PASS NodeUI_def_t3_battu | status frame=Node_Locked_64x64
+PASS NodeUI_def_t3_thanhdong | status frame=Node_Locked_64x64
+PASS NodeUI_mystic_t1_linhhonpet | status frame=Node_Locked_64x64
+PASS NodeUI_mystic_t1_phepthuat | status frame=Node_Locked_64x64
+PASS NodeUI_mystic_t1_tritue | status frame=Node_Locked_64x64
+PASS NodeUI_mystic_t2_dongchaymana | status frame=Node_Locked_64x64
+PASS NodeUI_mystic_t2_ketnoilinhhon | status frame=Node_Locked_64x64
+PASS NodeUI_mystic_t2_phepthuatsau | status frame=Node_Locked_64x64
+PASS NodeUI_mystic_t3_incubatorslot | status frame=Node_Locked_64x64
+PASS NodeUI_mystic_t3_thanphap | status frame=Node_Locked_64x64
+SUMMARY: 0 ERRORS; 33 nodes in in-game Canvas nested UI_ProfilePanel

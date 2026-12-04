@@ -1,33 +1,65 @@
-﻿using UnityEngine;
+using RPG.UI.Profile;
+using UnityEngine;
+using UnityEngine.UI;
 
-public class NewMonoBehaviourScript : MonoBehaviour
+namespace RPG.UI.Avatar
 {
-    public GameObject characterPanel;
-
-    // Hàm MỞ bảng
-    public void OpenCharacterPanel()
+    public class UIProfileManager : MonoBehaviour
     {
-        characterPanel.SetActive(true);
-        Time.timeScale = 0f; //  Đóng băng thời gian
-    }
+        [Header("Target UI Profile Panel")]
+        [SerializeField] private UIProfilePanel profilePanel;
 
-    // Hàm ĐÓNG bảng
-    public void CloseCharacterPanel()
-    {
-        characterPanel.SetActive(false);
-        Time.timeScale = 1f; //  Cho game chạy lại bình thường
-    }
+        [Header("Optional Avatar Button")]
+        [SerializeField] private Button avatarButton;
 
-    public void TogglePanel()
-    {
-        bool isActive = characterPanel.activeSelf;
-        if (isActive)
+        private void Awake()
         {
-            CloseCharacterPanel();
+            if (avatarButton != null)
+            {
+                avatarButton.onClick.AddListener(TogglePanel);
+            }
         }
-        else
+
+        private void Start()
         {
-            OpenCharacterPanel();
+            // Mặc định ẩn Profile Panel khi bắt đầu game
+            if (profilePanel != null && profilePanel.IsOpen)
+            {
+                profilePanel.ClosePanel();
+            }
+        }
+
+        private void Update()
+        {
+            // Phím tắt P hoặc C để bật/tắt Profile UI kể cả khi GameObject ProfilePanel đang ẩn
+            if (Input.GetKeyDown(KeyCode.P) || Input.GetKeyDown(KeyCode.C))
+            {
+                TogglePanel();
+            }
+        }
+
+        public void OpenCharacterPanel()
+        {
+            if (profilePanel != null)
+            {
+                profilePanel.OpenPanel();
+            }
+        }
+
+        public void CloseCharacterPanel()
+        {
+            if (profilePanel != null)
+            {
+                profilePanel.ClosePanel();
+            }
+        }
+
+        public void TogglePanel()
+        {
+            if (profilePanel != null)
+            {
+                profilePanel.TogglePanel();
+            }
         }
     }
 }

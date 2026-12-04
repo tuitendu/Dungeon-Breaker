@@ -95,7 +95,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 833178571
-  m_SortingLayer: 7
+  m_SortingLayer: 8
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -7485633878342858484, guid: ce6429c0269a68f4ba18ec599a922209, type: 3}
@@ -291,6 +291,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyStats
   baseStats: {fileID: 11400000, guid: fb723cf0445663e429338e8d70223370, type: 2}
   currentHP: 0
+  enemyID: Slime
   expReward: 5
   deathDelay: 0.8
 --- !u!114 &6270269562952035636

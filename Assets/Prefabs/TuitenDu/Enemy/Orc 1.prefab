@@ -290,7 +290,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 833178571
-  m_SortingLayer: 7
+  m_SortingLayer: 5
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -8161338336648986499, guid: aa1120f9b27657d4ab64aea47ec0f991, type: 3}
@@ -484,8 +484,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8f1b33bf8f34f4e4aa33f0857da07378, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyStats
-  baseStats: {fileID: 11400000, guid: 3522a6e5c0b90d94ab120f852c08ebb5, type: 2}
+  baseStats: {fileID: 11400000, guid: d470c639966015343a719f4c006c1fe9, type: 2}
   currentHP: 0
+  enemyID: Orc
   expReward: 5
   deathDelay: 0.8
 --- !u!114 &1077697387497732755
@@ -557,6 +558,7 @@ MonoBehaviour:
   aggroRange: 10
   leashRange: 12
   waitTimeAtPoint: 2
+  repathInterval: 0.5
 --- !u!114 &199541983837109607
 MonoBehaviour:
   m_ObjectHideFlags: 0

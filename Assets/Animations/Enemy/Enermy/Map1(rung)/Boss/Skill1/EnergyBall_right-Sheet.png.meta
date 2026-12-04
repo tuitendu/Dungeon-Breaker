@@ -1,0 +1,572 @@
+fileFormatVersion: 2
+guid: 01b138dfc086d38429f80f77df449a30
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4729673209085414826
+    second: EnergyBall_right-Sheet_0
+  - first:
+      213: 5284217359119611924
+    second: EnergyBall_right-Sheet_1
+  - first:
+      213: -1123916060323130275
+    second: EnergyBall_right-Sheet_2
+  - first:
+      213: 3405782398719247616
+    second: EnergyBall_right-Sheet_3
+  - first:
+      213: -5856629933061131662
+    second: EnergyBall_right-Sheet_4
+  - first:
+      213: 8529314462027593617
+    second: EnergyBall_right-Sheet_5
+  - first:
+      213: -1737124286019947499
+    second: EnergyBall_right-Sheet_6
+  - first:
+      213: 2633669979198554295
+    second: EnergyBall_right-Sheet_7
+  - first:
+      213: -4855754971294390929
+    second: EnergyBall_right-Sheet_8
+  - first:
+      213: 3953833124895483523
+    second: EnergyBall_right-Sheet_9
+  - first:
+      213: 2917190072295318752
+    second: EnergyBall_right-Sheet_10
+  - first:
+      213: -7426356981252474705
+    second: EnergyBall_right-Sheet_11
+  - first:
+      213: 7366435025116642592
+    second: EnergyBall_right-Sheet_12
+  - first:
+      213: 7546609098790385007
+    second: EnergyBall_right-Sheet_13
+  - first:
+      213: 5218031752386384360
+    second: EnergyBall_right-Sheet_14
+  - first:
+      213: 3795112479734446886
+    second: EnergyBall_right-Sheet_15
+  - first:
+      213: -2925968673613891415
+    second: EnergyBall_right-Sheet_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EnergyBall_right-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 53
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65238c47643dc5eb0800000000000000
+      internalID: -4729673209085414826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnergyBall_right-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 71
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 418f64ee0bf455940800000000000000
+      internalID: 5284217359119611924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnergyBall_right-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 54
+        width: 45
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5455134c4c0760f0800000000000000
+      internalID: -1123916060323130275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnergyBall_right-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 57
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00540f90c05c34f20800000000000000
+      internalID: 3405782398719247616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnergyBall_right-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 64
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 272b8fa0b1219bea0800000000000000
+      internalID: -5856629933061131662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnergyBall_right-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 53
+        width: 39
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 197b1ce10563e5670800000000000000
+      internalID: 8529314462027593617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnergyBall_right-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 55
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 514b3116aae74e7e0800000000000000
+      internalID: -1737124286019947499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnergyBall_right-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 54
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b08dbd64ecac8420800000000000000
+      internalID: 2633669979198554295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnergyBall_right-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 55
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6529ab9494ec9cb0800000000000000
+      internalID: -4855754971294390929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnergyBall_right-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 56
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 386619e5746ded630800000000000000
+      internalID: 3953833124895483523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnergyBall_right-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 55
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e465713ae0fb7820800000000000000
+      internalID: 2917190072295318752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnergyBall_right-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 52
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa8343d0ca740f890800000000000000
+      internalID: -7426356981252474705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnergyBall_right-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 42
+        width: 64
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02db21550a5da3660800000000000000
+      internalID: 7366435025116642592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnergyBall_right-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 64
+        width: 17
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f65b120edf0fab860800000000000000
+      internalID: 7546609098790385007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnergyBall_right-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 55
+        width: 24
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e113b38b3c2a6840800000000000000
+      internalID: 5218031752386384360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnergyBall_right-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 46
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b393561b2faa430800000000000000
+      internalID: 3795112479734446886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnergyBall_right-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 54
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a8b2596efed467d0800000000000000
+      internalID: -2925968673613891415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      EnergyBall_right-Sheet_0: -4729673209085414826
+      EnergyBall_right-Sheet_1: 5284217359119611924
+      EnergyBall_right-Sheet_10: 2917190072295318752
+      EnergyBall_right-Sheet_11: -7426356981252474705
+      EnergyBall_right-Sheet_12: 7366435025116642592
+      EnergyBall_right-Sheet_13: 7546609098790385007
+      EnergyBall_right-Sheet_14: 5218031752386384360
+      EnergyBall_right-Sheet_15: 3795112479734446886
+      EnergyBall_right-Sheet_16: -2925968673613891415
+      EnergyBall_right-Sheet_2: -1123916060323130275
+      EnergyBall_right-Sheet_3: 3405782398719247616
+      EnergyBall_right-Sheet_4: -5856629933061131662
+      EnergyBall_right-Sheet_5: 8529314462027593617
+      EnergyBall_right-Sheet_6: -1737124286019947499
+      EnergyBall_right-Sheet_7: 2633669979198554295
+      EnergyBall_right-Sheet_8: -4855754971294390929
+      EnergyBall_right-Sheet_9: 3953833124895483523
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

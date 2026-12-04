@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67bb69559334c4c44ace75a02f9ec931, type: 3}
+  m_Name: SO_SkillNode_Luck_T2_TayVang
+  m_EditorClassIdentifier: Assembly-CSharp::RPG.SkillTree.SkillTreeNodeData
+  nodeId: luck_t2_tayvang
+  nodeName: "TAY V\u00c0NG"
+  description: "T\u0103ng 5% l\u01b0\u1ee3ng v\u00e0ng nh\u1eadn \u0111\u01b0\u1ee3c t\u1eeb m\u1ecdi ngu\u1ed3n."
+  icon: {fileID: 0}
+  branch: 1
+  tier: 2
+  maxLevel: 5
+  baseCostGold: 600
+  isPassive: 0
+  passiveCostGold: 5000
+  prerequisites:
+  - {fileID: 11400000, guid: 5f6510cf73cd50a4484ddb2cfe1112c6, type: 2}
+  flatHp: 0
+  flatMp: 0
+  flatAtk: 0
+  flatMatk: 0
+  flatDef: 0
+  flatMdef: 0
+  flatGold: 0
+  flatExp: 0
+  percentHp: 0
+  percentMp: 0
+  percentAtk: 0
+  percentMatk: 0
+  percentDef: 0
+  percentMdef: 0
+  percentGold: 0.05
+  percentExp: 0
+  critRate: 0
+  critDamage: 0
+  knockbackChance: 0
+  hpRegen: 0
+  commonDropRate: 0
+  rareDropRate: 0
+  doubleGoldChance: 0
+  damageReduction: 0
+  lowHpDefBonus: 0
+  petBonusEffect: 0
+  incubatorTimeReduction: 0

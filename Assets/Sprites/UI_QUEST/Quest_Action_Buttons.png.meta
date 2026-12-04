@@ -1,0 +1,520 @@
+fileFormatVersion: 2
+guid: d60140a3f283a65479e751c5ceb2dbc1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1695236325481734485
+    second: Quest_Action_Buttons_0
+  - first:
+      213: 2433712142164375492
+    second: Quest_Action_Buttons_1
+  - first:
+      213: 8945529457129517332
+    second: Quest_Action_Buttons_2
+  - first:
+      213: -6447979484555883066
+    second: Quest_Action_Buttons_3
+  - first:
+      213: -4842382667046013240
+    second: Quest_Action_Buttons_4
+  - first:
+      213: 8000856046592467392
+    second: Quest_Action_Buttons_5
+  - first:
+      213: -1993727746237318770
+    second: Quest_Action_Buttons_6
+  - first:
+      213: 3744399121776171336
+    second: Quest_Action_Buttons_7
+  - first:
+      213: 8969538429560693012
+    second: Quest_Action_Buttons_8
+  - first:
+      213: -3703111982549595395
+    second: Quest_Action_Buttons_9
+  - first:
+      213: 3055890426193508284
+    second: Quest_Action_Buttons_10
+  - first:
+      213: 3873850229513240650
+    second: Quest_Action_Buttons_11
+  - first:
+      213: 7487624081929012438
+    second: Quest_Action_Buttons_12
+  - first:
+      213: 4653741663058234395
+    second: Quest_Action_Buttons_13
+  - first:
+      213: 993783101884915179
+    second: Quest_Action_Buttons_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Quest_Action_Buttons_0
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 807
+        width: 443
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae92513b8f4978e0800000000000000
+      internalID: -1695236325481734485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quest_Action_Buttons_1
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 766
+        width: 208
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c733478c4846c120800000000000000
+      internalID: 2433712142164375492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quest_Action_Buttons_2
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 766
+        width: 197
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4117ff355a7e42c70800000000000000
+      internalID: 8945529457129517332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quest_Action_Buttons_3
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 613
+        width: 443
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cd4a0852dc2486a0800000000000000
+      internalID: -6447979484555883066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quest_Action_Buttons_4
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 531
+        width: 208
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c6b630de966cccb0800000000000000
+      internalID: -4842382667046013240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quest_Action_Buttons_5
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 531
+        width: 197
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c12e2c1f20c80f60800000000000000
+      internalID: 8000856046592467392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quest_Action_Buttons_6
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 377
+        width: 361
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e893fa29d2bd454e0800000000000000
+      internalID: -1993727746237318770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quest_Action_Buttons_7
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 377
+        width: 187
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 849d0ce9927c6f330800000000000000
+      internalID: 3744399121776171336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quest_Action_Buttons_8
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 367
+        width: 300
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4112e25dda33a7c70800000000000000
+      internalID: 8969538429560693012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quest_Action_Buttons_9
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 224
+        width: 321
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa83a49547eb9cc0800000000000000
+      internalID: -3703111982549595395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quest_Action_Buttons_10
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 224
+        width: 187
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb7f7cdd624b86a20800000000000000
+      internalID: 3055890426193508284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quest_Action_Buttons_11
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 189
+        width: 341
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a40c33b524ea2c530800000000000000
+      internalID: 3873850229513240650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quest_Action_Buttons_12
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 60
+        width: 320
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d40a0f6e6269e760800000000000000
+      internalID: 7487624081929012438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quest_Action_Buttons_13
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 60
+        width: 208
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c850fc269659040800000000000000
+      internalID: 4653741663058234395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Quest_Action_Buttons_14
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 60
+        width: 290
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bedd2a34770aacd00800000000000000
+      internalID: 993783101884915179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Quest_Action_Buttons_0: -1695236325481734485
+      Quest_Action_Buttons_1: 2433712142164375492
+      Quest_Action_Buttons_10: 3055890426193508284
+      Quest_Action_Buttons_11: 3873850229513240650
+      Quest_Action_Buttons_12: 7487624081929012438
+      Quest_Action_Buttons_13: 4653741663058234395
+      Quest_Action_Buttons_14: 993783101884915179
+      Quest_Action_Buttons_2: 8945529457129517332
+      Quest_Action_Buttons_3: -6447979484555883066
+      Quest_Action_Buttons_4: -4842382667046013240
+      Quest_Action_Buttons_5: 8000856046592467392
+      Quest_Action_Buttons_6: -1993727746237318770
+      Quest_Action_Buttons_7: 3744399121776171336
+      Quest_Action_Buttons_8: 8969538429560693012
+      Quest_Action_Buttons_9: -3703111982549595395
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

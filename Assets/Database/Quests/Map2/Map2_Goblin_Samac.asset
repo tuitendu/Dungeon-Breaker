@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a1acc81d6b6dc447acf6cc13abd31b5, type: 3}
+  m_Name: Map2_Goblin_Samac
+  m_EditorClassIdentifier: Assembly-CSharp::QuestData
+  questID: Quest_Map_kill_Goblin
+  minMapID: 2
+  maxMapID: 2
+  unlocksMapID: 0
+  showOnQuestBoard: 1
+  questName: "Ti\xEAu di\u1EC7t Lizardman Sa M\u1EA1c"
+  description: "Goblin \u0111ang d\xF2 th\xE1m l\xE0ng h\xE3y ti\xEAu di\u1EC7t!"
+  questIcon: {fileID: 6468013996354033428, guid: 920230a16b9296643af4855a27159510, type: 3}
+  questType: 1
+  resetAfterHours: 0.3
+  goalType: 0
+  targetID: Goblin_Samac
+  requiredAmount: 2
+  goldReward: 1000
+  expReward: 1000
+  itemRewards: []
+  sortOrder: 0
+  category: Side

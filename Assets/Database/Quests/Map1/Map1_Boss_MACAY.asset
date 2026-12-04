@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a1acc81d6b6dc447acf6cc13abd31b5, type: 3}
+  m_Name: Map1_Boss_MACAY
+  m_EditorClassIdentifier: Assembly-CSharp::QuestData
+  questID: Macay
+  minMapID: 1
+  maxMapID: 1
+  unlocksMapID: 2
+  showOnQuestBoard: 1
+  questName: "Ti\xEAu di\u1EC7t Ma C\xE2y"
+  description: "Ma c\xE2y \u0111ang sinh tr\u01B0\u1EDFng r\u1EA5t m\u1EA1nh, \u0111\xE2y
+    l\xE0 m\u1ED1i \u0111e d\u1ECDa l\u1EDBn."
+  questIcon: {fileID: 2125672847383972926, guid: c98177e014b11484ea197696a1ff3846, type: 3}
+  questType: 0
+  resetAfterHours: 0.01
+  goalType: 0
+  targetID: Boss_Macay
+  requiredAmount: 1
+  goldReward: 5000
+  expReward: 5000
+  itemRewards:
+  - item: {fileID: 11400000, guid: d0a06e722bf75ab47ab64b2e4d7e4649, type: 2}
+    quantity: 2
+  sortOrder: 0
+  category: Side

@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67bb69559334c4c44ace75a02f9ec931, type: 3}
+  m_Name: SO_SkillNode_Luck_T3_HaoQuangMayMan
+  m_EditorClassIdentifier: Assembly-CSharp::RPG.SkillTree.SkillTreeNodeData
+  nodeId: luck_t3_haoquangmayman
+  nodeName: "H\u00c0O QUANG MAY M\u1eaeN"
+  description: "C\u00f3 5% c\u01a1 h\u1ed9i nh\u1eadn g\u1ea5p \u0111\u00f4i s\u1ed1 v\u00e0ng khi nh\u1eb7t (k\u1ef9 n\u0103ng b\u1ecb \u0111\u1ed9ng)."
+  icon: {fileID: 0}
+  branch: 1
+  tier: 3
+  maxLevel: 1
+  baseCostGold: 5000
+  isPassive: 1
+  passiveCostGold: 5000
+  prerequisites:
+  - {fileID: 11400000, guid: 124ac6c725961e5409e316b81319f0eb, type: 2}
+  flatHp: 0
+  flatMp: 0
+  flatAtk: 0
+  flatMatk: 0
+  flatDef: 0
+  flatMdef: 0
+  flatGold: 0
+  flatExp: 0
+  percentHp: 0
+  percentMp: 0
+  percentAtk: 0
+  percentMatk: 0
+  percentDef: 0
+  percentMdef: 0
+  percentGold: 0
+  percentExp: 0
+  critRate: 0
+  critDamage: 0
+  knockbackChance: 0
+  hpRegen: 0
+  commonDropRate: 0
+  rareDropRate: 0
+  doubleGoldChance: 0.05
+  damageReduction: 0
+  lowHpDefBonus: 0
+  petBonusEffect: 0
+  incubatorTimeReduction: 0

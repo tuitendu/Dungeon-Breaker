@@ -14,6 +14,7 @@ public class UI_GoldDisplay : MonoBehaviour
 
     private int displayedGold = 0;
     private Animator anim;
+    private Coroutine animateCoroutine;
 
     private void Awake()
     {
@@ -34,8 +35,8 @@ public class UI_GoldDisplay : MonoBehaviour
             PlayerWallet.Instance.OnGoldChanged -= OnGoldChanged; // Tránh đăng ký 2 lần
             PlayerWallet.Instance.OnGoldChanged += OnGoldChanged;
 
-            // Hiển thị giá trị ban đầu
-            OnGoldChanged(PlayerWallet.Instance.CurrentGold);
+            // Đồng bộ tức thì giá trị hiện tại khi bật UI
+            SetGoldImmediate(PlayerWallet.Instance.CurrentGold);
         }
     }
 
@@ -47,8 +48,8 @@ public class UI_GoldDisplay : MonoBehaviour
             PlayerWallet.Instance.OnGoldChanged -= OnGoldChanged; // Tránh đăng ký 2 lần
             PlayerWallet.Instance.OnGoldChanged += OnGoldChanged;
 
-            // Hiển thị giá trị ban đầu
-            OnGoldChanged(PlayerWallet.Instance.CurrentGold);
+            // Đồng bộ tức thì giá trị ban đầu
+            SetGoldImmediate(PlayerWallet.Instance.CurrentGold);
         }
         else
         {
@@ -58,6 +59,12 @@ public class UI_GoldDisplay : MonoBehaviour
 
     private void OnDisable()
     {
+        if (animateCoroutine != null)
+        {
+            StopCoroutine(animateCoroutine);
+            animateCoroutine = null;
+        }
+
         // Hủy đăng ký để tránh memory leak
         if (PlayerWallet.Instance != null)
         {
@@ -65,12 +72,28 @@ public class UI_GoldDisplay : MonoBehaviour
         }
     }
 
+    private void SetGoldImmediate(int gold)
+    {
+        if (animateCoroutine != null)
+        {
+            StopCoroutine(animateCoroutine);
+            animateCoroutine = null;
+        }
+        displayedGold = gold;
+        UpdateText(gold);
+    }
+
     private void OnGoldChanged(int newGold)
     {
-        if (animateOnChange)
+        if (animateOnChange && gameObject.activeInHierarchy && animationDuration > 0f)
         {
-            // Animation đếm số
-            StartCoroutine(AnimateGoldChange(displayedGold, newGold));
+            if (animateCoroutine != null)
+            {
+                StopCoroutine(animateCoroutine);
+            }
+
+            // Animation đếm số (dùng unscaledDeltaTime để không bị đứng khi mở Profile/Shop với Time.timeScale = 0)
+            animateCoroutine = StartCoroutine(AnimateGoldChange(displayedGold, newGold));
 
             // Kích hoạt animation (nếu có Animator)
             if (anim != null)
@@ -80,9 +103,7 @@ public class UI_GoldDisplay : MonoBehaviour
         }
         else
         {
-            // Cập nhật trực tiếp
-            displayedGold = newGold;
-            UpdateText(newGold);
+            SetGoldImmediate(newGold);
         }
     }
 
@@ -92,12 +113,12 @@ public class UI_GoldDisplay : MonoBehaviour
 
         while (elapsed < animationDuration)
         {
-            elapsed += Time.deltaTime;
-            float t = elapsed / animationDuration;
+            elapsed += Time.unscaledDeltaTime;
+            float t = Mathf.Clamp01(elapsed / animationDuration);
 
             // Lerp với easing
-            int currentGold = Mathf.RoundToInt(Mathf.Lerp(from, to, t));
-            UpdateText(currentGold);
+            displayedGold = Mathf.RoundToInt(Mathf.Lerp(from, to, t));
+            UpdateText(displayedGold);
 
             yield return null;
         }
@@ -105,6 +126,7 @@ public class UI_GoldDisplay : MonoBehaviour
         // Đảm bảo giá trị cuối cùng
         displayedGold = to;
         UpdateText(to);
+        animateCoroutine = null;
     }
 
     private void UpdateText(int gold)

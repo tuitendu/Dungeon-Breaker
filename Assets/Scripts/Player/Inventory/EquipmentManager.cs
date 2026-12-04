@@ -39,7 +39,11 @@ public class EquipmentManager : MonoBehaviour
     }
 
     /// <summary>
-    /// Mặc trang bị mới. Nếu ô đó đã có đồ thì tháo đồ cũ ra cất vào túi.
+    /// Mô tả: Mặc trang bị mới vào slot tương ứng; nếu slot đã có đồ cũ thì trả đồ cũ về túi đồ.
+    /// Tham số:
+    ///   - newItem: Trang bị mới cần mặc (khác null).
+    /// Trả về: Không.
+    /// Tác dụng phụ: Cập nhật equippedItems, gọi InventoryManager.AddItem khi trả đồ cũ, tính lại chỉ số PlayerStats và phát OnEquipmentChanged.
     /// </summary>
     public void Equip(EquipmentItemData newItem)
     {
@@ -47,11 +51,11 @@ public class EquipmentManager : MonoBehaviour
 
         EquipmentSlot slot = newItem.equipSlot;
 
-        // Nếu ô này đã có đồ đang mặc, tháo nó ra và cho lại vào túi
-        if (equippedItems.ContainsKey(slot) && equippedItems[slot] != null)
+        // Nếu ô này đã có đồ đang mặc, tháo nó ra và cho lại vào túi (không auto-equip ngược lại)
+        if (equippedItems.ContainsKey(slot) && equippedItems[slot] != null && InventoryManager.Instance != null)
         {
             EquipmentItemData oldItem = equippedItems[slot];
-            InventoryManager.Instance.AddItem(oldItem, 1);
+            InventoryManager.Instance.AddItem(oldItem, 1, false);
         }
 
         // Mặc đồ mới
@@ -68,29 +72,34 @@ public class EquipmentManager : MonoBehaviour
     }
 
     /// <summary>
-    /// Tháo trang bị hiện tại ở một slot và cất vào túi.
+    /// Mô tả: Tháo trang bị hiện tại ở một slot và cất vào túi đồ nếu còn chỗ trống.
+    /// Tham số:
+    ///   - slot: Vị trí trang bị cần tháo.
+    /// Trả về: Không.
+    /// Tác dụng phụ: Xóa trang bị khỏi equippedItems, hoàn trả về InventoryManager, tính lại chỉ số PlayerStats và phát OnEquipmentChanged.
     /// </summary>
     public void Unequip(EquipmentSlot slot)
     {
-        if (equippedItems.ContainsKey(slot) && equippedItems[slot] != null)
+        if (!equippedItems.TryGetValue(slot, out EquipmentItemData oldItem) || oldItem == null)
         {
-            EquipmentItemData oldItem = equippedItems[slot];
-            
-            // Xóa khỏi người
-            equippedItems[slot] = null;
-
-            // Cập nhật chỉ số
-            if (playerStats != null)
-            {
-                playerStats.RecomputeStats();
-            }
-
-            // Cho lại vào túi
-            InventoryManager.Instance.AddItem(oldItem, 1);
-
-            OnEquipmentChanged?.Invoke();
-            Debug.Log($"Đã tháo: {oldItem.itemName} khỏi ô {slot}");
+            return;
         }
+
+        if (InventoryManager.Instance == null || !InventoryManager.Instance.AddItem(oldItem, 1, false))
+        {
+            Debug.LogWarning($"Không thể tháo {oldItem.itemName}: túi đồ đã đầy hoặc InventoryManager không tồn tại!");
+            return;
+        }
+
+        equippedItems[slot] = null;
+
+        if (playerStats != null)
+        {
+            playerStats.RecomputeStats();
+        }
+
+        OnEquipmentChanged?.Invoke();
+        Debug.Log($"Đã tháo: {oldItem.itemName} khỏi ô {slot}");
     }
 
     /// <summary>

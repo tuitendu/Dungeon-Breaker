@@ -1,0 +1,130 @@
+PANEL UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel size (-230, -75)
+GROUPS 4
+GROUP 0 UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_0_War size (940, 580) children 14
+ CHILD Line_War_1 pos (-215, 120) size (65, 4) grandkids 0
+ CHILD Line_War_2 pos (55, 120) size (65, 4) grandkids 0
+ CHILD Line_War_3 pos (325, 120) size (65, 4) grandkids 0
+ CHILD Line_War_4 pos (-215, -55) size (111, 4) grandkids 0
+ CHILD Line_War_5 pos (55, -55) size (111, 4) grandkids 0
+ CHILD Line_War_6 pos (325, -55) size (65, 4) grandkids 0
+ CHILD NodeUI_war_t1_cobap pos (-215, 175) size (228, 110) grandkids 4
+ CHILD NodeUI_war_t1_luyenkiem pos (55, 175) size (228, 110) grandkids 4
+ CHILD NodeUI_war_t1_nhanchien pos (325, 175) size (228, 110) grandkids 4
+ CHILD NodeUI_war_t2_chimangsau pos (-215, 0) size (228, 110) grandkids 4
+ CHILD NodeUI_war_t2_luoisacben pos (55, 0) size (228, 110) grandkids 4
+ CHILD NodeUI_war_t2_thoibay pos (325, 0) size (228, 110) grandkids 4
+ CHILD NodeUI_war_t3_bannangchien pos (325, -175) size (228, 110) grandkids 4
+ CHILD NodeUI_war_t3_tuyetkyst pos (-80, -175) size (228, 110) grandkids 4
+GROUP 1 UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_1_Luck size (940, 580) children 15
+ CHILD Line_Luck_1 pos (-215, 120) size (65, 4) grandkids 0
+ CHILD Line_Luck_2 pos (55, 120) size (65, 4) grandkids 0
+ CHILD Line_Luck_3 pos (325, 120) size (65, 4) grandkids 0
+ CHILD Line_Luck_4 pos (-215, -55) size (65, 4) grandkids 0
+ CHILD Line_Luck_5 pos (55, -55) size (65, 4) grandkids 0
+ CHILD Line_Luck_6 pos (325, -55) size (65, 4) grandkids 0
+ CHILD NodeUI_luck_t1_conmatloi pos (325, 175) size (228, 110) grandkids 4
+ CHILD NodeUI_luck_t1_nhatexp pos (55, 175) size (228, 110) grandkids 4
+ CHILD NodeUI_luck_t1_nhatvang pos (-215, 175) size (228, 110) grandkids 4
+ CHILD NodeUI_luck_t2_hochoinhanh pos (55, 0) size (228, 110) grandkids 4
+ CHILD NodeUI_luck_t2_tayvang pos (-215, 0) size (228, 110) grandkids 4
+ CHILD NodeUI_luck_t2_vanhoi pos (325, 0) size (228, 110) grandkids 4
+ CHILD NodeUI_luck_t3_haoquangmayman pos (325, -175) size (228, 110) grandkids 4
+ CHILD NodeUI_luck_t3_phuquy pos (-215, -175) size (228, 110) grandkids 4
+ CHILD NodeUI_luck_t3_thientai pos (55, -175) size (228, 110) grandkids 4
+GROUP 2 UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_2_Def size (940, 580) children 14
+ CHILD Line_Def_1 pos (-215, 120) size (65, 4) grandkids 0
+ CHILD Line_Def_2 pos (55, 120) size (65, 4) grandkids 0
+ CHILD Line_Def_3 pos (325, 120) size (65, 4) grandkids 0
+ CHILD Line_Def_4 pos (-215, -55) size (111, 4) grandkids 0
+ CHILD Line_Def_5 pos (55, -55) size (111, 4) grandkids 0
+ CHILD Line_Def_6 pos (325, -55) size (65, 4) grandkids 0
+ CHILD NodeUI_def_t1_giapday pos (55, 175) size (228, 110) grandkids 4
+ CHILD NodeUI_def_t1_giapphep pos (325, 175) size (228, 110) grandkids 4
+ CHILD NodeUI_def_t1_thechat pos (-215, 175) size (228, 110) grandkids 4
+ CHILD NodeUI_def_t2_daday pos (55, 0) size (228, 110) grandkids 4
+ CHILD NodeUI_def_t2_hoiphuc pos (325, 0) size (228, 110) grandkids 4
+ CHILD NodeUI_def_t2_ychisat pos (-215, 0) size (228, 110) grandkids 4
+ CHILD NodeUI_def_t3_battu pos (-80, -175) size (228, 110) grandkids 4
+ CHILD NodeUI_def_t3_thanhdong pos (325, -175) size (228, 110) grandkids 4
+GROUP 3 UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_3_Mystic size (940, 580) children 13
+ CHILD Line_Mystic_1 pos (-215, 120) size (65, 4) grandkids 0
+ CHILD Line_Mystic_2 pos (55, 120) size (65, 4) grandkids 0
+ CHILD Line_Mystic_3 pos (325, 120) size (65, 4) grandkids 0
+ CHILD Line_Mystic_4 pos (55, -55) size (65, 4) grandkids 0
+ CHILD Line_Mystic_5 pos (325, -55) size (65, 4) grandkids 0
+ CHILD NodeUI_mystic_t1_linhhonpet pos (325, 175) size (228, 110) grandkids 4
+ CHILD NodeUI_mystic_t1_phepthuat pos (55, 175) size (228, 110) grandkids 4
+ CHILD NodeUI_mystic_t1_tritue pos (-215, 175) size (228, 110) grandkids 4
+ CHILD NodeUI_mystic_t2_dongchaymana pos (-215, 0) size (228, 110) grandkids 4
+ CHILD NodeUI_mystic_t2_ketnoilinhhon pos (325, 0) size (228, 110) grandkids 4
+ CHILD NodeUI_mystic_t2_phepthuatsau pos (55, 0) size (228, 110) grandkids 4
+ CHILD NodeUI_mystic_t3_incubatorslot pos (325, -175) size (228, 110) grandkids 4
+ CHILD NodeUI_mystic_t3_thanphap pos (55, -175) size (228, 110) grandkids 4
+UPGRADE UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/RightDetailPanel/UpgradeButton size (-41, -23)
+NODES 33
+NODE NodeUI_war_t1_cobap path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_0_War/NodeUI_war_t1_cobap pos (-215, 175) size (228, 110) data SO_SkillNode_War_T1_CoBap parent BranchGroup_0_War
+NODE NodeUI_war_t1_luyenkiem path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_0_War/NodeUI_war_t1_luyenkiem pos (55, 175) size (228, 110) data SO_SkillNode_War_T1_LuyenKiem parent BranchGroup_0_War
+NODE NodeUI_war_t1_nhanchien path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_0_War/NodeUI_war_t1_nhanchien pos (325, 175) size (228, 110) data SO_SkillNode_War_T1_NhanChien parent BranchGroup_0_War
+NODE NodeUI_war_t2_chimangsau path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_0_War/NodeUI_war_t2_chimangsau pos (-215, 0) size (228, 110) data SO_SkillNode_War_T2_ChiMangSau parent BranchGroup_0_War
+NODE NodeUI_war_t2_luoisacben path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_0_War/NodeUI_war_t2_luoisacben pos (55, 0) size (228, 110) data SO_SkillNode_War_T2_LuoiSacBen parent BranchGroup_0_War
+NODE NodeUI_war_t2_thoibay path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_0_War/NodeUI_war_t2_thoibay pos (325, 0) size (228, 110) data SO_SkillNode_War_T2_ThoiBay parent BranchGroup_0_War
+NODE NodeUI_war_t3_bannangchien path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_0_War/NodeUI_war_t3_bannangchien pos (325, -175) size (228, 110) data SO_SkillNode_War_T3_BanNangChien parent BranchGroup_0_War
+NODE NodeUI_war_t3_tuyetkyst path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_0_War/NodeUI_war_t3_tuyetkyst pos (-80, -175) size (228, 110) data SO_SkillNode_War_T3_TuyetKyST parent BranchGroup_0_War
+NODE NodeUI_luck_t1_conmatloi path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_1_Luck/NodeUI_luck_t1_conmatloi pos (325, 175) size (228, 110) data SO_SkillNode_Luck_T1_ConMatLoi parent BranchGroup_1_Luck
+NODE NodeUI_luck_t1_nhatexp path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_1_Luck/NodeUI_luck_t1_nhatexp pos (55, 175) size (228, 110) data SO_SkillNode_Luck_T1_NhatExp parent BranchGroup_1_Luck
+NODE NodeUI_luck_t1_nhatvang path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_1_Luck/NodeUI_luck_t1_nhatvang pos (-215, 175) size (228, 110) data SO_SkillNode_Luck_T1_NhatVang parent BranchGroup_1_Luck
+NODE NodeUI_luck_t2_hochoinhanh path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_1_Luck/NodeUI_luck_t2_hochoinhanh pos (55, 0) size (228, 110) data SO_SkillNode_Luck_T2_HocHoiNhanh parent BranchGroup_1_Luck
+NODE NodeUI_luck_t2_tayvang path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_1_Luck/NodeUI_luck_t2_tayvang pos (-215, 0) size (228, 110) data SO_SkillNode_Luck_T2_TayVang parent BranchGroup_1_Luck
+NODE NodeUI_luck_t2_vanhoi path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_1_Luck/NodeUI_luck_t2_vanhoi pos (325, 0) size (228, 110) data SO_SkillNode_Luck_T2_VanHoi parent BranchGroup_1_Luck
+NODE NodeUI_luck_t3_haoquangmayman path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_1_Luck/NodeUI_luck_t3_haoquangmayman pos (325, -175) size (228, 110) data SO_SkillNode_Luck_T3_HaoQuangMayMan parent BranchGroup_1_Luck
+NODE NodeUI_luck_t3_phuquy path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_1_Luck/NodeUI_luck_t3_phuquy pos (-215, -175) size (228, 110) data SO_SkillNode_Luck_T3_PhuQuy parent BranchGroup_1_Luck
+NODE NodeUI_luck_t3_thientai path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_1_Luck/NodeUI_luck_t3_thientai pos (55, -175) size (228, 110) data SO_SkillNode_Luck_T3_ThienTai parent BranchGroup_1_Luck
+NODE NodeUI_def_t1_giapday path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_2_Def/NodeUI_def_t1_giapday pos (55, 175) size (228, 110) data SO_SkillNode_Def_T1_GiapDay parent BranchGroup_2_Def
+NODE NodeUI_def_t1_giapphep path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_2_Def/NodeUI_def_t1_giapphep pos (325, 175) size (228, 110) data SO_SkillNode_Def_T1_GiapPhep parent BranchGroup_2_Def
+NODE NodeUI_def_t1_thechat path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_2_Def/NodeUI_def_t1_thechat pos (-215, 175) size (228, 110) data SO_SkillNode_Def_T1_TheChat parent BranchGroup_2_Def
+NODE NodeUI_def_t2_daday path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_2_Def/NodeUI_def_t2_daday pos (55, 0) size (228, 110) data SO_SkillNode_Def_T2_DaDay parent BranchGroup_2_Def
+NODE NodeUI_def_t2_hoiphuc path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_2_Def/NodeUI_def_t2_hoiphuc pos (325, 0) size (228, 110) data SO_SkillNode_Def_T2_HoiPhuc parent BranchGroup_2_Def
+NODE NodeUI_def_t2_ychisat path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_2_Def/NodeUI_def_t2_ychisat pos (-215, 0) size (228, 110) data SO_SkillNode_Def_T2_YChiSat parent BranchGroup_2_Def
+NODE NodeUI_def_t3_battu path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_2_Def/NodeUI_def_t3_battu pos (-80, -175) size (228, 110) data SO_SkillNode_Def_T3_BatTu parent BranchGroup_2_Def
+NODE NodeUI_def_t3_thanhdong path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_2_Def/NodeUI_def_t3_thanhdong pos (325, -175) size (228, 110) data SO_SkillNode_Def_T3_ThanhDong parent BranchGroup_2_Def
+NODE NodeUI_mystic_t1_linhhonpet path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_3_Mystic/NodeUI_mystic_t1_linhhonpet pos (325, 175) size (228, 110) data SO_SkillNode_Mystic_T1_LinhHonPet parent BranchGroup_3_Mystic
+NODE NodeUI_mystic_t1_phepthuat path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_3_Mystic/NodeUI_mystic_t1_phepthuat pos (55, 175) size (228, 110) data SO_SkillNode_Mystic_T1_PhepThuat parent BranchGroup_3_Mystic
+NODE NodeUI_mystic_t1_tritue path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_3_Mystic/NodeUI_mystic_t1_tritue pos (-215, 175) size (228, 110) data SO_SkillNode_Mystic_T1_TriTue parent BranchGroup_3_Mystic
+NODE NodeUI_mystic_t2_dongchaymana path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_3_Mystic/NodeUI_mystic_t2_dongchaymana pos (-215, 0) size (228, 110) data SO_SkillNode_Mystic_T2_DongChayMana parent BranchGroup_3_Mystic
+NODE NodeUI_mystic_t2_ketnoilinhhon path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_3_Mystic/NodeUI_mystic_t2_ketnoilinhhon pos (325, 0) size (228, 110) data SO_SkillNode_Mystic_T2_KetNoiLinhHon parent BranchGroup_3_Mystic
+NODE NodeUI_mystic_t2_phepthuatsau path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_3_Mystic/NodeUI_mystic_t2_phepthuatsau pos (55, 0) size (228, 110) data SO_SkillNode_Mystic_T2_PhepThuatSau parent BranchGroup_3_Mystic
+NODE NodeUI_mystic_t3_incubatorslot path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_3_Mystic/NodeUI_mystic_t3_incubatorslot pos (325, -175) size (228, 110) data SO_SkillNode_Mystic_T3_IncubatorSlot parent BranchGroup_3_Mystic
+NODE NodeUI_mystic_t3_thanphap path UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_3_Mystic/NodeUI_mystic_t3_thanphap pos (55, -175) size (228, 110) data SO_SkillNode_Mystic_T3_ThanPhap parent BranchGroup_3_Mystic
+TIER_LABEL UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/Tier1_Badge/TierTitle TEXT BAC 1 pos (0, 0)
+TIER_LABEL UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/Tier1_Badge/TierSub TEXT SO CAP pos (0, 0)
+TIER_LABEL UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/Tier2_Badge/TierTitle TEXT BAC 2 pos (0, 0)
+TIER_LABEL UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/Tier2_Badge/TierSub TEXT TRUNG CAP pos (0, 0)
+TIER_LABEL UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/Tier3_Badge/TierTitle TEXT BAC 3 pos (0, 0)
+TIER_LABEL UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/Tier3_Badge/TierSub TEXT CAO CAP pos (0, 0)
+EXISTING_CONNECTOR UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/BranchHeaderBar/BranchTab_0/HighlightLine
+EXISTING_CONNECTOR UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/BranchHeaderBar/BranchTab_1/HighlightLine
+EXISTING_CONNECTOR UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/BranchHeaderBar/BranchTab_2/HighlightLine
+EXISTING_CONNECTOR UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/BranchHeaderBar/BranchTab_3/HighlightLine
+EXISTING_CONNECTOR UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_0_War/Line_War_1
+EXISTING_CONNECTOR UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_0_War/Line_War_2
+EXISTING_CONNECTOR UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_0_War/Line_War_3
+EXISTING_CONNECTOR UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_0_War/Line_War_4
+EXISTING_CONNECTOR UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_0_War/Line_War_5
+EXISTING_CONNECTOR UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_0_War/Line_War_6
+EXISTING_CONNECTOR UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_1_Luck/Line_Luck_1
+EXISTING_CONNECTOR UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_1_Luck/Line_Luck_2
+EXISTING_CONNECTOR UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_1_Luck/Line_Luck_3
+EXISTING_CONNECTOR UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_1_Luck/Line_Luck_4
+EXISTING_CONNECTOR UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_1_Luck/Line_Luck_5
+EXISTING_CONNECTOR UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_1_Luck/Line_Luck_6
+EXISTING_CONNECTOR UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_2_Def/Line_Def_1
+EXISTING_CONNECTOR UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_2_Def/Line_Def_2
+EXISTING_CONNECTOR UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_2_Def/Line_Def_3
+EXISTING_CONNECTOR UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_2_Def/Line_Def_4
+EXISTING_CONNECTOR UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_2_Def/Line_Def_5
+EXISTING_CONNECTOR UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_2_Def/Line_Def_6
+EXISTING_CONNECTOR UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_3_Mystic/Line_Mystic_1
+EXISTING_CONNECTOR UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_3_Mystic/Line_Mystic_2
+EXISTING_CONNECTOR UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_3_Mystic/Line_Mystic_3
+EXISTING_CONNECTOR UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_3_Mystic/Line_Mystic_4
+EXISTING_CONNECTOR UI_ProfilePanel/MainContainer/ContentArea/SkillTreePanel/SkillTreeContent/LeftTreePanel/TreeScroll/Viewport/Content/BranchGroup_3_Mystic/Line_Mystic_5

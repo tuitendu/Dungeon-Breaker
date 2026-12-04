@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1 &5119834058666373102
+--- !u!1 &5686136687161759788
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -8,7 +8,17 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 3298787664631266024}
+  - component: {fileID: 8474823801460111750}
+  - component: {fileID: 817912960091893887}
+  - component: {fileID: 7097698398672769225}
+  - component: {fileID: 6547997950950313629}
+  - component: {fileID: 7634046857493723093}
+  - component: {fileID: 8089019635235250507}
+  - component: {fileID: 8157706679232512557}
+  - component: {fileID: 8006161574549071891}
+  - component: {fileID: 7412890123456789012}
+  - component: {fileID: 7523901234567890123}
+  - component: {fileID: 233467071943982024}
   m_Layer: 0
   m_Name: GameManeger
   m_TagString: Untagged
@@ -16,18 +26,225 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &3298787664631266024
+--- !u!4 &8474823801460111750
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5119834058666373102}
+  m_GameObject: {fileID: 5686136687161759788}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 2.49581, y: 0.68363, z: 0}
+  m_LocalPosition: {x: 3.25596, y: -5.09333, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &817912960091893887
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5686136687161759788}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 53c594d210216c44f8722b210f3b34c7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameSaveManager
+  saveSlot: 36
+  autoSaveInterval: 30
+  autoLoadOnStart: 1
+  playerStats: {fileID: 0}
+  playerLevel: {fileID: 0}
+  playerWallet: {fileID: 0}
+  inventoryManager: {fileID: 0}
+  equipmentManager: {fileID: 0}
+  itemDatabase: {fileID: 11400000, guid: 5cf47978c17fae34b80df798dd61b60f, type: 2}
+  transformedAnimatorController: {fileID: 9100000, guid: 5da01217496273b499510731520de39b, type: 2}
+  currentMapID: Spawn_map
+  respawnMapID: Spawn_map
+  respawnPosition: {x: -207, y: -97}
+--- !u!114 &7097698398672769225
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5686136687161759788}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc8abcf3f5a835548bc9010ee0339c65, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::QuestManager
+  allQuests:
+  - {fileID: 11400000, guid: fcd965a9f10954444b020c39900462b5, type: 2}
+  - {fileID: 11400000, guid: ced7e1a3ab6815943add3a8cbb2533f6, type: 2}
+  - {fileID: 11400000, guid: 570fe91c06ca87f4f89d4de8e1cf0a6b, type: 2}
+  - {fileID: 11400000, guid: 5bd382e8dfd191b4a967d1794a165deb, type: 2}
+  - {fileID: 11400000, guid: 13e1a10eca559cf4c907ef7f8dec506a, type: 2}
+  - {fileID: 11400000, guid: 4e05f028b8995354e81a36e381159a02, type: 2}
+  - {fileID: 11400000, guid: 2d629c639701d09458e684bf14dad85b, type: 2}
+--- !u!114 &6547997950950313629
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5686136687161759788}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7e5d2441ec2b88e4eb9ebd0fdd5b079e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueManager
+  _ui: {fileID: 0}
+--- !u!114 &7634046857493723093
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5686136687161759788}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ca757137b0b5c3439dab8d6d84b7754, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteractionManager
+--- !u!114 &8089019635235250507
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5686136687161759788}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51aca136da27ede4488368119d63c854, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Dinh_Nghia_O_Chua_Item
+  gridContent: {fileID: 0}
+  slotPrefab: {fileID: 0}
+  soLuongItem: 12
+--- !u!114 &8157706679232512557
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5686136687161759788}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cdb3f0b9b6caf0a4782cd06dd6cd703c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RPG.Pet.PetManager
+  availablePetDatas:
+  - {fileID: 11400000, guid: 939e5e714f5deeb439c2f2a0c396fb2f, type: 2}
+  - {fileID: 11400000, guid: 45cbfe50602ba1c4283bec0d368f899f, type: 2}
+  - {fileID: 11400000, guid: 456639df9bb7f3f4c95cbf49df8bcee3, type: 2}
+  - {fileID: 11400000, guid: ef42fc8e5c4412c44b57e3de963dfd9c, type: 2}
+  - {fileID: 11400000, guid: 1d39e1a11967d9b4d9d4801c311723b0, type: 2}
+  unlockAllPetsOnStart: 1
+--- !u!114 &8006161574549071891
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5686136687161759788}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00adf0843b605a14cb43d4e9ac112389, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StatPointManager
+  pointsPerLevel: 3
+  hpPerPoint: 15
+  mpPerPoint: 10
+  atkPerPoint: 3
+  matkPerPoint: 3
+  defPerPoint: 2
+  mdefPerPoint: 2
+  speedPerPoint: 0.1
+  critRatePerPoint: 0.01
+--- !u!114 &7412890123456789012
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5686136687161759788}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0681ad00f25dfdf4e89eebdf2caa0331, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RPG.Pet.PetEggInventory
+  eggInventory: []
+  registeredEggDatas:
+  - {fileID: 11400000, guid: 944c3cb158dad584593a3f5f4f01de36, type: 2}
+  incubatorSlots:
+  - currentEggData: {fileID: 0}
+    endTimeTicks: 0
+  - currentEggData: {fileID: 0}
+    endTimeTicks: 0
+  - currentEggData: {fileID: 0}
+    endTimeTicks: 0
+--- !u!114 &7523901234567890123
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5686136687161759788}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 665c918cd52f4b84fab9d4471e2e3535, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RPG.SkillTree.SkillTreeManager
+  allNodes:
+  - {fileID: 11400000, guid: fc4f79fc00b6479d901ac3db9ed4e03f, type: 2}
+  - {fileID: 11400000, guid: c18cfc158939489395dc0ff8682154c9, type: 2}
+  - {fileID: 11400000, guid: b261ce3da7a3467d857929efbd5be4a8, type: 2}
+  - {fileID: 11400000, guid: eb4eaee22d5a407e81bea9abc9322e28, type: 2}
+  - {fileID: 11400000, guid: f80fa34503034f30ab8432c1388f8b37, type: 2}
+  - {fileID: 11400000, guid: b41c7d38b4454f899196224f9d72dda6, type: 2}
+  - {fileID: 11400000, guid: 206c5d08b1714ffea6d947600103d991, type: 2}
+  - {fileID: 11400000, guid: 6d22a1a04283427fb5acc79044cb7e7a, type: 2}
+  - {fileID: 11400000, guid: 767b0fed62f4430e8d6665d63b9dbeef, type: 2}
+  - {fileID: 11400000, guid: c650045b177b465998c6fddee05540be, type: 2}
+  - {fileID: 11400000, guid: e9f6f4ba2c0847cd967a417c21201982, type: 2}
+  - {fileID: 11400000, guid: 0af2569654344a3a8f777526f44c9644, type: 2}
+  - {fileID: 11400000, guid: 6806fbe0f361407f87cd52f8012ccf8d, type: 2}
+  - {fileID: 11400000, guid: 4caf8fc96f454a939b07b483365c5a88, type: 2}
+  - {fileID: 11400000, guid: 013f8d337fe64a9d84ea4527d927cc0f, type: 2}
+  - {fileID: 11400000, guid: e092f8474d9344e8952c56462b5fbb10, type: 2}
+  - {fileID: 11400000, guid: 2d1b4d85d41448f7a94d3458bdd03c96, type: 2}
+  - {fileID: 11400000, guid: 1633aa7403bf475caf4ad98fa00434d6, type: 2}
+  - {fileID: 11400000, guid: d21c0aa7cdf94c25bf1925136f78303f, type: 2}
+  - {fileID: 11400000, guid: ba94b504be7842cbbc0df17b8bcfe0b1, type: 2}
+  - {fileID: 11400000, guid: 1498c84488414f01949bc99c24a087c7, type: 2}
+  - {fileID: 11400000, guid: 3774078ab8c0441b9a691c58df1e8526, type: 2}
+  - {fileID: 11400000, guid: 231ab9766735492097a4ad0b2689b02e, type: 2}
+  - {fileID: 11400000, guid: 374088f143374d438340af5add1c4c63, type: 2}
+  - {fileID: 11400000, guid: 92ab4cd50f2e4428b1e066a43a193fdb, type: 2}
+  - {fileID: 11400000, guid: 4fb084662fd54b2ea0467cca290ddfd0, type: 2}
+  - {fileID: 11400000, guid: 93af7b33971a48b6b91ab7f3a7878c4b, type: 2}
+  - {fileID: 11400000, guid: 9005f4fee3e545f3829656363c55f45d, type: 2}
+  - {fileID: 11400000, guid: ee2a49419b614174aacdeccb5e00ee7f, type: 2}
+  - {fileID: 11400000, guid: 9507d682a2b344ffaea5aa5d965ef21b, type: 2}
+  - {fileID: 11400000, guid: 571c3a3f71a74b1bbb08bd8556db2478, type: 2}
+  - {fileID: 11400000, guid: 6ef57f5d1e48463e9baf6262d4139244, type: 2}
+  - {fileID: 11400000, guid: e7c1875c0cf74a87b2f168c97332a8eb, type: 2}
+--- !u!114 &233467071943982024
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5686136687161759788}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b6802b5ca9e05445837d728711a6687, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RPG.Tutorial.TutorialManager
+  starterGoldAmount: 500
+  defaultGuidePortrait: {fileID: 21300000, guid: 23fc01e9a63fab6488da156d04d29521, type: 3}

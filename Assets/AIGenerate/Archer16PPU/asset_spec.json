@@ -1,0 +1,40 @@
+{
+  "status": "idle_v2_QA_pass_ready_for_art_review",
+  "pixels_per_unit": 16,
+  "filter_mode": "Point",
+  "character_frame_px": [
+    64,
+    64
+  ],
+  "character_original_visible_bbox_px": [
+    20,
+    27
+  ],
+  "idle_frames_by_direction": {
+    "Down": 7,
+    "Left": 7,
+    "Right": 7,
+    "Up": 3
+  },
+  "arrow_frame_px": [
+    16,
+    16
+  ],
+  "arrow_frames_by_direction": 4,
+  "impact_frame_px": [
+    16,
+    16
+  ],
+  "impact_frames": 8,
+  "source": "Swordsman_lvl1_Idle_* (in-project pixel artwork)",
+  "method": "native pixel recolor + hood, bow, quiver drawn in PIL",
+  "notes": "Review draft character silhouette before generating Run/Attack/Hurt/Death",
+  "idle_version": 2,
+  "idle_frame_px": [
+    64,
+    64
+  ],
+  "native_pixel_workflow": true,
+  "idle_QA": "PASS",
+  "idle_original_source": "Swordsman_lvl1_Idle_[front,side_left,side_right,back]-Sheet.png"
+}

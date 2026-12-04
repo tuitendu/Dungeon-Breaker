@@ -200,7 +200,11 @@ public class InventoryManager : MonoBehaviour
     }
 
     /// <summary>
-    /// Sử dụng item tại slot index
+    /// Mô tả: Sử dụng vật phẩm tiêu hao hoặc mặc trang bị tại ô chỉ định trong túi đồ.
+    /// Tham số:
+    ///   - slotIndex: Chỉ số ô trong mảng slots (0 .. slots.Length - 1).
+    /// Trả về: true nếu sử dụng/trang bị thành công; false nếu ô không hợp lệ, rỗng, hoặc điều kiện không cho phép.
+    /// Tác dụng phụ: Hồi HP/MP, áp buff hoặc hoán đổi trang bị trong EquipmentManager, trừ item tại slotIndex và phát OnInventoryChanged.
     /// </summary>
     public bool UseItem(int slotIndex)
     {
@@ -253,7 +257,7 @@ public class InventoryManager : MonoBehaviour
             }
 
             UseConsumable(consumable);
-            RemoveItem(item, 1); // Tiêu hao 1 item
+            RemoveAtSlot(slotIndex, 1);
             Debug.Log($"Đã sử dụng {item.itemName}");
 
             // <--- GỌI ÂM THANH UỐNG MÁU/MANA --->
@@ -264,30 +268,61 @@ public class InventoryManager : MonoBehaviour
         }
         else if (item is EquipmentItemData equipment)
         {
-            if (EquipmentManager.Instance != null)
+            if (EquipmentManager.Instance == null)
             {
-                // Mặc trang bị vào
-                EquipmentManager.Instance.Equip(equipment);
-                
-                // Bỏ trang bị này khỏi túi đồ (vì nó đã nằm trên người)
-                // Lưu ý: Nếu ô đó có đồ cũ, EquipmentManager đã tự lo việc trả đồ cũ về túi.
-                RemoveItem(item, 1);
-                
-                Debug.Log($"Đã mặc trang bị {equipment.itemName} từ túi đồ");
-
-                // <--- GỌI ÂM THANH MẶC TRANG BỊ --->
-                PlayerAudio pa = FindFirstObjectByType<PlayerAudio>();
-                if (pa != null) pa.PlayEquip();
-
-                return true;
+                return false;
             }
-            return false;
+
+            bool slotHasOldEquip = !EquipmentManager.Instance.IsSlotEmpty(equipment.equipSlot);
+            bool slotFreedAfterEquip = slot.Amount <= 1;
+            if (slotHasOldEquip && !slotFreedAfterEquip && IsFull())
+            {
+                Debug.LogWarning($"[Inventory] Túi đồ đầy, không thể đổi trang bị {equipment.itemName}!");
+                return false;
+            }
+
+            // Gỡ trang bị mới khỏi slotIndex TRƯỚC để đảm bảo còn ô trống nhận đồ cũ khi túi đầy
+            if (!RemoveAtSlot(slotIndex, 1, notify: false))
+            {
+                return false;
+            }
+
+            EquipmentManager.Instance.Equip(equipment);
+            NotifyInventoryChanged();
+
+            Debug.Log($"Đã mặc trang bị {equipment.itemName} từ túi đồ");
+
+            // <--- GỌI ÂM THANH MẶC TRANG BỊ --->
+            PlayerAudio pa = FindFirstObjectByType<PlayerAudio>();
+            if (pa != null) pa.PlayEquip();
+
+            return true;
         }
         else
         {
             Debug.LogWarning($"Item {item.itemName} ({item.itemType}) không thể sử dụng");
             return false;
         }
+    }
+
+    private bool RemoveAtSlot(int slotIndex, int amount, bool notify = true)
+    {
+        if (slotIndex < 0 || slotIndex >= slots.Length || amount <= 0)
+        {
+            return false;
+        }
+
+        InventorySlot slot = slots[slotIndex];
+        if (slot.IsEmpty() || !slot.RemoveAmount(amount))
+        {
+            return false;
+        }
+
+        if (notify)
+        {
+            NotifyInventoryChanged();
+        }
+        return true;
     }
 
     /// <summary>
@@ -301,11 +336,11 @@ public class InventoryManager : MonoBehaviour
         InventorySlot slot = slots[slotIndex];
         if (slot.IsEmpty()) return false;
 
+        string discardedName = slot.Item?.itemName ?? "?";
         int toRemove = (amount < 0) ? slot.Amount : Mathf.Min(amount, slot.Amount);
-        slot.RemoveAmount(toRemove);
+        if (!RemoveAtSlot(slotIndex, toRemove)) return false;
 
-        Debug.Log($"[Inventory] Đã vứt {toRemove}x {slot.Item?.itemName ?? "?"}" );
-        NotifyInventoryChanged();
+        Debug.Log($"[Inventory] Đã vứt {toRemove}x {discardedName}");
         return true;
     }
 
@@ -336,11 +371,53 @@ public class InventoryManager : MonoBehaviour
             Debug.Log($"Hồi {item.manaRestore} MP");
         }
 
-        // TODO: Phase 3 - Buff effects
+        // Buff tạm thời từ potion (atkBonus, defBonus, speedBonus)
         if (item.buffDuration > 0)
         {
-            Debug.Log($"Buff effects sẽ có trong Phase 3 (duration: {item.buffDuration}s)");
+            applyConsumableBuff(player, item);
         }
+    }
+
+    /// <summary>
+    /// Áp dụng buff tạm thời từ consumable item vào chỉ số player.
+    /// Chỉ chạy khi item.buffDuration > 0.
+    ///
+    /// Tham số:
+    ///   player — PlayerStats cần áp buff.
+    ///   item   — ConsumableItemData chứa các trường buff.
+    ///
+    /// Tác dụng phụ: thay đổi stats.ATK, stats.DEF, stats.speed tạm thời;
+    ///               áp dụng icon BattleSpirit trong PlayerStatusManager.
+    /// </summary>
+    private void applyConsumableBuff(PlayerStats player, ConsumableItemData item)
+    {
+        StartCoroutine(consumableBuffCoroutine(player, item));
+    }
+
+    private System.Collections.IEnumerator consumableBuffCoroutine(PlayerStats player, ConsumableItemData item)
+    {
+        // Lưu chỉ số gốc
+        int savedATK     = player.ATK;
+        int savedDEF     = player.DEF;
+        float savedSpeed = player.speed;
+
+        // Áp buff
+        player.ATK   += item.atkBonus;
+        player.DEF   += item.defBonus;
+        player.speed += item.speedBonus;
+
+        PlayerStatusManager.Instance?.ApplyEffect(StatusEffectType.BattleSpirit, item.buffDuration);
+        Debug.Log($"[Consumable Buff] BẬT — ATK+{item.atkBonus}, DEF+{item.defBonus}, Speed+{item.speedBonus} trong {item.buffDuration}s");
+
+        yield return new UnityEngine.WaitForSeconds(item.buffDuration);
+
+        // Khôi phục chỉ số gốc (chỉ nếu player chưa chết / bị RecomputeStats)
+        player.ATK   = savedATK;
+        player.DEF   = savedDEF;
+        player.speed = savedSpeed;
+
+        PlayerStatusManager.Instance?.RemoveEffect(StatusEffectType.BattleSpirit);
+        Debug.Log("[Consumable Buff] TẮT — Chỉ số về bình thường.");
     }
 
     /// <summary>

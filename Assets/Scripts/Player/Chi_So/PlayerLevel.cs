@@ -16,12 +16,17 @@ public class PlayerLevel : MonoBehaviour
     [SerializeField] private float expMultiplier = 1.5f; // Mỗi level cần x1.5 exp
 
     [Header("Stat Increase Per Level")]
+    // Retained for existing serialized prefab/scene balance data.
+    // Current leveling grants StatPointManager points; these legacy values are not read.
+    // Do not delete without migrating old serialized data and approving new level-up rules.
+#pragma warning disable CS0414
     [SerializeField] private int hpPerLevel = 10;
     [SerializeField] private int mpPerLevel = 5;
     [SerializeField] private int atkPerLevel = 2;
     [SerializeField] private int matkPerLevel = 2;
     [SerializeField] private int defPerLevel = 1;
     [SerializeField] private int mdefPerLevel = 1;
+#pragma warning restore CS0414
 
     // Events
     public event Action<int> OnExpChanged;       // (currentExp)
@@ -113,25 +118,20 @@ public class PlayerLevel : MonoBehaviour
 
     private void IncreaseStats()
     {
-        if (playerStats == null)
+        if (StatPointManager.Instance != null)
         {
-            Debug.LogWarning("PlayerStats không tìm thấy! Không thể tăng stats.");
-            return;
+            StatPointManager.Instance.AddPoints(StatPointManager.Instance.PointsPerLevel);
         }
 
-        // Tăng max stats
-        playerStats.HP += hpPerLevel;
-        playerStats.MP += mpPerLevel;
-        playerStats.ATK += atkPerLevel;
-        playerStats.MATK += matkPerLevel;
-        playerStats.DEF += defPerLevel;
-        playerStats.MDEF += mdefPerLevel;
+        if (playerStats != null)
+        {
+            // Hồi full HP/MP khi level up
+            playerStats.currentHealth = playerStats.HP;
+            playerStats.currentMana = playerStats.MP;
+            playerStats.RefreshUI();
+        }
 
-        // Hồi full HP/MP khi level up
-        playerStats.currentHealth = playerStats.HP;
-        playerStats.currentMana = playerStats.MP;
-
-        Debug.Log($"Stats tăng! HP +{hpPerLevel}, ATK +{atkPerLevel}, DEF +{defPerLevel}");
+        Debug.Log("Level Up! Granted stat points.");
     }
 
     private int CalculateExpToNextLevel()

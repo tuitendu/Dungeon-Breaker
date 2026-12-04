@@ -3,12 +3,14 @@ using UnityEngine.UI;
 using UnityEngine.EventSystems;
 
 /// <summary>
-/// Quản lý UI cho 1 ô thiết bị (Đầu, Quần, Vũ khí...)
+/// UI cho một ô trang bị đang mặc (Vũ khí, Áo giáp, Quần, Giày, Phụ kiện).
+/// Mobile: tap vào ô có item → hiện thông tin ngay; tap ô trống → ẩn panel.
+/// Kéo thả từ túi đồ vào ô này để trang bị.
 /// </summary>
 public class UI_EquipmentSlot : MonoBehaviour, IPointerClickHandler, IDropHandler
 {
     [Header("Slot Type")]
-    [Tooltip("Ô này dành cho trang bị loại nào?")]
+    [Tooltip("Ô này dành cho loại trang bị nào?")]
     public EquipmentSlot equipType;
 
     [Header("UI Components")]
@@ -16,12 +18,19 @@ public class UI_EquipmentSlot : MonoBehaviour, IPointerClickHandler, IDropHandle
     [SerializeField] private Image background;
 
     [Header("Visual Settings")]
-    [SerializeField] private Color emptyColor = new Color(0.2f, 0.2f, 0.2f, 0.5f);
-    [SerializeField] private Color filledColor = new Color(1f, 1f, 1f, 0.8f);
+    [SerializeField] private Color emptyColor    = new Color(0.2f, 0.2f, 0.2f, 0.5f);
+    [SerializeField] private Color filledColor   = new Color(1f,   1f,   1f,   0.8f);
+    [SerializeField] private Color selectedColor = new Color(1f,   1f,   0.3f, 1f);
+
+    // Slot đang được chọn (để reset highlight khi chọn slot khác)
+    private static UI_EquipmentSlot _selectedSlot;
+
+    // ─────────────────────────────────────────────
+    //  UNITY LIFECYCLE
+    // ─────────────────────────────────────────────
 
     private void Start()
     {
-        // Tự tìm Image nếu quên kéo vào Inspector
         if (iconImage == null)
         {
             Transform t = transform.Find("Icon_Con") ?? transform.Find("Icon");
@@ -29,11 +38,8 @@ public class UI_EquipmentSlot : MonoBehaviour, IPointerClickHandler, IDropHandle
         }
         if (background == null) background = GetComponent<Image>();
 
-        // Lắng nghe sự kiện thay đổi trang bị
         if (EquipmentManager.Instance != null)
-        {
             EquipmentManager.Instance.OnEquipmentChanged += RefreshUI;
-        }
 
         RefreshUI();
     }
@@ -41,25 +47,25 @@ public class UI_EquipmentSlot : MonoBehaviour, IPointerClickHandler, IDropHandle
     private void OnDestroy()
     {
         if (EquipmentManager.Instance != null)
-        {
             EquipmentManager.Instance.OnEquipmentChanged -= RefreshUI;
-        }
     }
 
-    // Cập nhật giao diện của ô này (Icon sáng lên nếu có đồ, tối đi nếu không có)
+    // ─────────────────────────────────────────────
+    //  REFRESH ICON
+    // ─────────────────────────────────────────────
+
     private void RefreshUI()
     {
         if (EquipmentManager.Instance == null) return;
 
-        EquipmentItemData equippedItem = EquipmentManager.Instance.GetEquippedItem(equipType);
+        EquipmentItemData item = EquipmentManager.Instance.GetEquippedItem(equipType);
 
-        if (equippedItem == null)
+        if (item == null)
         {
-            // Không có đồ
             if (iconImage != null)
             {
-                iconImage.sprite = null;
-                iconImage.color = Color.clear;
+                iconImage.sprite  = null;
+                iconImage.color   = Color.clear;
                 iconImage.enabled = false;
                 iconImage.gameObject.SetActive(false);
             }
@@ -67,62 +73,89 @@ public class UI_EquipmentSlot : MonoBehaviour, IPointerClickHandler, IDropHandle
         }
         else
         {
-            // Có đồ
             if (iconImage != null)
             {
                 iconImage.gameObject.SetActive(true);
-                iconImage.sprite = equippedItem.icon;
-                iconImage.color = Color.white;
+                iconImage.sprite  = item.icon;
+                iconImage.color   = Color.white;
                 iconImage.enabled = true;
             }
-            if (background != null) background.color = filledColor;
+            if (background != null)
+                background.color = (_selectedSlot == this) ? selectedColor : filledColor;
         }
     }
 
-    // Bấm vào để tháo đồ cất lại vô túi
+    // ─────────────────────────────────────────────
+    //  TAP (MOBILE)
+    // ─────────────────────────────────────────────
+
     public void OnPointerClick(PointerEventData eventData)
     {
-        // Chuột trái
-        if (eventData.button == PointerEventData.InputButton.Left)
+        if (EquipmentManager.Instance == null) return;
+
+        if (!EquipmentManager.Instance.IsSlotEmpty(equipType))
         {
-            if (EquipmentManager.Instance != null && !EquipmentManager.Instance.IsSlotEmpty(equipType))
-            {
-                // Gọi hàm tháo ra
-                EquipmentManager.Instance.Unequip(equipType);
-            }
+            // Reset highlight slot cũ
+            if (_selectedSlot != null && _selectedSlot != this)
+                _selectedSlot.SetHighlight(false);
+
+            // Chọn slot này, highlight vàng
+            _selectedSlot = this;
+            SetHighlight(true);
+
+            // Hiện thông tin ngay lập tức
+            EquipmentItemData item = EquipmentManager.Instance.GetEquippedItem(equipType);
+            UI_ItemInfoPanel.Instance?.Show(item);
+        }
+        else
+        {
+            // Slot trống → bỏ chọn, ẩn panel
+            if (_selectedSlot == this) _selectedSlot = null;
+            SetHighlight(false);
+            UI_ItemInfoPanel.Instance?.Hide();
         }
     }
 
-    // ===== HỖ TRỢ KÉO THẢ TỪ TÚI ĐỒ VÀO Ô TRANG BỊ =====
+    private void SetHighlight(bool on)
+    {
+        if (background == null) return;
+        if (on)
+        {
+            background.color = selectedColor;
+        }
+        else
+        {
+            bool hasItem = EquipmentManager.Instance != null
+                           && !EquipmentManager.Instance.IsSlotEmpty(equipType);
+            background.color = hasItem ? filledColor : emptyColor;
+        }
+    }
+
+    // ─────────────────────────────────────────────
+    //  KÉO THẢ TỪ TÚI ĐỒ VÀO Ô TRANG BỊ
+    // ─────────────────────────────────────────────
+
     public void OnDrop(PointerEventData eventData)
     {
-        // Lấy con trỏ đang được kéo (từ UI_InventorySlot)
         GameObject draggedObject = eventData.pointerDrag;
-        if (draggedObject != null)
+        if (draggedObject == null) return;
+
+        UI_InventorySlot invSlot = draggedObject.GetComponent<UI_InventorySlot>();
+        if (invSlot == null) return;
+
+        InventorySlot data = InventoryManager.Instance.GetSlot(invSlot.GetSlotIndex());
+        if (data == null || data.IsEmpty()) return;
+
+        if (data.Item is EquipmentItemData equipData)
         {
-            UI_InventorySlot invSlot = draggedObject.GetComponent<UI_InventorySlot>();
-            if (invSlot != null)
+            if (equipData.equipSlot == this.equipType)
             {
-                // Gọi mượn hàm UseItem để tự động kiểm tra xem có phải Equipment không và có đúng slot không
-                // Thay vì check lằng nhằng, ta lấy data của slot đang kéo
-                InventorySlot data = InventoryManager.Instance.GetSlot(invSlot.GetSlotIndex());
-                if (data != null && !data.IsEmpty())
-                {
-                    if (data.Item is EquipmentItemData equipData)
-                    {
-                        // Kiểm tra xem món đồ có ĐÚNG loại với ô này không?
-                        if (equipData.equipSlot == this.equipType)
-                        {
-                            // Mặc nó vào!
-                            InventoryManager.Instance.UseItem(invSlot.GetSlotIndex());
-                            Debug.Log($"Kéo thả thành công: {equipData.itemName} vào ô {this.equipType}");
-                        }
-                        else
-                        {
-                            Debug.LogWarning($"Sai loại trang bị! {equipData.itemName} ({equipData.equipSlot}) không thể bỏ vào ô {this.equipType}");
-                        }
-                    }
-                }
+                InventoryManager.Instance.UseItem(invSlot.GetSlotIndex());
+                Debug.Log($"Kéo thả: {equipData.itemName} → ô {this.equipType}");
+            }
+            else
+            {
+                Debug.LogWarning($"Sai loại: {equipData.itemName} ({equipData.equipSlot}) ≠ ô {this.equipType}");
             }
         }
     }

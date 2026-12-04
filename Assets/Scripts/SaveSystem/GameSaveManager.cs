@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using RPG.Tutorial;
 
 /// <summary>
 /// Singleton MonoBehaviour that coordinates between game systems and the save file.
@@ -14,6 +15,8 @@ public class GameSaveManager : MonoBehaviour
     [Header("Save Settings")]
     [SerializeField] private int saveSlot = 0;
     [SerializeField] private float autoSaveInterval = 30f; // giây, đặt 0 để tắt
+    [Tooltip("Tick để tự động load file save khi vừa vào game. Tắt đi khi muốn test trực tiếp Scene hiện tại.")]
+    [SerializeField] private bool autoLoadOnStart = true;
 
     // References to game systems - assigned via Inspector or auto-found in Awake.
     [Header("References")]
@@ -26,19 +29,16 @@ public class GameSaveManager : MonoBehaviour
     // Reference to the item database so we can look up ItemData by name on load.
     [SerializeField] private ItemDatabase itemDatabase;
 
-    [System.Serializable]
-    public class MapBoundaryConfig
-    {
-        public string mapID;
-        public PolygonCollider2D mapBoundary;
-    }
+    [Header("Class Advancement")]
+    [Tooltip("RuntimeAnimatorController của dạng đã Chuyển Dạng (Hiệp Sĩ Cao Cấp). " +
+             "Gán cùng giá trị với field transformedAnimator trong ClassAdvancementNPC.")]
+    [SerializeField] private RuntimeAnimatorController transformedAnimatorController;
 
-    [Header("Map & Camera Config")]
-    [SerializeField] private List<MapBoundaryConfig> mapConfigs = new List<MapBoundaryConfig>();
+    [Header("Map Config")]
     public string currentMapID = "MainMap";
 
     [Header("Respawn Config (Điểm hồi sinh khi chết)")]
-    [Tooltip("ID của Map nơi người chơi sống dậy (phải khớp MapBoundaryConfig). Ví dụ: MainMap")]
+    [Tooltip("ID của Map nơi người chơi sống dậy. Ví dụ: MainMap")]
     public string respawnMapID = "MainMap";
     [Tooltip("Toạ độ X,Y trên bản đồ (lấy tọa độ của 1 cái giường/lửa trại)")]
     public Vector2 respawnPosition = Vector2.zero;
@@ -47,6 +47,22 @@ public class GameSaveManager : MonoBehaviour
     {
         if (Instance != null && Instance != this)
         {
+            // Cập nhật cấu hình của Map mới (tọa độ Respawn, Map ID) từ Inspector của Scene này vào Singleton đang chạy
+            if (this.respawnPosition != Vector2.zero)
+            {
+                Instance.respawnPosition = this.respawnPosition;
+            }
+            if (!string.IsNullOrEmpty(this.respawnMapID))
+            {
+                Instance.respawnMapID = this.respawnMapID;
+            }
+            if (!string.IsNullOrEmpty(this.currentMapID))
+            {
+                Instance.currentMapID = this.currentMapID;
+            }
+
+            Debug.Log($"[GameSaveManager] Đã đồng bộ Respawn Position mới cho Scene '{gameObject.scene.name}': {Instance.respawnPosition}");
+
             Destroy(gameObject);
             return;
         }
@@ -57,12 +73,40 @@ public class GameSaveManager : MonoBehaviour
         ResolveReferences();
     }
 
+    private void OnEnable()
+    {
+        UnityEngine.SceneManagement.SceneManager.sceneLoaded += OnSceneLoaded;
+    }
+
+    private void OnDisable()
+    {
+        UnityEngine.SceneManagement.SceneManager.sceneLoaded -= OnSceneLoaded;
+    }
+
+    private void OnSceneLoaded(UnityEngine.SceneManagement.Scene scene, UnityEngine.SceneManagement.LoadSceneMode mode)
+    {
+        if (scene.name != "MainMenu")
+        {
+            currentMapID = scene.name;
+            respawnMapID = scene.name;
+            Debug.Log($"[GameSaveManager] Đã cập nhật currentMapID & respawnMapID theo Scene hoạt động: {currentMapID}");
+        }
+    }
+
     private void Start()
     {
-        // Auto-load khi game khởi động.
-        if (SaveSystem.HasSave(saveSlot))
+        // Auto-load khi game khởi động (chỉ load khi autoLoadOnStart được bật).
+        if (autoLoadOnStart && SaveSystem.HasSave(saveSlot))
         {
-            LoadGame();
+            SaveData data = SaveSystem.Load(saveSlot);
+            if (data != null && !string.IsNullOrEmpty(data.lastMapID) && data.lastMapID != UnityEngine.SceneManagement.SceneManager.GetActiveScene().name)
+            {
+                StartCoroutine(LoadSaveSceneRoutine(data.lastMapID, data));
+            }
+            else
+            {
+                LoadGame();
+            }
         }
 
         // Bật auto-save định kỳ.
@@ -71,6 +115,26 @@ public class GameSaveManager : MonoBehaviour
             InvokeRepeating(nameof(SaveGame), autoSaveInterval, autoSaveInterval);
             Debug.Log("[GameSaveManager] Auto-save bật, mỗi " + autoSaveInterval + "s.");
         }
+    }
+
+    private System.Collections.IEnumerator LoadSaveSceneRoutine(string sceneName, SaveData data)
+    {
+        // 1. Làm tối màn hình
+        if (SceneFadeManager.Instance != null)
+            yield return StartCoroutine(SceneFadeManager.Instance.FadeRoutine(1f, 1f));
+
+        // 2. Tải Scene đã lưu
+        yield return UnityEngine.SceneManagement.SceneManager.LoadSceneAsync(sceneName);
+
+        // 3. Cập nhật lại các tham chiếu mới trong Scene mới
+        ResolveReferences();
+
+        // 4. Áp dụng toàn bộ dữ liệu lưu trữ (bao gồm cả vị trí Player)
+        LoadGame(restorePosition: true);
+
+        // 5. Làm sáng màn hình
+        if (SceneFadeManager.Instance != null)
+            yield return StartCoroutine(SceneFadeManager.Instance.FadeRoutine(0f, 1f));
     }
 
     // Save khi người chơi tắt game.
@@ -102,6 +166,89 @@ public class GameSaveManager : MonoBehaviour
     // -------------------------------------------------------------------------
 
     /// <summary>
+    /// Lưu RIÊNG quest state — không cần player references hợp lệ.
+    /// Gọi từ QuestManager.AcceptQuest() / ClaimReward() để đảm bảo
+    /// quest luôn được lưu dù các system khác chưa sẵn sàng.
+    /// </summary>
+    public int SaveSlot => saveSlot;
+
+    public void SaveQuestOnly()
+    {
+        if (QuestManager.Instance == null) return;
+
+        // Load save hiện tại để không xóa mất data player
+        SaveData data = SaveSystem.Load(saveSlot) ?? new SaveData();
+        data.questSaves = QuestManager.Instance.GetSaveData();
+        data.unlockedMapIDs = QuestManager.Instance.GetUnlockedMapIDs();
+        SaveSystem.Save(data, saveSlot);
+        Debug.Log("[GameSaveManager] Đã lưu quest state & unlocked maps.");
+    }
+
+    /// <summary>
+    /// Lưu RIÊNG tiến độ Tutorial để không bị mất khi chuyển scene trước khi các hệ thống Player khởi tạo xong.
+    /// </summary>
+    public void SaveTutorialOnly()
+    {
+        if (TutorialManager.Instance == null || !TutorialManager.Instance.ShouldSaveProgress) return;
+
+        SaveData data = SaveSystem.Load(saveSlot);
+        if (data == null)
+        {
+            // Lần đầu chơi chưa có file save: ưu tiên lưu đầy đủ để giữ đúng map MainHome & HP/MP ban đầu
+            if (ValidateReferences())
+            {
+                SaveGame();
+                return;
+            }
+
+            data = new SaveData();
+            string sceneName = UnityEngine.SceneManagement.SceneManager.GetActiveScene().name;
+            data.lastMapID = (!string.IsNullOrEmpty(sceneName) && sceneName != "MainMenu" && sceneName != "Story")
+                ? sceneName
+                : "MainHome";
+            data.currentHP   = 100;
+            data.currentMana = 50;
+        }
+
+        TutorialManager.Instance.WriteSaveData(data);
+        SaveSystem.Save(data, saveSlot);
+    }
+
+    /// <summary>
+    /// Bật/tắt cờ isTransformedClass, đổi Animator sang dạng Hiệp Sĩ Cao Cấp,
+    /// và lưu ngay vào file save.
+    /// Gọi từ ClassAdvancementNPC sau khi Chuyển Dạng thành công, hoặc từ LoadGame khi khôi phục.
+    /// </summary>
+    public void SetTransformedClass(bool value)
+    {
+        // 1. Áp dụng flag lên Player_CombatBase runtime (unlock skill mới)
+        var combat = FindFirstObjectByType<Player_CombatBase>();
+        if (combat != null) combat.SetTransformed(value);
+
+        // 2. Đổi Animator sang dạng Hiệp Sĩ Cao Cấp nếu đã chuyển dạng
+        if (value && transformedAnimatorController != null)
+        {
+            GameObject playerObj = GameObject.FindGameObjectWithTag("Player");
+            Animator playerAnim = playerObj != null ? playerObj.GetComponentInChildren<Animator>() : null;
+            if (playerAnim != null)
+            {
+                playerAnim.runtimeAnimatorController = transformedAnimatorController;
+                Debug.Log("[GameSaveManager] Đã khôi phục Animator Hiệp Sĩ Cao Cấp cho Player.");
+            }
+            else
+            {
+                Debug.LogWarning("[GameSaveManager] Không tìm thấy Animator trên Player khi khôi phục chuyển dạng!");
+            }
+        }
+
+        // 3. Lưu trực tiếp vào file save để tránh mất state khi Load lại game
+        SaveData data = SaveSystem.Load(saveSlot) ?? new SaveData();
+        data.isTransformedClass = value;
+        SaveSystem.Save(data, saveSlot);
+        Debug.Log($"[GameSaveManager] SetTransformedClass({value}) — Đã lưu.");
+    }
+
+    /// <summary>
     /// Collects data from all game systems and writes a save file.
     /// Call this when the player pauses, exits a dungeon, etc.
     /// </summary>
@@ -123,6 +270,11 @@ public class GameSaveManager : MonoBehaviour
         data.currentMana = Mathf.Max(0, playerStats.currentMana);
 
         // World position & Map ID
+        string activeSceneName = UnityEngine.SceneManagement.SceneManager.GetActiveScene().name;
+        if (activeSceneName != "MainMenu")
+        {
+            currentMapID = activeSceneName;
+        }
         data.playerPosX = playerStats.transform.position.x;
         data.playerPosY = playerStats.transform.position.y;
         data.lastMapID = currentMapID;
@@ -133,13 +285,39 @@ public class GameSaveManager : MonoBehaviour
         // Equipment (trang bị đang mặc)
         CollectEquipmentData(data);
 
+        // Quest System
+        if (QuestManager.Instance != null)
+        {
+            data.questSaves = QuestManager.Instance.GetSaveData();
+            data.unlockedMapIDs = QuestManager.Instance.GetUnlockedMapIDs();
+        }
+
+        // Class Advancement
+        var combat = FindFirstObjectByType<Player_CombatBase>();
+        data.isTransformedClass = combat != null && combat.isTransformed;
+
+        // Pet & Egg Incubator System
+        CollectPetData(data);
+
+        // Skill Tree System
+        if (RPG.SkillTree.SkillTreeManager.Instance != null)
+        {
+            data.skillTreeJson = RPG.SkillTree.SkillTreeManager.Instance.SerializeData();
+        }
+
+        // Onboarding / Tutorial System
+        if (TutorialManager.Instance != null)
+        {
+            TutorialManager.Instance.WriteSaveData(data);
+        }
+
         SaveSystem.Save(data, saveSlot);
     }
 
     /// <summary>
     /// Reads the save file and applies data back to all game systems.
     /// </summary>
-    public void LoadGame()
+    public void LoadGame(bool restorePosition = true)
     {
         if (!ValidateReferences()) return;
 
@@ -159,73 +337,88 @@ public class GameSaveManager : MonoBehaviour
         if (playerStats.currentHealth <= 0) playerStats.currentHealth = 1;
         playerStats.RefreshUI();
 
-        // World position
-        playerStats.transform.position = new UnityEngine.Vector3(
-            data.playerPosX,
-            data.playerPosY,
-            playerStats.transform.position.z
-        );
+        // Quest System (Load lại trạng thái nhiệm vụ & unlocked maps)
+        if (QuestManager.Instance != null)
+        {
+            if (data.questSaves != null)
+                QuestManager.Instance.LoadSaveData(data.questSaves);
+            if (data.unlockedMapIDs != null)
+                QuestManager.Instance.SetUnlockedMapIDs(data.unlockedMapIDs);
+        }
 
-        // Map Boundary & Camera Recovery — dùng Coroutine để chờ Cinemachine init xong
-        currentMapID = data.lastMapID;
-        if (string.IsNullOrEmpty(currentMapID)) currentMapID = "MainMap";
-        Debug.Log($"[Save/Load] Đang load Map ID: {currentMapID}");
-        StartCoroutine(ApplyCameraConfinerDelayed(currentMapID));
+        // Class Advancement — khôi phục trạng thái chuyển dạng (không mất)
+        if (data.isTransformedClass)
+            SetTransformedClass(true);
+
+        // World position & Camera boundary
+        if (restorePosition)
+        {
+            playerStats.transform.position = new UnityEngine.Vector3(
+                data.playerPosX,
+                data.playerPosY,
+                playerStats.transform.position.z
+            );
+
+            currentMapID = data.lastMapID;
+            if (string.IsNullOrEmpty(currentMapID)) currentMapID = "MainMap";
+
+            // Tự động sửa lỗi nếu Player ở ngoài giới hạn bản đồ (Auto-Fix out of bounds)
+            if (MapBoundaryManager.Current != null && MapBoundaryManager.Current.BoundaryCollider != null)
+            {
+                UnityEngine.Vector2 playerPos2D = new UnityEngine.Vector2(playerStats.transform.position.x, playerStats.transform.position.y);
+                if (!MapBoundaryManager.Current.IsInsideBoundary(playerPos2D))
+                {
+                    UnityEngine.Vector3 safePos = MapBoundaryManager.Current.DefaultSpawnPoint != null
+                        ? MapBoundaryManager.Current.DefaultSpawnPoint.position
+                        : new UnityEngine.Vector3(respawnPosition.x, respawnPosition.y, playerStats.transform.position.z);
+
+                    UnityEngine.Debug.LogWarning($"[GameSaveManager] Phát hiện Player ở ngoài giới hạn bản đồ (tại {playerPos2D}). Đưa về vị trí an toàn: {safePos}");
+                    playerStats.transform.position = safePos;
+                }
+            }
+
+            Debug.Log($"[Save/Load] Đang load Map ID: {currentMapID}");
+            MapBoundaryManager.Current?.ApplyBoundaryToCamera();
+        }
+        else
+        {
+            // Nếu không khôi phục vị trí (chuyển cảnh), kích hoạt cập nhật Camera Confiner cho Scene mới
+            MapBoundaryManager.Current?.ApplyBoundaryToCamera();
+        }
 
         // Inventory
         ApplyInventoryData(data);
 
         // Equipment (trang bị đang mặc) - load SAU inventory để tránh conflict
         ApplyEquipmentData(data);
-    }
 
-    /// <summary>
-    /// Delay gán Camera Confiner để đảm bảo Cinemachine đã khởi tạo xong.
-    /// Gán nhiều lần qua nhiều frame để chống Cinemachine override.
-    /// </summary>
-    private System.Collections.IEnumerator ApplyCameraConfinerDelayed(string mapID)
-    {
-        MapBoundaryConfig mapConfig = mapConfigs.Find(m => m.mapID == mapID);
-        if (mapConfig == null || mapConfig.mapBoundary == null)
+        // Pet & Incubator System
+        ApplyPetData(data);
+
+        // Skill Tree System
+        if (RPG.SkillTree.SkillTreeManager.Instance != null && !string.IsNullOrEmpty(data.skillTreeJson))
         {
-            Debug.LogError($"[Save/Load] LỖI: Chưa cấu hình Map Boundary cho Map ID: {mapID} trong GameSaveManager!");
-            yield break;
+            RPG.SkillTree.SkillTreeManager.Instance.DeserializeData(data.skillTreeJson);
         }
 
-        // Gán ngay lần 1 (cho nhanh)
-        ApplyCameraConfiner(mapConfig);
-
-        // Chờ hết frame hiện tại
-        yield return new WaitForEndOfFrame();
-        ApplyCameraConfiner(mapConfig);
-
-        // Chờ thêm 1 frame nữa (Cinemachine thường init trong LateUpdate)
-        yield return null;
-        ApplyCameraConfiner(mapConfig);
-
-        Debug.Log($"[Save/Load] Camera Confiner đã gán xong cho {mapID} (sau delay)");
-    }
-
-    private void ApplyCameraConfiner(MapBoundaryConfig mapConfig)
-    {
-        Unity.Cinemachine.CinemachineConfiner2D confiner = FindFirstObjectByType<Unity.Cinemachine.CinemachineConfiner2D>();
-        if (confiner == null) return;
-
-        confiner.BoundingShape2D = mapConfig.mapBoundary;
-        confiner.InvalidateBoundingShapeCache();
-
-        // Ép camera dịch chuyển ngay lập tức theo player
-        Unity.Cinemachine.CinemachineCamera cam = confiner.GetComponent<Unity.Cinemachine.CinemachineCamera>();
-        if (cam != null && playerStats != null)
-            cam.ForceCameraPosition(playerStats.transform.position, cam.transform.rotation);
+        // Onboarding / Tutorial System
+        if (TutorialManager.Instance != null)
+        {
+            TutorialManager.Instance.LoadSaveData(data);
+        }
     }
 
     /// <summary>
-    /// Deletes the current slot's save file.
+    /// Deletes the current slot's save file and resets story intro state.
     /// </summary>
     public void DeleteSave()
     {
         SaveSystem.Delete(saveSlot);
+        StoryIntroController.ResetStoryWatched();
+        if (TutorialManager.Instance != null)
+        {
+            TutorialManager.Instance.ResetTutorialState(saveImmediately: false);
+        }
     }
 
     // -------------------------------------------------------------------------
@@ -248,10 +441,10 @@ public class GameSaveManager : MonoBehaviour
             }
             else
             {
-                // ưu tiên dùng id, fallback sang itemName
+                // Ưu tiên dùng id, fallback sang itemName hoặc asset name
                 string key = !string.IsNullOrEmpty(slot.Item.id)
                     ? slot.Item.id
-                    : slot.Item.itemName;
+                    : (!string.IsNullOrEmpty(slot.Item.itemName) ? slot.Item.itemName : slot.Item.name);
                 data.inventoryItemIDs.Add(key);
                 data.inventoryItemAmounts.Add(slot.Amount);
             }
@@ -347,18 +540,20 @@ public class GameSaveManager : MonoBehaviour
         Debug.Log($"[GameSaveManager] Đã load {data.equipmentSlotNames.Count} trang bị.");
     }
 
-    private void ResolveReferences()
+    public void ResolveReferences()
     {
-        // Only auto-find if not already assigned via Inspector.
-        if (playerStats      == null) playerStats      = FindFirstObjectByType<PlayerStats>();
-        if (playerLevel      == null) playerLevel      = FindFirstObjectByType<PlayerLevel>();
-        if (playerWallet     == null) playerWallet     = FindFirstObjectByType<PlayerWallet>();
+        if (playerStats == null) playerStats = FindFirstObjectByType<PlayerStats>();
+        if (playerLevel == null) playerLevel = FindFirstObjectByType<PlayerLevel>();
+        if (playerWallet == null) playerWallet = FindFirstObjectByType<PlayerWallet>();
         if (inventoryManager == null) inventoryManager = FindFirstObjectByType<InventoryManager>();
         if (equipmentManager == null) equipmentManager = FindFirstObjectByType<EquipmentManager>();
     }
 
     private bool ValidateReferences()
     {
+        // Tự động tìm lại các tham chiếu nếu chưa có
+        ResolveReferences();
+
         bool valid = true;
 
         if (playerStats      == null) { Debug.LogError("[GameSaveManager] Missing PlayerStats.");      valid = false; }
@@ -369,5 +564,86 @@ public class GameSaveManager : MonoBehaviour
         if (equipmentManager == null) Debug.LogWarning("[GameSaveManager] EquipmentManager not found, equipment sẽ không được lưu.");
 
         return valid;
+    }
+
+    private void CollectPetData(SaveData data)
+    {
+        if (RPG.Pet.PetManager.Instance != null)
+        {
+            var petMgr = RPG.Pet.PetManager.Instance;
+            data.activePetType = petMgr.ActivePetData != null ? (int)petMgr.ActivePetData.PetType : 0;
+            data.ownedPetTypes.Clear();
+            foreach (var type in petMgr.OwnedPetTypes)
+            {
+                data.ownedPetTypes.Add((int)type);
+            }
+        }
+
+        if (RPG.Pet.PetEggInventory.Instance != null)
+        {
+            var eggInv = RPG.Pet.PetEggInventory.Instance;
+            data.eggInventoryAssetNames.Clear();
+            foreach (var egg in eggInv.EggInventory)
+            {
+                if (egg != null) data.eggInventoryAssetNames.Add(egg.name);
+            }
+
+            data.incubatorEggAssetNames.Clear();
+            data.incubatorEndTicks.Clear();
+            foreach (var slot in eggInv.IncubatorSlots)
+            {
+                if (slot != null && slot.IsOccupied && slot.CurrentEggData != null)
+                {
+                    data.incubatorEggAssetNames.Add(slot.CurrentEggData.name);
+                    data.incubatorEndTicks.Add(slot.EndTimeTicks);
+                }
+                else
+                {
+                    data.incubatorEggAssetNames.Add(string.Empty);
+                    data.incubatorEndTicks.Add(0);
+                }
+            }
+        }
+    }
+
+    private void ApplyPetData(SaveData data)
+    {
+        if (RPG.Pet.PetManager.Instance != null)
+        {
+            List<RPG.Pet.PetType> ownedList = new List<RPG.Pet.PetType>();
+            if (data.ownedPetTypes != null)
+            {
+                foreach (int t in data.ownedPetTypes)
+                {
+                    ownedList.Add((RPG.Pet.PetType)t);
+                }
+            }
+            RPG.Pet.PetManager.Instance.LoadSaveData((RPG.Pet.PetType)data.activePetType, ownedList);
+        }
+
+        if (RPG.Pet.PetEggInventory.Instance != null)
+        {
+            var eggInv = RPG.Pet.PetEggInventory.Instance;
+            List<RPG.Pet.PetEggData> loadedEggs = new List<RPG.Pet.PetEggData>();
+            if (data.eggInventoryAssetNames != null)
+            {
+                foreach (string name in data.eggInventoryAssetNames)
+                {
+                    var egg = eggInv.GetEggDataByName(name);
+                    if (egg != null) loadedEggs.Add(egg);
+                }
+            }
+
+            List<RPG.Pet.PetEggData> incubatorEggs = new List<RPG.Pet.PetEggData>();
+            if (data.incubatorEggAssetNames != null)
+            {
+                foreach (string name in data.incubatorEggAssetNames)
+                {
+                    incubatorEggs.Add(eggInv.GetEggDataByName(name));
+                }
+            }
+
+            eggInv.LoadSaveData(loadedEggs, incubatorEggs, data.incubatorEndTicks);
+        }
     }
 }

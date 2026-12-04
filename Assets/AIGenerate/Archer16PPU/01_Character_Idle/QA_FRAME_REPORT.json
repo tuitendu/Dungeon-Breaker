@@ -1,0 +1,627 @@
+{
+  "status": "PASS",
+  "reference_frame_px": [
+    64,
+    64
+  ],
+  "pixels_per_unit": 16,
+  "filter_mode": "Point",
+  "expected": {
+    "Down": 7,
+    "Left": 7,
+    "Right": 7,
+    "Up": 3
+  },
+  "palette_policy": "project Swordsman character + project desert/grassland greens",
+  "directions": {
+    "Down": {
+      "frame_count": 7,
+      "distinct_frames": 7,
+      "mean_preserved_original_pct": 71.0,
+      "frame_stats": [
+        {
+          "frame": 0,
+          "bbox": [
+            21,
+            18,
+            41,
+            47
+          ],
+          "source_bbox": [
+            19,
+            20,
+            39,
+            47
+          ],
+          "opaque_pixels": 444,
+          "color_count": 30,
+          "alpha_values": [
+            0,
+            89,
+            255
+          ],
+          "source_pixels_kept_pct": 69.6,
+          "hash": "dd8d52b1dc69f2e54df14ffe7caea3778387de366ddd209d87d5e6afbe79ba58"
+        },
+        {
+          "frame": 1,
+          "bbox": [
+            21,
+            18,
+            41,
+            47
+          ],
+          "source_bbox": [
+            19,
+            20,
+            39,
+            47
+          ],
+          "opaque_pixels": 444,
+          "color_count": 29,
+          "alpha_values": [
+            0,
+            89,
+            255
+          ],
+          "source_pixels_kept_pct": 69.6,
+          "hash": "703488117511b3188089fbb1327d49729caaa967595cb0b56ef23dace08c9168"
+        },
+        {
+          "frame": 2,
+          "bbox": [
+            21,
+            18,
+            41,
+            47
+          ],
+          "source_bbox": [
+            19,
+            20,
+            39,
+            47
+          ],
+          "opaque_pixels": 444,
+          "color_count": 27,
+          "alpha_values": [
+            0,
+            89,
+            255
+          ],
+          "source_pixels_kept_pct": 69.6,
+          "hash": "070b7a84de7d49dea0e8751b185627ded3f9acd92de18df4c3e1996b99f125f6"
+        },
+        {
+          "frame": 3,
+          "bbox": [
+            22,
+            18,
+            42,
+            47
+          ],
+          "source_bbox": [
+            20,
+            20,
+            39,
+            47
+          ],
+          "opaque_pixels": 441,
+          "color_count": 30,
+          "alpha_values": [
+            0,
+            89,
+            255
+          ],
+          "source_pixels_kept_pct": 71.9,
+          "hash": "67c22c21eb707045c2b24bde5f117b2615c21cd14495a2954f65b90295bd0bea"
+        },
+        {
+          "frame": 4,
+          "bbox": [
+            22,
+            18,
+            42,
+            47
+          ],
+          "source_bbox": [
+            20,
+            20,
+            39,
+            47
+          ],
+          "opaque_pixels": 444,
+          "color_count": 30,
+          "alpha_values": [
+            0,
+            89,
+            255
+          ],
+          "source_pixels_kept_pct": 72.2,
+          "hash": "3abad996a1863ca96dc9f016b647fe883b00d066f634f836ec33a0bd790c276b"
+        },
+        {
+          "frame": 5,
+          "bbox": [
+            22,
+            18,
+            42,
+            47
+          ],
+          "source_bbox": [
+            20,
+            20,
+            39,
+            47
+          ],
+          "opaque_pixels": 444,
+          "color_count": 29,
+          "alpha_values": [
+            0,
+            89,
+            255
+          ],
+          "source_pixels_kept_pct": 72.2,
+          "hash": "799fffbbec65dc94dd85fcfb7fdee06e7a8761050d01a7dfbfc84d43b806b472"
+        },
+        {
+          "frame": 6,
+          "bbox": [
+            22,
+            18,
+            42,
+            47
+          ],
+          "source_bbox": [
+            20,
+            20,
+            39,
+            47
+          ],
+          "opaque_pixels": 444,
+          "color_count": 27,
+          "alpha_values": [
+            0,
+            89,
+            255
+          ],
+          "source_pixels_kept_pct": 72.2,
+          "hash": "201d0d13593b188a21b6579bf26647c414ff920d7344a6230b1e72283d1c7c0f"
+        }
+      ],
+      "original_sha256": "f71676e736f3fdebb8e01983c87088ad79cfa48447245a4fa3ba631fb1708672"
+    },
+    "Left": {
+      "frame_count": 7,
+      "distinct_frames": 7,
+      "mean_preserved_original_pct": 68.0,
+      "frame_stats": [
+        {
+          "frame": 0,
+          "bbox": [
+            20,
+            19,
+            41,
+            47
+          ],
+          "source_bbox": [
+            22,
+            19,
+            39,
+            47
+          ],
+          "opaque_pixels": 403,
+          "color_count": 32,
+          "alpha_values": [
+            0,
+            89,
+            255
+          ],
+          "source_pixels_kept_pct": 67.1,
+          "hash": "c65181d88aeff401f32e4188fb9d8f0737e8b9d9af881dee102c5d7862a9cd57"
+        },
+        {
+          "frame": 1,
+          "bbox": [
+            20,
+            19,
+            41,
+            47
+          ],
+          "source_bbox": [
+            22,
+            19,
+            39,
+            47
+          ],
+          "opaque_pixels": 403,
+          "color_count": 31,
+          "alpha_values": [
+            0,
+            89,
+            255
+          ],
+          "source_pixels_kept_pct": 67.1,
+          "hash": "d2f8de6c34fcb858b130ec20cbeadb2ed8e7bee0f8af3da039fd1681bca0ea27"
+        },
+        {
+          "frame": 2,
+          "bbox": [
+            20,
+            19,
+            41,
+            47
+          ],
+          "source_bbox": [
+            22,
+            19,
+            39,
+            47
+          ],
+          "opaque_pixels": 403,
+          "color_count": 29,
+          "alpha_values": [
+            0,
+            89,
+            255
+          ],
+          "source_pixels_kept_pct": 67.1,
+          "hash": "310629513079f0c943c115b1a6f055e72e2edf988fa17de3c40c408c6e4e46d2"
+        },
+        {
+          "frame": 3,
+          "bbox": [
+            20,
+            19,
+            41,
+            47
+          ],
+          "source_bbox": [
+            23,
+            19,
+            39,
+            47
+          ],
+          "opaque_pixels": 403,
+          "color_count": 31,
+          "alpha_values": [
+            0,
+            89,
+            255
+          ],
+          "source_pixels_kept_pct": 67.7,
+          "hash": "c86104c7965b3d249046062b6001ea7f1ad0e7246bacdb514fbf1563564ebe3c"
+        },
+        {
+          "frame": 4,
+          "bbox": [
+            21,
+            19,
+            42,
+            47
+          ],
+          "source_bbox": [
+            23,
+            19,
+            39,
+            47
+          ],
+          "opaque_pixels": 412,
+          "color_count": 30,
+          "alpha_values": [
+            0,
+            89,
+            255
+          ],
+          "source_pixels_kept_pct": 69.1,
+          "hash": "af78f0a5faf74548416723c77c5ee2b1c8821e7cb93ed95c9b468a29741c007c"
+        },
+        {
+          "frame": 5,
+          "bbox": [
+            21,
+            19,
+            42,
+            47
+          ],
+          "source_bbox": [
+            23,
+            19,
+            39,
+            47
+          ],
+          "opaque_pixels": 412,
+          "color_count": 29,
+          "alpha_values": [
+            0,
+            89,
+            255
+          ],
+          "source_pixels_kept_pct": 69.1,
+          "hash": "47ae8ff4763c11dac2762cb15184b25b8f85c4a10418e8579d4ac69f1061b446"
+        },
+        {
+          "frame": 6,
+          "bbox": [
+            21,
+            19,
+            42,
+            47
+          ],
+          "source_bbox": [
+            23,
+            19,
+            39,
+            47
+          ],
+          "opaque_pixels": 412,
+          "color_count": 27,
+          "alpha_values": [
+            0,
+            89,
+            255
+          ],
+          "source_pixels_kept_pct": 69.1,
+          "hash": "f4ba38662f2bd1b051e2f5d9baab4a7605caf3babb75e21bb6acd904afa09c3e"
+        }
+      ],
+      "original_sha256": "4df629720d8ddd2cce92bc88764c6faaf2e3642ba8ebd1a3a312f1c9922bbf12"
+    },
+    "Right": {
+      "frame_count": 7,
+      "distinct_frames": 7,
+      "mean_preserved_original_pct": 73.9,
+      "frame_stats": [
+        {
+          "frame": 0,
+          "bbox": [
+            24,
+            19,
+            45,
+            47
+          ],
+          "source_bbox": [
+            24,
+            19,
+            41,
+            47
+          ],
+          "opaque_pixels": 410,
+          "color_count": 34,
+          "alpha_values": [
+            0,
+            89,
+            255
+          ],
+          "source_pixels_kept_pct": 73.9,
+          "hash": "a7aa1f2c0a37a46ce6aabdc29b011dd134d4d5754f3c0d042ad4303711422018"
+        },
+        {
+          "frame": 1,
+          "bbox": [
+            24,
+            19,
+            45,
+            47
+          ],
+          "source_bbox": [
+            24,
+            19,
+            41,
+            47
+          ],
+          "opaque_pixels": 410,
+          "color_count": 33,
+          "alpha_values": [
+            0,
+            89,
+            255
+          ],
+          "source_pixels_kept_pct": 73.9,
+          "hash": "bf8fa6cf8c10bd6d56c96b2c47eb85a14d36a1a9b5383a26f884def4eba746cd"
+        },
+        {
+          "frame": 2,
+          "bbox": [
+            24,
+            19,
+            45,
+            47
+          ],
+          "source_bbox": [
+            24,
+            19,
+            41,
+            47
+          ],
+          "opaque_pixels": 410,
+          "color_count": 31,
+          "alpha_values": [
+            0,
+            89,
+            255
+          ],
+          "source_pixels_kept_pct": 73.9,
+          "hash": "bb72bcd7082f98abba610e71ea07d11f58f6145b7066a10134671b9fb0809ed0"
+        },
+        {
+          "frame": 3,
+          "bbox": [
+            24,
+            19,
+            45,
+            47
+          ],
+          "source_bbox": [
+            24,
+            19,
+            40,
+            47
+          ],
+          "opaque_pixels": 413,
+          "color_count": 34,
+          "alpha_values": [
+            0,
+            89,
+            255
+          ],
+          "source_pixels_kept_pct": 73.3,
+          "hash": "9b42ad8efe1344b12b7b34fe6ed6a35b77401eaba8998c641bb0ee97f1a48a00"
+        },
+        {
+          "frame": 4,
+          "bbox": [
+            24,
+            19,
+            45,
+            47
+          ],
+          "source_bbox": [
+            24,
+            19,
+            39,
+            47
+          ],
+          "opaque_pixels": 412,
+          "color_count": 34,
+          "alpha_values": [
+            0,
+            89,
+            255
+          ],
+          "source_pixels_kept_pct": 74.1,
+          "hash": "6f4c20a6152996cc69fd1d938e236c72553abf43acc0f98af0bc271f825bf50c"
+        },
+        {
+          "frame": 5,
+          "bbox": [
+            24,
+            19,
+            45,
+            47
+          ],
+          "source_bbox": [
+            24,
+            19,
+            39,
+            47
+          ],
+          "opaque_pixels": 412,
+          "color_count": 33,
+          "alpha_values": [
+            0,
+            89,
+            255
+          ],
+          "source_pixels_kept_pct": 74.1,
+          "hash": "c376c47bd01dbbd3120bd66a7382b9a85ece6172ecafb52d83fa19cf8a27e64b"
+        },
+        {
+          "frame": 6,
+          "bbox": [
+            24,
+            19,
+            45,
+            47
+          ],
+          "source_bbox": [
+            24,
+            19,
+            39,
+            47
+          ],
+          "opaque_pixels": 412,
+          "color_count": 31,
+          "alpha_values": [
+            0,
+            89,
+            255
+          ],
+          "source_pixels_kept_pct": 74.1,
+          "hash": "5b5ea31af26bd97c7c7e35f4356c8d18820d6cce9fce1e9e2321f80ee0c35ded"
+        }
+      ],
+      "original_sha256": "95b94b474fb077f3a2874f47b2d7d959ace3e79d72ec9fd05d5034d2a08f9518"
+    },
+    "Up": {
+      "frame_count": 3,
+      "distinct_frames": 3,
+      "mean_preserved_original_pct": 34.3,
+      "frame_stats": [
+        {
+          "frame": 0,
+          "bbox": [
+            22,
+            19,
+            42,
+            47
+          ],
+          "source_bbox": [
+            24,
+            20,
+            44,
+            47
+          ],
+          "opaque_pixels": 430,
+          "color_count": 22,
+          "alpha_values": [
+            0,
+            89,
+            255
+          ],
+          "source_pixels_kept_pct": 36.1,
+          "hash": "e0a66f16984d9567553b13088664b92fba035e7e44a898c14335b59be94f8e1d"
+        },
+        {
+          "frame": 1,
+          "bbox": [
+            22,
+            19,
+            42,
+            47
+          ],
+          "source_bbox": [
+            24,
+            20,
+            44,
+            47
+          ],
+          "opaque_pixels": 423,
+          "color_count": 23,
+          "alpha_values": [
+            0,
+            89,
+            255
+          ],
+          "source_pixels_kept_pct": 33.3,
+          "hash": "19a1a54493208db58262b637bc501087489fa9565a543eb04e656017f50cef1b"
+        },
+        {
+          "frame": 2,
+          "bbox": [
+            22,
+            19,
+            42,
+            47
+          ],
+          "source_bbox": [
+            24,
+            20,
+            44,
+            47
+          ],
+          "opaque_pixels": 423,
+          "color_count": 23,
+          "alpha_values": [
+            0,
+            89,
+            255
+          ],
+          "source_pixels_kept_pct": 33.5,
+          "hash": "1242b95fb0ba487bfaa81d9a0866ba31f8b9f10452bf1e593930f7ea02cf13a5"
+        }
+      ],
+      "original_sha256": "2518e3692fa070d09716ccccdc9488f94fe98b13e723cb8deb2e3cf1b9ee97cc"
+    }
+  },
+  "issues": []
+}

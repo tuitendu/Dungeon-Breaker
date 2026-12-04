@@ -38,7 +38,7 @@ public class ShopSlotUI : MonoBehaviour
 
         // Hiển thị tên item
         if (itemNameText != null)
-            itemNameText.text = data.item != null ? data.item.itemName : "???";
+            itemNameText.text = data.item == null ? "???" : data.item is EquipmentItemData ? data.item.itemName.ToUpperInvariant() : data.item.itemName;
 
         // Hiển thị giá
         if (priceText != null)

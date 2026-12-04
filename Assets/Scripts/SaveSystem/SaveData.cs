@@ -33,4 +33,32 @@ public class SaveData
     // equipmentSlotNames stores the EquipmentSlot enum name (e.g. "Weapon", "Armor").
     public List<string> equipmentSlotNames = new List<string>();
     public List<string> equipmentItemIDs   = new List<string>();
+
+    // ---- Quest System ----
+    // Luu trang thai tung quest: state, progress, claimed time.
+    public List<QuestSaveEntry> questSaves = new List<QuestSaveEntry>();
+    public List<int> unlockedMapIDs = new List<int>();
+
+    // ---- Class Advancement (Chuyển Dạng / Thức Tỉnh) ----
+    // Lưu trạng thái Player đã Chuyển Dạng sang Class cao hơn chưa.
+    public bool isTransformedClass = false;
+
+    // ---- Pet System ----
+    public int activePetType = 0;
+    public List<int> ownedPetTypes = new List<int>();
+
+    // ---- Pet Egg & Incubator System ----
+    public List<string> eggInventoryAssetNames = new List<string>();
+    public List<long> incubatorEndTicks = new List<long>();
+    public List<string> incubatorEggAssetNames = new List<string>();
+
+    // ---- Skill Tree System ----
+    public string skillTreeJson = "";
+
+    // ---- Onboarding / Tutorial System ----
+    public int  tutorialStepIndex   = 0;
+    public bool tutorialCompleted   = false;
+    public bool tutorialSkipped     = false;
+    public bool tutorialStarterGift = false;
+    public bool tutorialMap2Shown   = false;
 }

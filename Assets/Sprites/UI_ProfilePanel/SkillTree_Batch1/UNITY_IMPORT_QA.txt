@@ -1,0 +1,13 @@
+﻿Skill Tree Batch 1 — Unity Sprite Import QA
+Sprite Single | Point | PPU 16 | Compression None | MipMaps Off | Clamp | Border zero
+PASS Branch_Warrior_32x32.png | expected 32x32 | sprite 32x32
+PASS Branch_Luck_32x32.png | expected 32x32 | sprite 32x32
+PASS Branch_Defense_32x32.png | expected 32x32 | sprite 32x32
+PASS Branch_Mystic_32x32.png | expected 32x32 | sprite 32x32
+PASS Node_Locked_64x64.png | expected 64x64 | sprite 64x64
+PASS Node_Available_64x64.png | expected 64x64 | sprite 64x64
+PASS Node_Unlocked_64x64.png | expected 64x64 | sprite 64x64
+PASS Node_Selected_64x64.png | expected 64x64 | sprite 64x64
+PASS Node_Maxed_64x64.png | expected 64x64 | sprite 64x64
+PASS Lock_Overlay_32x32.png | expected 32x32 | sprite 32x32
+SUMMARY: 10 PASS / 0 FAIL (10 expected)

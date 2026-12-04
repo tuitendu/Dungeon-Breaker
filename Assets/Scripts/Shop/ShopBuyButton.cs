@@ -8,6 +8,8 @@ using UnityEngine.UI;
 /// </summary>
 public class ShopBuyButton : MonoBehaviour
 {
+    public static event System.Action<ItemData, int> OnItemPurchased;
+
     [Header("Item được bán")]
     public ItemData item;       // Kéo ItemData (ScriptableObject) vào đây
     public int price = 100;     // Giá vàng
@@ -59,6 +61,7 @@ public class ShopBuyButton : MonoBehaviour
         // 4. Trừ vàng và log thành công
         wallet.RemoveGold(price);
         Debug.Log($"[ShopBuyButton] Mua thành công: {item.itemName} x{amount} (-{price}G)");
+        OnItemPurchased?.Invoke(item, amount);
 
         // 5. Lưu game ngay lập tức để item không bị mất khi load lại
         if (GameSaveManager.Instance != null)

@@ -1248,10 +1248,10 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -1303,12 +1303,12 @@ TextureImporter:
       name: spots_lianas_0
       rect:
         serializedVersion: 2
-        x: 237
-        y: 534
-        width: 6
-        height: 6
+        x: 238
+        y: 535
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1325,12 +1325,12 @@ TextureImporter:
       name: spots_lianas_1
       rect:
         serializedVersion: 2
-        x: 268
-        y: 533
-        width: 8
-        height: 7
+        x: 269
+        y: 534
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1347,12 +1347,12 @@ TextureImporter:
       name: spots_lianas_2
       rect:
         serializedVersion: 2
-        x: 300
-        y: 538
-        width: 8
-        height: 6
+        x: 301
+        y: 539
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1369,12 +1369,12 @@ TextureImporter:
       name: spots_lianas_3
       rect:
         serializedVersion: 2
-        x: 10
-        y: 522
-        width: 10
-        height: 11
+        x: 11
+        y: 523
+        width: 8
+        height: 9
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1391,12 +1391,12 @@ TextureImporter:
       name: spots_lianas_4
       rect:
         serializedVersion: 2
-        x: 43
-        y: 524
-        width: 9
-        height: 9
+        x: 44
+        y: 525
+        width: 7
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1413,12 +1413,12 @@ TextureImporter:
       name: spots_lianas_5
       rect:
         serializedVersion: 2
-        x: 73
-        y: 526
-        width: 8
-        height: 8
+        x: 74
+        y: 527
+        width: 6
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1435,12 +1435,12 @@ TextureImporter:
       name: spots_lianas_6
       rect:
         serializedVersion: 2
-        x: 81
-        y: 525
-        width: 6
+        x: 108
+        y: 527
+        width: 7
         height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1457,12 +1457,12 @@ TextureImporter:
       name: spots_lianas_7
       rect:
         serializedVersion: 2
-        x: 107
-        y: 526
-        width: 9
-        height: 9
+        x: 169
+        y: 519
+        width: 14
+        height: 15
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1479,12 +1479,12 @@ TextureImporter:
       name: spots_lianas_8
       rect:
         serializedVersion: 2
-        x: 138
-        y: 524
-        width: 10
-        height: 8
+        x: 181
+        y: 530
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1501,12 +1501,12 @@ TextureImporter:
       name: spots_lianas_9
       rect:
         serializedVersion: 2
-        x: 168
-        y: 518
-        width: 16
-        height: 17
+        x: 296
+        y: 528
+        width: 8
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1523,12 +1523,12 @@ TextureImporter:
       name: spots_lianas_10
       rect:
         serializedVersion: 2
-        x: 180
-        y: 529
-        width: 6
-        height: 6
+        x: 308
+        y: 532
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1545,12 +1545,12 @@ TextureImporter:
       name: spots_lianas_11
       rect:
         serializedVersion: 2
-        x: 204
-        y: 524
-        width: 8
-        height: 7
+        x: 328
+        y: 532
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1567,12 +1567,12 @@ TextureImporter:
       name: spots_lianas_12
       rect:
         serializedVersion: 2
-        x: 295
-        y: 527
-        width: 10
-        height: 9
+        x: 77
+        y: 522
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1589,12 +1589,12 @@ TextureImporter:
       name: spots_lianas_13
       rect:
         serializedVersion: 2
-        x: 307
-        y: 531
-        width: 6
-        height: 6
+        x: 82
+        y: 526
+        width: 4
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1611,12 +1611,12 @@ TextureImporter:
       name: spots_lianas_14
       rect:
         serializedVersion: 2
-        x: 327
-        y: 531
+        x: 106
+        y: 522
         width: 6
-        height: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1633,12 +1633,12 @@ TextureImporter:
       name: spots_lianas_15
       rect:
         serializedVersion: 2
-        x: 76
-        y: 521
-        width: 6
-        height: 6
+        x: 113
+        y: 523
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1655,12 +1655,12 @@ TextureImporter:
       name: spots_lianas_16
       rect:
         serializedVersion: 2
-        x: 105
-        y: 521
+        x: 139
+        y: 525
         width: 8
-        height: 7
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1677,12 +1677,12 @@ TextureImporter:
       name: spots_lianas_17
       rect:
         serializedVersion: 2
-        x: 112
-        y: 522
+        x: 205
+        y: 525
         width: 6
-        height: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1699,12 +1699,12 @@ TextureImporter:
       name: spots_lianas_18
       rect:
         serializedVersion: 2
-        x: 235
-        y: 518
-        width: 9
-        height: 9
+        x: 236
+        y: 519
+        width: 7
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1721,12 +1721,12 @@ TextureImporter:
       name: spots_lianas_19
       rect:
         serializedVersion: 2
-        x: 263
-        y: 511
-        width: 16
-        height: 17
+        x: 264
+        y: 512
+        width: 14
+        height: 15
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1743,12 +1743,12 @@ TextureImporter:
       name: spots_lianas_20
       rect:
         serializedVersion: 2
-        x: 275
-        y: 522
-        width: 6
-        height: 6
+        x: 276
+        y: 523
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1765,12 +1765,12 @@ TextureImporter:
       name: spots_lianas_21
       rect:
         serializedVersion: 2
-        x: 300
-        y: 516
-        width: 10
-        height: 11
+        x: 301
+        y: 517
+        width: 8
+        height: 9
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1787,12 +1787,12 @@ TextureImporter:
       name: spots_lianas_22
       rect:
         serializedVersion: 2
-        x: 320
-        y: 522
-        width: 7
-        height: 6
+        x: 321
+        y: 523
+        width: 5
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1809,12 +1809,12 @@ TextureImporter:
       name: spots_lianas_23
       rect:
         serializedVersion: 2
-        x: 331
-        y: 520
-        width: 5
-        height: 6
+        x: 332
+        y: 521
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1831,12 +1831,12 @@ TextureImporter:
       name: spots_lianas_24
       rect:
         serializedVersion: 2
-        x: 233
-        y: 513
-        width: 8
-        height: 7
+        x: 234
+        y: 514
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1853,12 +1853,12 @@ TextureImporter:
       name: spots_lianas_25
       rect:
         serializedVersion: 2
-        x: 240
-        y: 514
-        width: 6
-        height: 6
+        x: 241
+        y: 515
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1875,12 +1875,12 @@ TextureImporter:
       name: spots_lianas_26
       rect:
         serializedVersion: 2
-        x: 297
-        y: 514
-        width: 6
-        height: 6
+        x: 298
+        y: 515
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1897,12 +1897,12 @@ TextureImporter:
       name: spots_lianas_27
       rect:
         serializedVersion: 2
-        x: 9
-        y: 491
-        width: 11
-        height: 13
+        x: 10
+        y: 492
+        width: 9
+        height: 11
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1919,12 +1919,12 @@ TextureImporter:
       name: spots_lianas_28
       rect:
         serializedVersion: 2
-        x: 43
-        y: 491
-        width: 12
-        height: 12
+        x: 77
+        y: 498
+        width: 5
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1941,12 +1941,12 @@ TextureImporter:
       name: spots_lianas_29
       rect:
         serializedVersion: 2
-        x: 76
-        y: 497
-        width: 7
-        height: 7
+        x: 138
+        y: 499
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1963,12 +1963,12 @@ TextureImporter:
       name: spots_lianas_30
       rect:
         serializedVersion: 2
-        x: 107
-        y: 491
-        width: 14
-        height: 11
+        x: 233
+        y: 503
+        width: 6
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1985,12 +1985,12 @@ TextureImporter:
       name: spots_lianas_31
       rect:
         serializedVersion: 2
-        x: 137
-        y: 498
-        width: 6
-        height: 6
+        x: 241
+        y: 502
+        width: 4
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2007,12 +2007,12 @@ TextureImporter:
       name: spots_lianas_32
       rect:
         serializedVersion: 2
-        x: 201
-        y: 493
-        width: 9
-        height: 9
+        x: 268
+        y: 501
+        width: 8
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2029,12 +2029,12 @@ TextureImporter:
       name: spots_lianas_33
       rect:
         serializedVersion: 2
-        x: 232
-        y: 502
-        width: 8
-        height: 8
+        x: 300
+        y: 501
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2051,12 +2051,12 @@ TextureImporter:
       name: spots_lianas_34
       rect:
         serializedVersion: 2
-        x: 235
-        y: 497
-        width: 6
-        height: 6
+        x: 44
+        y: 492
+        width: 10
+        height: 10
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2073,12 +2073,12 @@ TextureImporter:
       name: spots_lianas_35
       rect:
         serializedVersion: 2
-        x: 240
-        y: 501
-        width: 6
-        height: 7
+        x: 83
+        y: 493
+        width: 5
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2095,12 +2095,12 @@ TextureImporter:
       name: spots_lianas_36
       rect:
         serializedVersion: 2
-        x: 267
-        y: 500
-        width: 10
-        height: 8
+        x: 108
+        y: 492
+        width: 12
+        height: 9
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2117,12 +2117,12 @@ TextureImporter:
       name: spots_lianas_37
       rect:
         serializedVersion: 2
-        x: 299
-        y: 500
-        width: 8
-        height: 7
+        x: 146
+        y: 494
+        width: 5
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2139,12 +2139,12 @@ TextureImporter:
       name: spots_lianas_38
       rect:
         serializedVersion: 2
-        x: 17
-        y: 488
+        x: 170
+        y: 493
         width: 6
         height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2161,12 +2161,12 @@ TextureImporter:
       name: spots_lianas_39
       rect:
         serializedVersion: 2
-        x: 73
-        y: 488
-        width: 8
+        x: 202
+        y: 494
+        width: 7
         height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2183,12 +2183,12 @@ TextureImporter:
       name: spots_lianas_40
       rect:
         serializedVersion: 2
-        x: 82
-        y: 492
-        width: 7
-        height: 7
+        x: 236
+        y: 498
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2205,12 +2205,12 @@ TextureImporter:
       name: spots_lianas_41
       rect:
         serializedVersion: 2
-        x: 138
+        x: 326
         y: 490
-        width: 6
-        height: 6
+        width: 8
+        height: 9
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2227,12 +2227,12 @@ TextureImporter:
       name: spots_lianas_42
       rect:
         serializedVersion: 2
-        x: 145
-        y: 493
-        width: 7
-        height: 7
+        x: 18
+        y: 489
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2249,12 +2249,12 @@ TextureImporter:
       name: spots_lianas_43
       rect:
         serializedVersion: 2
-        x: 169
-        y: 492
-        width: 8
-        height: 8
+        x: 74
+        y: 489
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2271,12 +2271,12 @@ TextureImporter:
       name: spots_lianas_44
       rect:
         serializedVersion: 2
-        x: 177
+        x: 139
         y: 491
-        width: 6
-        height: 7
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2293,12 +2293,12 @@ TextureImporter:
       name: spots_lianas_45
       rect:
         serializedVersion: 2
-        x: 208
-        y: 490
-        width: 6
-        height: 6
+        x: 178
+        y: 492
+        width: 4
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2315,12 +2315,12 @@ TextureImporter:
       name: spots_lianas_46
       rect:
         serializedVersion: 2
-        x: 235
-        y: 485
-        width: 9
-        height: 9
+        x: 209
+        y: 491
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2337,12 +2337,12 @@ TextureImporter:
       name: spots_lianas_47
       rect:
         serializedVersion: 2
-        x: 265
-        y: 487
+        x: 236
+        y: 486
         width: 7
-        height: 6
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2359,12 +2359,12 @@ TextureImporter:
       name: spots_lianas_48
       rect:
         serializedVersion: 2
-        x: 325
-        y: 489
-        width: 10
-        height: 11
+        x: 266
+        y: 488
+        width: 5
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2381,12 +2381,12 @@ TextureImporter:
       name: spots_lianas_49
       rect:
         serializedVersion: 2
-        x: 242
-        y: 482
-        width: 6
-        height: 6
+        x: 243
+        y: 483
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2403,12 +2403,12 @@ TextureImporter:
       name: spots_lianas_50
       rect:
         serializedVersion: 2
-        x: 272
-        y: 483
-        width: 6
-        height: 6
+        x: 273
+        y: 484
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2425,12 +2425,12 @@ TextureImporter:
       name: spots_lianas_51
       rect:
         serializedVersion: 2
-        x: 298
-        y: 483
-        width: 9
-        height: 9
+        x: 299
+        y: 484
+        width: 7
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2447,12 +2447,12 @@ TextureImporter:
       name: spots_lianas_52
       rect:
         serializedVersion: 2
-        x: 1
-        y: 467
-        width: 11
-        height: 13
+        x: 2
+        y: 468
+        width: 9
+        height: 11
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2469,12 +2469,12 @@ TextureImporter:
       name: spots_lianas_53
       rect:
         serializedVersion: 2
-        x: 18
-        y: 466
-        width: 12
-        height: 12
+        x: 19
+        y: 467
+        width: 10
+        height: 10
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2491,12 +2491,12 @@ TextureImporter:
       name: spots_lianas_54
       rect:
         serializedVersion: 2
-        x: 36
-        y: 473
-        width: 7
-        height: 7
+        x: 37
+        y: 474
+        width: 5
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2513,12 +2513,12 @@ TextureImporter:
       name: spots_lianas_55
       rect:
         serializedVersion: 2
-        x: 42
-        y: 468
-        width: 7
-        height: 7
+        x: 50
+        y: 467
+        width: 12
+        height: 9
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2535,12 +2535,12 @@ TextureImporter:
       name: spots_lianas_56
       rect:
         serializedVersion: 2
-        x: 49
-        y: 466
-        width: 14
-        height: 11
+        x: 66
+        y: 475
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2557,12 +2557,12 @@ TextureImporter:
       name: spots_lianas_57
       rect:
         serializedVersion: 2
-        x: 65
-        y: 474
-        width: 6
-        height: 6
+        x: 74
+        y: 470
+        width: 5
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2579,12 +2579,12 @@ TextureImporter:
       name: spots_lianas_58
       rect:
         serializedVersion: 2
-        x: 73
+        x: 82
         y: 469
-        width: 7
-        height: 7
+        width: 6
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2601,12 +2601,12 @@ TextureImporter:
       name: spots_lianas_59
       rect:
         serializedVersion: 2
-        x: 81
-        y: 468
-        width: 8
-        height: 8
+        x: 98
+        y: 470
+        width: 7
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2623,12 +2623,12 @@ TextureImporter:
       name: spots_lianas_60
       rect:
         serializedVersion: 2
-        x: 89
-        y: 467
-        width: 6
-        height: 7
+        x: 115
+        y: 472
+        width: 5
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2645,12 +2645,12 @@ TextureImporter:
       name: spots_lianas_61
       rect:
         serializedVersion: 2
-        x: 97
-        y: 469
-        width: 9
+        x: 132
+        y: 468
+        width: 8
         height: 9
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2667,12 +2667,12 @@ TextureImporter:
       name: spots_lianas_62
       rect:
         serializedVersion: 2
-        x: 114
+        x: 146
         y: 471
-        width: 7
+        width: 6
         height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2689,12 +2689,12 @@ TextureImporter:
       name: spots_lianas_63
       rect:
         serializedVersion: 2
-        x: 131
-        y: 467
-        width: 10
-        height: 11
+        x: 154
+        y: 470
+        width: 4
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2711,12 +2711,12 @@ TextureImporter:
       name: spots_lianas_64
       rect:
         serializedVersion: 2
-        x: 145
-        y: 470
+        x: 163
+        y: 469
         width: 8
-        height: 8
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2733,12 +2733,12 @@ TextureImporter:
       name: spots_lianas_65
       rect:
         serializedVersion: 2
-        x: 153
-        y: 469
+        x: 213
+        y: 475
         width: 6
-        height: 7
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2755,12 +2755,12 @@ TextureImporter:
       name: spots_lianas_66
       rect:
         serializedVersion: 2
-        x: 162
-        y: 468
-        width: 10
-        height: 8
+        x: 298
+        y: 470
+        width: 6
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2777,12 +2777,12 @@ TextureImporter:
       name: spots_lianas_67
       rect:
         serializedVersion: 2
-        x: 180
-        y: 468
-        width: 8
-        height: 7
+        x: 34
+        y: 465
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2799,12 +2799,12 @@ TextureImporter:
       name: spots_lianas_68
       rect:
         serializedVersion: 2
-        x: 197
+        x: 43
         y: 469
-        width: 6
-        height: 6
+        width: 5
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2821,12 +2821,12 @@ TextureImporter:
       name: spots_lianas_69
       rect:
         serializedVersion: 2
-        x: 212
-        y: 474
-        width: 8
-        height: 7
+        x: 67
+        y: 467
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2843,12 +2843,12 @@ TextureImporter:
       name: spots_lianas_70
       rect:
         serializedVersion: 2
-        x: 268
-        y: 467
-        width: 8
-        height: 7
+        x: 90
+        y: 468
+        width: 4
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2865,12 +2865,12 @@ TextureImporter:
       name: spots_lianas_71
       rect:
         serializedVersion: 2
-        x: 297
-        y: 469
-        width: 8
-        height: 8
+        x: 105
+        y: 467
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2887,12 +2887,12 @@ TextureImporter:
       name: spots_lianas_72
       rect:
         serializedVersion: 2
-        x: 305
+        x: 122
         y: 468
-        width: 6
-        height: 7
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2909,12 +2909,12 @@ TextureImporter:
       name: spots_lianas_73
       rect:
         serializedVersion: 2
-        x: 9
-        y: 464
-        width: 6
-        height: 6
+        x: 149
+        y: 466
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2931,12 +2931,12 @@ TextureImporter:
       name: spots_lianas_74
       rect:
         serializedVersion: 2
-        x: 33
-        y: 464
-        width: 8
-        height: 7
+        x: 181
+        y: 469
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2953,12 +2953,12 @@ TextureImporter:
       name: spots_lianas_75
       rect:
         serializedVersion: 2
-        x: 66
-        y: 466
-        width: 6
-        height: 6
+        x: 198
+        y: 470
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2975,12 +2975,12 @@ TextureImporter:
       name: spots_lianas_76
       rect:
         serializedVersion: 2
-        x: 104
-        y: 466
-        width: 6
-        height: 6
+        x: 208
+        y: 464
+        width: 8
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2997,12 +2997,12 @@ TextureImporter:
       name: spots_lianas_77
       rect:
         serializedVersion: 2
-        x: 121
-        y: 467
-        width: 6
-        height: 6
+        x: 220
+        y: 468
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3019,12 +3019,12 @@ TextureImporter:
       name: spots_lianas_78
       rect:
         serializedVersion: 2
-        x: 148
-        y: 465
+        x: 269
+        y: 468
         width: 6
-        height: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3041,12 +3041,12 @@ TextureImporter:
       name: spots_lianas_79
       rect:
         serializedVersion: 2
-        x: 207
-        y: 463
-        width: 10
-        height: 9
+        x: 306
+        y: 469
+        width: 4
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3063,12 +3063,12 @@ TextureImporter:
       name: spots_lianas_80
       rect:
         serializedVersion: 2
-        x: 219
-        y: 467
-        width: 6
-        height: 6
+        x: 10
+        y: 465
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3085,12 +3085,12 @@ TextureImporter:
       name: spots_lianas_81
       rect:
         serializedVersion: 2
-        x: 237
-        y: 461
-        width: 6
-        height: 6
+        x: 238
+        y: 462
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3107,12 +3107,12 @@ TextureImporter:
       name: spots_lianas_82
       rect:
         serializedVersion: 2
-        x: 321
-        y: 459
-        width: 14
-        height: 11
+        x: 276
+        y: 461
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3129,12 +3129,12 @@ TextureImporter:
       name: spots_lianas_83
       rect:
         serializedVersion: 2
-        x: 131
-        y: 451
-        width: 9
+        x: 322
+        y: 460
+        width: 12
         height: 9
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3151,12 +3151,12 @@ TextureImporter:
       name: spots_lianas_84
       rect:
         serializedVersion: 2
-        x: 148
-        y: 454
-        width: 9
-        height: 9
+        x: 149
+        y: 455
+        width: 7
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3173,12 +3173,12 @@ TextureImporter:
       name: spots_lianas_85
       rect:
         serializedVersion: 2
-        x: 159
-        y: 447
-        width: 16
-        height: 17
+        x: 160
+        y: 448
+        width: 14
+        height: 15
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3195,12 +3195,12 @@ TextureImporter:
       name: spots_lianas_86
       rect:
         serializedVersion: 2
-        x: 171
-        y: 458
-        width: 6
-        height: 6
+        x: 172
+        y: 459
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3217,12 +3217,12 @@ TextureImporter:
       name: spots_lianas_87
       rect:
         serializedVersion: 2
-        x: 180
-        y: 452
-        width: 10
-        height: 11
+        x: 181
+        y: 453
+        width: 8
+        height: 9
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3239,12 +3239,12 @@ TextureImporter:
       name: spots_lianas_88
       rect:
         serializedVersion: 2
-        x: 197
-        y: 453
-        width: 8
-        height: 7
+        x: 215
+        y: 460
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3261,12 +3261,12 @@ TextureImporter:
       name: spots_lianas_89
       rect:
         serializedVersion: 2
-        x: 214
-        y: 459
-        width: 6
-        height: 6
+        x: 264
+        y: 457
+        width: 8
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3283,12 +3283,12 @@ TextureImporter:
       name: spots_lianas_90
       rect:
         serializedVersion: 2
-        x: 263
-        y: 456
-        width: 10
-        height: 9
+        x: 298
+        y: 459
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3305,12 +3305,12 @@ TextureImporter:
       name: spots_lianas_91
       rect:
         serializedVersion: 2
-        x: 275
-        y: 460
+        x: 3
+        y: 451
         width: 6
-        height: 6
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3327,12 +3327,12 @@ TextureImporter:
       name: spots_lianas_92
       rect:
         serializedVersion: 2
-        x: 297
-        y: 458
-        width: 6
-        height: 6
+        x: 10
+        y: 445
+        width: 12
+        height: 11
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3349,12 +3349,12 @@ TextureImporter:
       name: spots_lianas_93
       rect:
         serializedVersion: 2
-        x: 305
-        y: 453
-        width: 7
-        height: 7
+        x: 23
+        y: 447
+        width: 8
+        height: 8
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3371,12 +3371,12 @@ TextureImporter:
       name: spots_lianas_94
       rect:
         serializedVersion: 2
-        x: 2
-        y: 450
-        width: 8
-        height: 6
+        x: 35
+        y: 444
+        width: 16
+        height: 10
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3393,12 +3393,12 @@ TextureImporter:
       name: spots_lianas_95
       rect:
         serializedVersion: 2
-        x: 9
-        y: 444
-        width: 14
-        height: 13
+        x: 53
+        y: 448
+        width: 7
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3415,12 +3415,12 @@ TextureImporter:
       name: spots_lianas_96
       rect:
         serializedVersion: 2
-        x: 22
-        y: 446
-        width: 10
-        height: 10
+        x: 68
+        y: 445
+        width: 12
+        height: 9
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3437,12 +3437,12 @@ TextureImporter:
       name: spots_lianas_97
       rect:
         serializedVersion: 2
-        x: 34
-        y: 443
-        width: 18
-        height: 12
+        x: 112
+        y: 449
+        width: 5
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3459,12 +3459,12 @@ TextureImporter:
       name: spots_lianas_98
       rect:
         serializedVersion: 2
-        x: 52
-        y: 447
-        width: 9
-        height: 8
+        x: 132
+        y: 452
+        width: 7
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3481,12 +3481,12 @@ TextureImporter:
       name: spots_lianas_99
       rect:
         serializedVersion: 2
-        x: 67
-        y: 444
-        width: 14
-        height: 11
+        x: 147
+        y: 450
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3503,12 +3503,12 @@ TextureImporter:
       name: spots_lianas_100
       rect:
         serializedVersion: 2
-        x: 81
-        y: 446
-        width: 9
-        height: 8
+        x: 154
+        y: 451
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3525,12 +3525,12 @@ TextureImporter:
       name: spots_lianas_101
       rect:
         serializedVersion: 2
-        x: 102
-        y: 444
-        width: 12
-        height: 10
+        x: 178
+        y: 451
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3547,12 +3547,12 @@ TextureImporter:
       name: spots_lianas_102
       rect:
         serializedVersion: 2
-        x: 111
-        y: 448
-        width: 7
-        height: 7
+        x: 198
+        y: 454
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3569,12 +3569,12 @@ TextureImporter:
       name: spots_lianas_103
       rect:
         serializedVersion: 2
-        x: 146
-        y: 449
-        width: 8
-        height: 7
+        x: 208
+        y: 451
+        width: 5
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3591,12 +3591,12 @@ TextureImporter:
       name: spots_lianas_104
       rect:
         serializedVersion: 2
-        x: 153
-        y: 450
-        width: 6
-        height: 6
+        x: 299
+        y: 451
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3613,12 +3613,12 @@ TextureImporter:
       name: spots_lianas_105
       rect:
         serializedVersion: 2
-        x: 177
-        y: 450
-        width: 6
-        height: 6
+        x: 306
+        y: 454
+        width: 5
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3635,12 +3635,12 @@ TextureImporter:
       name: spots_lianas_106
       rect:
         serializedVersion: 2
-        x: 207
-        y: 450
+        x: 82
+        y: 447
         width: 7
         height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3657,12 +3657,12 @@ TextureImporter:
       name: spots_lianas_107
       rect:
         serializedVersion: 2
-        x: 218
-        y: 448
-        width: 6
-        height: 6
+        x: 103
+        y: 445
+        width: 10
+        height: 8
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3679,12 +3679,12 @@ TextureImporter:
       name: spots_lianas_108
       rect:
         serializedVersion: 2
-        x: 298
-        y: 450
-        width: 6
-        height: 6
+        x: 219
+        y: 449
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3701,12 +3701,12 @@ TextureImporter:
       name: spots_lianas_109
       rect:
         serializedVersion: 2
-        x: 4
-        y: 439
-        width: 10
-        height: 8
+        x: 5
+        y: 440
+        width: 8
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3723,12 +3723,12 @@ TextureImporter:
       name: spots_lianas_110
       rect:
         serializedVersion: 2
-        x: 21
-        y: 440
-        width: 7
-        height: 6
+        x: 22
+        y: 441
+        width: 5
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3745,12 +3745,12 @@ TextureImporter:
       name: spots_lianas_111
       rect:
         serializedVersion: 2
-        x: 48
-        y: 439
-        width: 15
-        height: 9
+        x: 49
+        y: 440
+        width: 13
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3767,12 +3767,12 @@ TextureImporter:
       name: spots_lianas_112
       rect:
         serializedVersion: 2
-        x: 78
-        y: 440
-        width: 8
-        height: 7
+        x: 79
+        y: 441
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3789,12 +3789,12 @@ TextureImporter:
       name: spots_lianas_113
       rect:
         serializedVersion: 2
-        x: 113
-        y: 442
-        width: 8
-        height: 7
+        x: 114
+        y: 443
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3811,12 +3811,12 @@ TextureImporter:
       name: spots_lianas_114
       rect:
         serializedVersion: 2
-        x: 132
-        y: 436
-        width: 10
-        height: 9
+        x: 133
+        y: 437
+        width: 8
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3833,12 +3833,12 @@ TextureImporter:
       name: spots_lianas_115
       rect:
         serializedVersion: 2
-        x: 148
-        y: 438
-        width: 8
-        height: 7
+        x: 149
+        y: 439
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3855,12 +3855,12 @@ TextureImporter:
       name: spots_lianas_116
       rect:
         serializedVersion: 2
-        x: 161
-        y: 436
-        width: 9
-        height: 9
+        x: 162
+        y: 437
+        width: 7
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3877,12 +3877,12 @@ TextureImporter:
       name: spots_lianas_117
       rect:
         serializedVersion: 2
-        x: 180
-        y: 435
-        width: 11
-        height: 10
+        x: 181
+        y: 436
+        width: 9
+        height: 8
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3899,12 +3899,12 @@ TextureImporter:
       name: spots_lianas_118
       rect:
         serializedVersion: 2
-        x: 199
-        y: 436
-        width: 14
-        height: 11
+        x: 200
+        y: 437
+        width: 12
+        height: 9
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3921,12 +3921,12 @@ TextureImporter:
       name: spots_lianas_119
       rect:
         serializedVersion: 2
-        x: 215
-        y: 439
-        width: 7
-        height: 7
+        x: 216
+        y: 440
+        width: 5
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3943,12 +3943,12 @@ TextureImporter:
       name: spots_lianas_120
       rect:
         serializedVersion: 2
-        x: 298
-        y: 434
-        width: 12
-        height: 12
+        x: 299
+        y: 435
+        width: 10
+        height: 10
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3965,12 +3965,12 @@ TextureImporter:
       name: spots_lianas_121
       rect:
         serializedVersion: 2
-        x: 9
-        y: 420
+        x: 136
+        y: 425
         width: 14
         height: 13
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -3987,12 +3987,12 @@ TextureImporter:
       name: spots_lianas_122
       rect:
         serializedVersion: 2
-        x: 129
-        y: 425
-        width: 7
+        x: 151
+        y: 428
+        width: 8
         height: 8
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4009,12 +4009,12 @@ TextureImporter:
       name: spots_lianas_123
       rect:
         serializedVersion: 2
-        x: 135
-        y: 424
-        width: 16
-        height: 15
+        x: 166
+        y: 421
+        width: 19
+        height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4031,12 +4031,12 @@ TextureImporter:
       name: spots_lianas_124
       rect:
         serializedVersion: 2
-        x: 150
-        y: 427
-        width: 10
-        height: 10
+        x: 193
+        y: 419
+        width: 19
+        height: 15
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4053,12 +4053,12 @@ TextureImporter:
       name: spots_lianas_125
       rect:
         serializedVersion: 2
-        x: 165
-        y: 420
-        width: 21
-        height: 18
+        x: 237
+        y: 428
+        width: 8
+        height: 9
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4075,12 +4075,12 @@ TextureImporter:
       name: spots_lianas_126
       rect:
         serializedVersion: 2
-        x: 192
-        y: 418
-        width: 21
-        height: 17
+        x: 270
+        y: 429
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4097,12 +4097,12 @@ TextureImporter:
       name: spots_lianas_127
       rect:
         serializedVersion: 2
-        x: 214
-        y: 425
-        width: 9
-        height: 9
+        x: 325
+        y: 434
+        width: 5
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4119,12 +4119,12 @@ TextureImporter:
       name: spots_lianas_128
       rect:
         serializedVersion: 2
-        x: 236
-        y: 427
-        width: 10
-        height: 11
+        x: 331
+        y: 429
+        width: 5
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4141,12 +4141,12 @@ TextureImporter:
       name: spots_lianas_129
       rect:
         serializedVersion: 2
-        x: 269
-        y: 428
-        width: 8
-        height: 7
+        x: 3
+        y: 427
+        width: 6
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4163,12 +4163,12 @@ TextureImporter:
       name: spots_lianas_130
       rect:
         serializedVersion: 2
-        x: 324
-        y: 433
-        width: 7
-        height: 7
+        x: 10
+        y: 421
+        width: 12
+        height: 11
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4185,12 +4185,12 @@ TextureImporter:
       name: spots_lianas_131
       rect:
         serializedVersion: 2
-        x: 330
-        y: 428
-        width: 6
-        height: 7
+        x: 23
+        y: 423
+        width: 8
+        height: 8
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4207,12 +4207,12 @@ TextureImporter:
       name: spots_lianas_132
       rect:
         serializedVersion: 2
-        x: 2
-        y: 426
-        width: 8
-        height: 6
+        x: 35
+        y: 421
+        width: 16
+        height: 10
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4229,12 +4229,12 @@ TextureImporter:
       name: spots_lianas_133
       rect:
         serializedVersion: 2
-        x: 22
-        y: 422
-        width: 10
-        height: 10
+        x: 53
+        y: 425
+        width: 7
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4251,12 +4251,12 @@ TextureImporter:
       name: spots_lianas_134
       rect:
         serializedVersion: 2
-        x: 34
-        y: 420
-        width: 18
-        height: 12
+        x: 68
+        y: 421
+        width: 12
+        height: 9
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4273,12 +4273,12 @@ TextureImporter:
       name: spots_lianas_135
       rect:
         serializedVersion: 2
-        x: 52
-        y: 424
-        width: 9
-        height: 8
+        x: 82
+        y: 423
+        width: 7
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4295,12 +4295,12 @@ TextureImporter:
       name: spots_lianas_136
       rect:
         serializedVersion: 2
-        x: 67
+        x: 103
         y: 420
-        width: 14
-        height: 11
+        width: 10
+        height: 8
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4317,12 +4317,12 @@ TextureImporter:
       name: spots_lianas_137
       rect:
         serializedVersion: 2
-        x: 81
-        y: 422
-        width: 9
-        height: 8
+        x: 112
+        y: 424
+        width: 5
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4339,12 +4339,12 @@ TextureImporter:
       name: spots_lianas_138
       rect:
         serializedVersion: 2
-        x: 102
-        y: 419
-        width: 12
-        height: 10
+        x: 130
+        y: 426
+        width: 5
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4361,12 +4361,12 @@ TextureImporter:
       name: spots_lianas_139
       rect:
         serializedVersion: 2
-        x: 111
+        x: 150
         y: 423
-        width: 7
-        height: 7
+        width: 5
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4383,12 +4383,12 @@ TextureImporter:
       name: spots_lianas_140
       rect:
         serializedVersion: 2
-        x: 133
-        y: 417
-        width: 11
-        height: 9
+        x: 215
+        y: 426
+        width: 7
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4405,12 +4405,12 @@ TextureImporter:
       name: spots_lianas_141
       rect:
         serializedVersion: 2
-        x: 149
-        y: 422
-        width: 7
-        height: 6
+        x: 234
+        y: 426
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4427,12 +4427,12 @@ TextureImporter:
       name: spots_lianas_142
       rect:
         serializedVersion: 2
-        x: 233
-        y: 425
-        width: 6
-        height: 6
+        x: 298
+        y: 420
+        width: 9
+        height: 11
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4449,12 +4449,12 @@ TextureImporter:
       name: spots_lianas_143
       rect:
         serializedVersion: 2
-        x: 297
-        y: 419
-        width: 11
-        height: 13
+        x: 322
+        y: 425
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4471,12 +4471,12 @@ TextureImporter:
       name: spots_lianas_144
       rect:
         serializedVersion: 2
-        x: 321
-        y: 424
+        x: 5
+        y: 416
         width: 8
-        height: 7
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4493,12 +4493,12 @@ TextureImporter:
       name: spots_lianas_145
       rect:
         serializedVersion: 2
-        x: 4
-        y: 415
-        width: 10
-        height: 8
+        x: 22
+        y: 417
+        width: 5
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4515,12 +4515,12 @@ TextureImporter:
       name: spots_lianas_146
       rect:
         serializedVersion: 2
-        x: 21
-        y: 416
-        width: 7
-        height: 6
+        x: 49
+        y: 417
+        width: 13
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4537,12 +4537,12 @@ TextureImporter:
       name: spots_lianas_147
       rect:
         serializedVersion: 2
-        x: 48
-        y: 416
-        width: 15
-        height: 9
+        x: 79
+        y: 417
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4559,12 +4559,12 @@ TextureImporter:
       name: spots_lianas_148
       rect:
         serializedVersion: 2
-        x: 78
-        y: 416
-        width: 8
-        height: 7
+        x: 114
+        y: 418
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4581,12 +4581,12 @@ TextureImporter:
       name: spots_lianas_149
       rect:
         serializedVersion: 2
-        x: 113
-        y: 417
-        width: 8
+        x: 134
+        y: 418
+        width: 9
         height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4603,12 +4603,12 @@ TextureImporter:
       name: spots_lianas_150
       rect:
         serializedVersion: 2
-        x: 145
-        y: 418
-        width: 6
-        height: 6
+        x: 146
+        y: 419
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4625,12 +4625,12 @@ TextureImporter:
       name: spots_lianas_151
       rect:
         serializedVersion: 2
-        x: 305
-        y: 416
-        width: 6
-        height: 6
+        x: 306
+        y: 417
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4647,12 +4647,12 @@ TextureImporter:
       name: spots_lianas_152
       rect:
         serializedVersion: 2
-        x: 237
-        y: 406
-        width: 6
-        height: 6
+        x: 238
+        y: 407
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4669,12 +4669,12 @@ TextureImporter:
       name: spots_lianas_153
       rect:
         serializedVersion: 2
-        x: 268
-        y: 405
-        width: 8
-        height: 7
+        x: 269
+        y: 406
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4691,12 +4691,12 @@ TextureImporter:
       name: spots_lianas_154
       rect:
         serializedVersion: 2
-        x: 300
-        y: 410
-        width: 8
-        height: 7
+        x: 301
+        y: 411
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4713,12 +4713,12 @@ TextureImporter:
       name: spots_lianas_155
       rect:
         serializedVersion: 2
-        x: 10
-        y: 394
-        width: 10
-        height: 11
+        x: 11
+        y: 395
+        width: 8
+        height: 9
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4735,12 +4735,12 @@ TextureImporter:
       name: spots_lianas_156
       rect:
         serializedVersion: 2
-        x: 43
-        y: 396
-        width: 9
-        height: 9
+        x: 44
+        y: 397
+        width: 7
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4757,12 +4757,12 @@ TextureImporter:
       name: spots_lianas_157
       rect:
         serializedVersion: 2
-        x: 73
-        y: 398
-        width: 8
-        height: 8
+        x: 74
+        y: 399
+        width: 6
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4779,12 +4779,12 @@ TextureImporter:
       name: spots_lianas_158
       rect:
         serializedVersion: 2
-        x: 81
-        y: 397
-        width: 6
+        x: 108
+        y: 399
+        width: 7
         height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4801,12 +4801,12 @@ TextureImporter:
       name: spots_lianas_159
       rect:
         serializedVersion: 2
-        x: 107
-        y: 398
-        width: 9
-        height: 9
+        x: 169
+        y: 391
+        width: 14
+        height: 15
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4823,12 +4823,12 @@ TextureImporter:
       name: spots_lianas_160
       rect:
         serializedVersion: 2
-        x: 138
-        y: 396
-        width: 10
-        height: 8
+        x: 181
+        y: 402
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4845,12 +4845,12 @@ TextureImporter:
       name: spots_lianas_161
       rect:
         serializedVersion: 2
-        x: 168
-        y: 390
-        width: 16
-        height: 17
+        x: 296
+        y: 400
+        width: 8
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4867,12 +4867,12 @@ TextureImporter:
       name: spots_lianas_162
       rect:
         serializedVersion: 2
-        x: 180
-        y: 401
-        width: 6
-        height: 6
+        x: 308
+        y: 404
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4889,12 +4889,12 @@ TextureImporter:
       name: spots_lianas_163
       rect:
         serializedVersion: 2
-        x: 204
-        y: 396
-        width: 8
-        height: 7
+        x: 328
+        y: 404
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4911,12 +4911,12 @@ TextureImporter:
       name: spots_lianas_164
       rect:
         serializedVersion: 2
-        x: 295
-        y: 399
-        width: 10
-        height: 9
+        x: 77
+        y: 394
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4933,12 +4933,12 @@ TextureImporter:
       name: spots_lianas_165
       rect:
         serializedVersion: 2
-        x: 307
-        y: 403
-        width: 6
-        height: 6
+        x: 82
+        y: 398
+        width: 4
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4955,12 +4955,12 @@ TextureImporter:
       name: spots_lianas_166
       rect:
         serializedVersion: 2
-        x: 327
-        y: 403
+        x: 106
+        y: 394
         width: 6
-        height: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4977,12 +4977,12 @@ TextureImporter:
       name: spots_lianas_167
       rect:
         serializedVersion: 2
-        x: 76
-        y: 393
-        width: 6
-        height: 6
+        x: 113
+        y: 395
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -4999,12 +4999,12 @@ TextureImporter:
       name: spots_lianas_168
       rect:
         serializedVersion: 2
-        x: 105
-        y: 393
+        x: 139
+        y: 397
         width: 8
-        height: 7
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5021,12 +5021,12 @@ TextureImporter:
       name: spots_lianas_169
       rect:
         serializedVersion: 2
-        x: 112
-        y: 394
+        x: 205
+        y: 397
         width: 6
-        height: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5043,12 +5043,12 @@ TextureImporter:
       name: spots_lianas_170
       rect:
         serializedVersion: 2
-        x: 235
-        y: 390
-        width: 9
-        height: 9
+        x: 236
+        y: 391
+        width: 7
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5065,12 +5065,12 @@ TextureImporter:
       name: spots_lianas_171
       rect:
         serializedVersion: 2
-        x: 263
-        y: 383
-        width: 16
-        height: 17
+        x: 264
+        y: 384
+        width: 14
+        height: 15
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5087,12 +5087,12 @@ TextureImporter:
       name: spots_lianas_172
       rect:
         serializedVersion: 2
-        x: 275
-        y: 394
-        width: 6
-        height: 6
+        x: 276
+        y: 395
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5109,12 +5109,12 @@ TextureImporter:
       name: spots_lianas_173
       rect:
         serializedVersion: 2
-        x: 300
-        y: 388
-        width: 10
-        height: 11
+        x: 301
+        y: 389
+        width: 8
+        height: 9
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5131,12 +5131,12 @@ TextureImporter:
       name: spots_lianas_174
       rect:
         serializedVersion: 2
-        x: 320
-        y: 394
-        width: 7
-        height: 6
+        x: 321
+        y: 395
+        width: 5
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5153,12 +5153,12 @@ TextureImporter:
       name: spots_lianas_175
       rect:
         serializedVersion: 2
-        x: 331
-        y: 392
-        width: 5
-        height: 6
+        x: 332
+        y: 393
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5175,12 +5175,12 @@ TextureImporter:
       name: spots_lianas_176
       rect:
         serializedVersion: 2
-        x: 233
-        y: 385
-        width: 8
-        height: 7
+        x: 234
+        y: 386
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5197,12 +5197,12 @@ TextureImporter:
       name: spots_lianas_177
       rect:
         serializedVersion: 2
-        x: 240
-        y: 386
-        width: 6
-        height: 6
+        x: 241
+        y: 387
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5219,12 +5219,12 @@ TextureImporter:
       name: spots_lianas_178
       rect:
         serializedVersion: 2
-        x: 297
-        y: 386
-        width: 6
-        height: 6
+        x: 298
+        y: 387
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5241,12 +5241,12 @@ TextureImporter:
       name: spots_lianas_179
       rect:
         serializedVersion: 2
-        x: 9
-        y: 363
-        width: 11
-        height: 13
+        x: 10
+        y: 364
+        width: 9
+        height: 11
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5263,12 +5263,12 @@ TextureImporter:
       name: spots_lianas_180
       rect:
         serializedVersion: 2
-        x: 43
-        y: 363
-        width: 12
-        height: 12
+        x: 77
+        y: 370
+        width: 5
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5285,12 +5285,12 @@ TextureImporter:
       name: spots_lianas_181
       rect:
         serializedVersion: 2
-        x: 76
-        y: 369
-        width: 7
-        height: 7
+        x: 138
+        y: 371
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5307,12 +5307,12 @@ TextureImporter:
       name: spots_lianas_182
       rect:
         serializedVersion: 2
-        x: 107
-        y: 363
-        width: 14
-        height: 11
+        x: 233
+        y: 375
+        width: 6
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5329,12 +5329,12 @@ TextureImporter:
       name: spots_lianas_183
       rect:
         serializedVersion: 2
-        x: 137
-        y: 370
-        width: 6
-        height: 6
+        x: 241
+        y: 374
+        width: 4
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5351,12 +5351,12 @@ TextureImporter:
       name: spots_lianas_184
       rect:
         serializedVersion: 2
-        x: 201
-        y: 365
-        width: 9
-        height: 9
+        x: 268
+        y: 373
+        width: 8
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5373,12 +5373,12 @@ TextureImporter:
       name: spots_lianas_185
       rect:
         serializedVersion: 2
-        x: 232
-        y: 374
-        width: 8
-        height: 8
+        x: 300
+        y: 373
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5395,12 +5395,12 @@ TextureImporter:
       name: spots_lianas_186
       rect:
         serializedVersion: 2
-        x: 235
-        y: 369
-        width: 6
-        height: 6
+        x: 44
+        y: 364
+        width: 10
+        height: 10
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5417,12 +5417,12 @@ TextureImporter:
       name: spots_lianas_187
       rect:
         serializedVersion: 2
-        x: 240
-        y: 373
-        width: 6
-        height: 7
+        x: 83
+        y: 365
+        width: 5
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5439,12 +5439,12 @@ TextureImporter:
       name: spots_lianas_188
       rect:
         serializedVersion: 2
-        x: 267
-        y: 372
-        width: 10
-        height: 8
+        x: 108
+        y: 364
+        width: 12
+        height: 9
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5461,12 +5461,12 @@ TextureImporter:
       name: spots_lianas_189
       rect:
         serializedVersion: 2
-        x: 299
-        y: 372
-        width: 8
-        height: 7
+        x: 146
+        y: 366
+        width: 5
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5483,12 +5483,12 @@ TextureImporter:
       name: spots_lianas_190
       rect:
         serializedVersion: 2
-        x: 17
-        y: 360
+        x: 170
+        y: 365
         width: 6
         height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5505,12 +5505,12 @@ TextureImporter:
       name: spots_lianas_191
       rect:
         serializedVersion: 2
-        x: 73
-        y: 360
-        width: 8
+        x: 202
+        y: 366
+        width: 7
         height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5527,12 +5527,12 @@ TextureImporter:
       name: spots_lianas_192
       rect:
         serializedVersion: 2
-        x: 82
-        y: 364
-        width: 7
-        height: 7
+        x: 236
+        y: 370
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5549,12 +5549,12 @@ TextureImporter:
       name: spots_lianas_193
       rect:
         serializedVersion: 2
-        x: 138
+        x: 326
         y: 362
-        width: 6
-        height: 6
+        width: 8
+        height: 9
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5571,12 +5571,12 @@ TextureImporter:
       name: spots_lianas_194
       rect:
         serializedVersion: 2
-        x: 145
-        y: 365
-        width: 7
-        height: 7
+        x: 18
+        y: 361
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5593,12 +5593,12 @@ TextureImporter:
       name: spots_lianas_195
       rect:
         serializedVersion: 2
-        x: 169
-        y: 364
-        width: 8
-        height: 8
+        x: 74
+        y: 361
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5615,12 +5615,12 @@ TextureImporter:
       name: spots_lianas_196
       rect:
         serializedVersion: 2
-        x: 177
+        x: 139
         y: 363
-        width: 6
-        height: 7
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5637,12 +5637,12 @@ TextureImporter:
       name: spots_lianas_197
       rect:
         serializedVersion: 2
-        x: 208
-        y: 362
-        width: 6
-        height: 6
+        x: 178
+        y: 364
+        width: 4
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5659,12 +5659,12 @@ TextureImporter:
       name: spots_lianas_198
       rect:
         serializedVersion: 2
-        x: 235
-        y: 357
-        width: 9
-        height: 9
+        x: 209
+        y: 363
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5681,12 +5681,12 @@ TextureImporter:
       name: spots_lianas_199
       rect:
         serializedVersion: 2
-        x: 265
-        y: 359
+        x: 236
+        y: 358
         width: 7
-        height: 6
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5703,12 +5703,12 @@ TextureImporter:
       name: spots_lianas_200
       rect:
         serializedVersion: 2
-        x: 325
-        y: 361
-        width: 10
-        height: 11
+        x: 266
+        y: 360
+        width: 5
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5725,12 +5725,12 @@ TextureImporter:
       name: spots_lianas_201
       rect:
         serializedVersion: 2
-        x: 242
-        y: 354
-        width: 6
-        height: 6
+        x: 243
+        y: 355
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5747,12 +5747,12 @@ TextureImporter:
       name: spots_lianas_202
       rect:
         serializedVersion: 2
-        x: 272
-        y: 355
-        width: 6
-        height: 6
+        x: 273
+        y: 356
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5769,12 +5769,12 @@ TextureImporter:
       name: spots_lianas_203
       rect:
         serializedVersion: 2
-        x: 298
-        y: 355
-        width: 9
-        height: 9
+        x: 299
+        y: 356
+        width: 7
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5791,12 +5791,12 @@ TextureImporter:
       name: spots_lianas_204
       rect:
         serializedVersion: 2
-        x: 1
-        y: 339
-        width: 11
-        height: 13
+        x: 2
+        y: 340
+        width: 9
+        height: 11
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5813,12 +5813,12 @@ TextureImporter:
       name: spots_lianas_205
       rect:
         serializedVersion: 2
-        x: 18
-        y: 338
-        width: 12
-        height: 12
+        x: 19
+        y: 339
+        width: 10
+        height: 10
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5835,12 +5835,12 @@ TextureImporter:
       name: spots_lianas_206
       rect:
         serializedVersion: 2
-        x: 36
-        y: 345
-        width: 7
-        height: 7
+        x: 37
+        y: 346
+        width: 5
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5857,12 +5857,12 @@ TextureImporter:
       name: spots_lianas_207
       rect:
         serializedVersion: 2
-        x: 42
-        y: 340
-        width: 7
-        height: 7
+        x: 50
+        y: 339
+        width: 12
+        height: 9
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5879,12 +5879,12 @@ TextureImporter:
       name: spots_lianas_208
       rect:
         serializedVersion: 2
-        x: 49
-        y: 338
-        width: 14
-        height: 11
+        x: 66
+        y: 347
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5901,12 +5901,12 @@ TextureImporter:
       name: spots_lianas_209
       rect:
         serializedVersion: 2
-        x: 65
-        y: 346
-        width: 6
-        height: 6
+        x: 74
+        y: 342
+        width: 5
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5923,12 +5923,12 @@ TextureImporter:
       name: spots_lianas_210
       rect:
         serializedVersion: 2
-        x: 73
+        x: 82
         y: 341
-        width: 7
-        height: 7
+        width: 6
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5945,12 +5945,12 @@ TextureImporter:
       name: spots_lianas_211
       rect:
         serializedVersion: 2
-        x: 81
-        y: 340
-        width: 8
-        height: 8
+        x: 98
+        y: 342
+        width: 7
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5967,12 +5967,12 @@ TextureImporter:
       name: spots_lianas_212
       rect:
         serializedVersion: 2
-        x: 89
-        y: 339
-        width: 6
-        height: 7
+        x: 115
+        y: 344
+        width: 5
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -5989,12 +5989,12 @@ TextureImporter:
       name: spots_lianas_213
       rect:
         serializedVersion: 2
-        x: 97
-        y: 341
-        width: 9
+        x: 132
+        y: 340
+        width: 8
         height: 9
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6011,12 +6011,12 @@ TextureImporter:
       name: spots_lianas_214
       rect:
         serializedVersion: 2
-        x: 114
+        x: 146
         y: 343
-        width: 7
+        width: 6
         height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6033,12 +6033,12 @@ TextureImporter:
       name: spots_lianas_215
       rect:
         serializedVersion: 2
-        x: 131
-        y: 339
-        width: 10
-        height: 11
+        x: 154
+        y: 342
+        width: 4
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6055,12 +6055,12 @@ TextureImporter:
       name: spots_lianas_216
       rect:
         serializedVersion: 2
-        x: 145
-        y: 342
+        x: 163
+        y: 341
         width: 8
-        height: 8
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6077,12 +6077,12 @@ TextureImporter:
       name: spots_lianas_217
       rect:
         serializedVersion: 2
-        x: 153
-        y: 341
+        x: 213
+        y: 347
         width: 6
-        height: 7
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6099,12 +6099,12 @@ TextureImporter:
       name: spots_lianas_218
       rect:
         serializedVersion: 2
-        x: 162
-        y: 340
-        width: 10
-        height: 8
+        x: 298
+        y: 342
+        width: 6
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6121,12 +6121,12 @@ TextureImporter:
       name: spots_lianas_219
       rect:
         serializedVersion: 2
-        x: 180
-        y: 340
-        width: 8
-        height: 7
+        x: 34
+        y: 337
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6143,12 +6143,12 @@ TextureImporter:
       name: spots_lianas_220
       rect:
         serializedVersion: 2
-        x: 197
+        x: 43
         y: 341
-        width: 6
-        height: 6
+        width: 5
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6165,12 +6165,12 @@ TextureImporter:
       name: spots_lianas_221
       rect:
         serializedVersion: 2
-        x: 212
-        y: 346
-        width: 8
-        height: 7
+        x: 67
+        y: 339
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6187,12 +6187,12 @@ TextureImporter:
       name: spots_lianas_222
       rect:
         serializedVersion: 2
-        x: 268
-        y: 339
-        width: 8
-        height: 7
+        x: 90
+        y: 340
+        width: 4
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6209,12 +6209,12 @@ TextureImporter:
       name: spots_lianas_223
       rect:
         serializedVersion: 2
-        x: 297
-        y: 341
-        width: 8
-        height: 8
+        x: 105
+        y: 339
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6231,12 +6231,12 @@ TextureImporter:
       name: spots_lianas_224
       rect:
         serializedVersion: 2
-        x: 305
+        x: 122
         y: 340
-        width: 6
-        height: 7
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6253,12 +6253,12 @@ TextureImporter:
       name: spots_lianas_225
       rect:
         serializedVersion: 2
-        x: 9
-        y: 336
-        width: 6
-        height: 6
+        x: 149
+        y: 338
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6275,12 +6275,12 @@ TextureImporter:
       name: spots_lianas_226
       rect:
         serializedVersion: 2
-        x: 33
-        y: 336
-        width: 8
-        height: 7
+        x: 181
+        y: 341
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6297,12 +6297,12 @@ TextureImporter:
       name: spots_lianas_227
       rect:
         serializedVersion: 2
-        x: 66
-        y: 338
-        width: 6
-        height: 6
+        x: 198
+        y: 342
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6319,12 +6319,12 @@ TextureImporter:
       name: spots_lianas_228
       rect:
         serializedVersion: 2
-        x: 104
-        y: 338
-        width: 6
-        height: 6
+        x: 208
+        y: 336
+        width: 8
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6341,12 +6341,12 @@ TextureImporter:
       name: spots_lianas_229
       rect:
         serializedVersion: 2
-        x: 121
-        y: 339
-        width: 6
-        height: 6
+        x: 220
+        y: 340
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6363,12 +6363,12 @@ TextureImporter:
       name: spots_lianas_230
       rect:
         serializedVersion: 2
-        x: 148
-        y: 337
+        x: 269
+        y: 340
         width: 6
-        height: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6385,12 +6385,12 @@ TextureImporter:
       name: spots_lianas_231
       rect:
         serializedVersion: 2
-        x: 207
-        y: 335
-        width: 10
-        height: 9
+        x: 306
+        y: 341
+        width: 4
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6407,12 +6407,12 @@ TextureImporter:
       name: spots_lianas_232
       rect:
         serializedVersion: 2
-        x: 219
-        y: 339
-        width: 6
-        height: 6
+        x: 10
+        y: 337
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6429,12 +6429,12 @@ TextureImporter:
       name: spots_lianas_233
       rect:
         serializedVersion: 2
-        x: 237
-        y: 333
-        width: 6
-        height: 6
+        x: 238
+        y: 334
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6451,12 +6451,12 @@ TextureImporter:
       name: spots_lianas_234
       rect:
         serializedVersion: 2
-        x: 321
-        y: 331
-        width: 14
-        height: 11
+        x: 276
+        y: 333
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6473,12 +6473,12 @@ TextureImporter:
       name: spots_lianas_235
       rect:
         serializedVersion: 2
-        x: 131
-        y: 323
-        width: 9
+        x: 322
+        y: 332
+        width: 12
         height: 9
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6495,12 +6495,12 @@ TextureImporter:
       name: spots_lianas_236
       rect:
         serializedVersion: 2
-        x: 148
-        y: 326
-        width: 9
-        height: 9
+        x: 149
+        y: 327
+        width: 7
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6517,12 +6517,12 @@ TextureImporter:
       name: spots_lianas_237
       rect:
         serializedVersion: 2
-        x: 159
-        y: 319
-        width: 16
-        height: 17
+        x: 160
+        y: 320
+        width: 14
+        height: 15
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6539,12 +6539,12 @@ TextureImporter:
       name: spots_lianas_238
       rect:
         serializedVersion: 2
-        x: 171
-        y: 330
-        width: 6
-        height: 6
+        x: 172
+        y: 331
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6561,12 +6561,12 @@ TextureImporter:
       name: spots_lianas_239
       rect:
         serializedVersion: 2
-        x: 180
-        y: 324
-        width: 10
-        height: 11
+        x: 181
+        y: 325
+        width: 8
+        height: 9
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6583,12 +6583,12 @@ TextureImporter:
       name: spots_lianas_240
       rect:
         serializedVersion: 2
-        x: 197
-        y: 325
-        width: 8
-        height: 7
+        x: 215
+        y: 332
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6605,12 +6605,12 @@ TextureImporter:
       name: spots_lianas_241
       rect:
         serializedVersion: 2
-        x: 214
-        y: 331
-        width: 6
-        height: 6
+        x: 264
+        y: 329
+        width: 8
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6627,12 +6627,12 @@ TextureImporter:
       name: spots_lianas_242
       rect:
         serializedVersion: 2
-        x: 263
-        y: 328
-        width: 10
-        height: 9
+        x: 298
+        y: 331
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6649,12 +6649,12 @@ TextureImporter:
       name: spots_lianas_243
       rect:
         serializedVersion: 2
-        x: 275
-        y: 332
+        x: 3
+        y: 323
         width: 6
-        height: 6
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6671,12 +6671,12 @@ TextureImporter:
       name: spots_lianas_244
       rect:
         serializedVersion: 2
-        x: 297
-        y: 330
-        width: 6
-        height: 6
+        x: 10
+        y: 317
+        width: 12
+        height: 11
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6693,12 +6693,12 @@ TextureImporter:
       name: spots_lianas_245
       rect:
         serializedVersion: 2
-        x: 305
-        y: 325
-        width: 7
-        height: 7
+        x: 23
+        y: 319
+        width: 8
+        height: 8
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6715,12 +6715,12 @@ TextureImporter:
       name: spots_lianas_246
       rect:
         serializedVersion: 2
-        x: 2
-        y: 322
-        width: 8
-        height: 6
+        x: 35
+        y: 316
+        width: 16
+        height: 10
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6737,12 +6737,12 @@ TextureImporter:
       name: spots_lianas_247
       rect:
         serializedVersion: 2
-        x: 9
-        y: 316
-        width: 14
-        height: 13
+        x: 53
+        y: 320
+        width: 7
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6759,12 +6759,12 @@ TextureImporter:
       name: spots_lianas_248
       rect:
         serializedVersion: 2
-        x: 22
-        y: 318
-        width: 10
-        height: 10
+        x: 68
+        y: 317
+        width: 12
+        height: 9
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6781,12 +6781,12 @@ TextureImporter:
       name: spots_lianas_249
       rect:
         serializedVersion: 2
-        x: 34
-        y: 315
-        width: 18
-        height: 12
+        x: 112
+        y: 321
+        width: 5
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6803,12 +6803,12 @@ TextureImporter:
       name: spots_lianas_250
       rect:
         serializedVersion: 2
-        x: 52
-        y: 319
-        width: 9
-        height: 8
+        x: 132
+        y: 324
+        width: 7
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6825,12 +6825,12 @@ TextureImporter:
       name: spots_lianas_251
       rect:
         serializedVersion: 2
-        x: 67
-        y: 316
-        width: 14
-        height: 11
+        x: 147
+        y: 322
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6847,12 +6847,12 @@ TextureImporter:
       name: spots_lianas_252
       rect:
         serializedVersion: 2
-        x: 81
-        y: 318
-        width: 9
-        height: 8
+        x: 154
+        y: 323
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6869,12 +6869,12 @@ TextureImporter:
       name: spots_lianas_253
       rect:
         serializedVersion: 2
-        x: 102
-        y: 316
-        width: 12
-        height: 10
+        x: 178
+        y: 323
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6891,12 +6891,12 @@ TextureImporter:
       name: spots_lianas_254
       rect:
         serializedVersion: 2
-        x: 111
-        y: 320
-        width: 7
-        height: 7
+        x: 198
+        y: 326
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6913,12 +6913,12 @@ TextureImporter:
       name: spots_lianas_255
       rect:
         serializedVersion: 2
-        x: 146
-        y: 321
-        width: 8
-        height: 7
+        x: 208
+        y: 323
+        width: 5
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6935,12 +6935,12 @@ TextureImporter:
       name: spots_lianas_256
       rect:
         serializedVersion: 2
-        x: 153
-        y: 322
-        width: 6
-        height: 6
+        x: 299
+        y: 323
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6957,12 +6957,12 @@ TextureImporter:
       name: spots_lianas_257
       rect:
         serializedVersion: 2
-        x: 177
-        y: 322
-        width: 6
-        height: 6
+        x: 306
+        y: 326
+        width: 5
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -6979,12 +6979,12 @@ TextureImporter:
       name: spots_lianas_258
       rect:
         serializedVersion: 2
-        x: 207
-        y: 322
+        x: 82
+        y: 319
         width: 7
         height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7001,12 +7001,12 @@ TextureImporter:
       name: spots_lianas_259
       rect:
         serializedVersion: 2
-        x: 218
-        y: 320
-        width: 6
-        height: 6
+        x: 103
+        y: 317
+        width: 10
+        height: 8
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7023,12 +7023,12 @@ TextureImporter:
       name: spots_lianas_260
       rect:
         serializedVersion: 2
-        x: 298
-        y: 322
-        width: 6
-        height: 6
+        x: 219
+        y: 321
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7045,12 +7045,12 @@ TextureImporter:
       name: spots_lianas_261
       rect:
         serializedVersion: 2
-        x: 4
-        y: 311
-        width: 10
-        height: 8
+        x: 5
+        y: 312
+        width: 8
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7067,12 +7067,12 @@ TextureImporter:
       name: spots_lianas_262
       rect:
         serializedVersion: 2
-        x: 21
-        y: 312
-        width: 7
-        height: 6
+        x: 22
+        y: 313
+        width: 5
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7089,12 +7089,12 @@ TextureImporter:
       name: spots_lianas_263
       rect:
         serializedVersion: 2
-        x: 48
-        y: 311
-        width: 15
-        height: 9
+        x: 49
+        y: 312
+        width: 13
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7111,12 +7111,12 @@ TextureImporter:
       name: spots_lianas_264
       rect:
         serializedVersion: 2
-        x: 78
-        y: 312
-        width: 8
-        height: 7
+        x: 79
+        y: 313
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7133,12 +7133,12 @@ TextureImporter:
       name: spots_lianas_265
       rect:
         serializedVersion: 2
-        x: 113
-        y: 314
-        width: 8
-        height: 7
+        x: 114
+        y: 315
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7155,12 +7155,12 @@ TextureImporter:
       name: spots_lianas_266
       rect:
         serializedVersion: 2
-        x: 132
-        y: 308
-        width: 10
-        height: 9
+        x: 133
+        y: 309
+        width: 8
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7177,12 +7177,12 @@ TextureImporter:
       name: spots_lianas_267
       rect:
         serializedVersion: 2
-        x: 148
-        y: 310
-        width: 8
-        height: 7
+        x: 149
+        y: 311
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7199,12 +7199,12 @@ TextureImporter:
       name: spots_lianas_268
       rect:
         serializedVersion: 2
-        x: 161
-        y: 308
-        width: 9
-        height: 9
+        x: 162
+        y: 309
+        width: 7
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7221,12 +7221,12 @@ TextureImporter:
       name: spots_lianas_269
       rect:
         serializedVersion: 2
-        x: 180
-        y: 307
-        width: 11
-        height: 10
+        x: 181
+        y: 308
+        width: 9
+        height: 8
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7243,12 +7243,12 @@ TextureImporter:
       name: spots_lianas_270
       rect:
         serializedVersion: 2
-        x: 199
-        y: 308
-        width: 14
-        height: 11
+        x: 200
+        y: 309
+        width: 12
+        height: 9
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7265,12 +7265,12 @@ TextureImporter:
       name: spots_lianas_271
       rect:
         serializedVersion: 2
-        x: 215
-        y: 311
-        width: 7
-        height: 7
+        x: 216
+        y: 312
+        width: 5
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7287,12 +7287,12 @@ TextureImporter:
       name: spots_lianas_272
       rect:
         serializedVersion: 2
-        x: 298
-        y: 306
-        width: 12
-        height: 12
+        x: 299
+        y: 307
+        width: 10
+        height: 10
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7309,12 +7309,12 @@ TextureImporter:
       name: spots_lianas_273
       rect:
         serializedVersion: 2
-        x: 9
-        y: 292
+        x: 136
+        y: 297
         width: 14
         height: 13
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7331,12 +7331,12 @@ TextureImporter:
       name: spots_lianas_274
       rect:
         serializedVersion: 2
-        x: 129
-        y: 297
-        width: 7
+        x: 151
+        y: 300
+        width: 8
         height: 8
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7353,12 +7353,12 @@ TextureImporter:
       name: spots_lianas_275
       rect:
         serializedVersion: 2
-        x: 135
-        y: 296
-        width: 16
-        height: 15
+        x: 166
+        y: 293
+        width: 19
+        height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7375,12 +7375,12 @@ TextureImporter:
       name: spots_lianas_276
       rect:
         serializedVersion: 2
-        x: 150
-        y: 299
-        width: 10
-        height: 10
+        x: 193
+        y: 291
+        width: 19
+        height: 15
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7397,12 +7397,12 @@ TextureImporter:
       name: spots_lianas_277
       rect:
         serializedVersion: 2
-        x: 165
-        y: 292
-        width: 21
-        height: 18
+        x: 237
+        y: 300
+        width: 8
+        height: 9
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7419,12 +7419,12 @@ TextureImporter:
       name: spots_lianas_278
       rect:
         serializedVersion: 2
-        x: 192
-        y: 290
-        width: 21
-        height: 17
+        x: 270
+        y: 301
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7441,12 +7441,12 @@ TextureImporter:
       name: spots_lianas_279
       rect:
         serializedVersion: 2
-        x: 214
-        y: 297
-        width: 9
-        height: 9
+        x: 325
+        y: 306
+        width: 5
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7463,12 +7463,12 @@ TextureImporter:
       name: spots_lianas_280
       rect:
         serializedVersion: 2
-        x: 236
-        y: 299
-        width: 10
-        height: 11
+        x: 331
+        y: 301
+        width: 5
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7485,12 +7485,12 @@ TextureImporter:
       name: spots_lianas_281
       rect:
         serializedVersion: 2
-        x: 269
-        y: 300
-        width: 8
-        height: 7
+        x: 3
+        y: 299
+        width: 6
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7507,12 +7507,12 @@ TextureImporter:
       name: spots_lianas_282
       rect:
         serializedVersion: 2
-        x: 324
-        y: 305
-        width: 7
-        height: 7
+        x: 10
+        y: 293
+        width: 12
+        height: 11
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7529,12 +7529,12 @@ TextureImporter:
       name: spots_lianas_283
       rect:
         serializedVersion: 2
-        x: 330
-        y: 300
-        width: 6
-        height: 7
+        x: 23
+        y: 295
+        width: 8
+        height: 8
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7551,12 +7551,12 @@ TextureImporter:
       name: spots_lianas_284
       rect:
         serializedVersion: 2
-        x: 2
-        y: 298
-        width: 8
-        height: 6
+        x: 35
+        y: 293
+        width: 16
+        height: 10
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7573,12 +7573,12 @@ TextureImporter:
       name: spots_lianas_285
       rect:
         serializedVersion: 2
-        x: 22
-        y: 294
-        width: 10
-        height: 10
+        x: 53
+        y: 297
+        width: 7
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7595,12 +7595,12 @@ TextureImporter:
       name: spots_lianas_286
       rect:
         serializedVersion: 2
-        x: 34
-        y: 292
-        width: 18
-        height: 12
+        x: 68
+        y: 293
+        width: 12
+        height: 9
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7617,12 +7617,12 @@ TextureImporter:
       name: spots_lianas_287
       rect:
         serializedVersion: 2
-        x: 52
-        y: 296
-        width: 9
-        height: 8
+        x: 82
+        y: 295
+        width: 7
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7639,12 +7639,12 @@ TextureImporter:
       name: spots_lianas_288
       rect:
         serializedVersion: 2
-        x: 67
+        x: 103
         y: 292
-        width: 14
-        height: 11
+        width: 10
+        height: 8
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7661,12 +7661,12 @@ TextureImporter:
       name: spots_lianas_289
       rect:
         serializedVersion: 2
-        x: 81
-        y: 294
-        width: 9
-        height: 8
+        x: 112
+        y: 296
+        width: 5
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7683,12 +7683,12 @@ TextureImporter:
       name: spots_lianas_290
       rect:
         serializedVersion: 2
-        x: 102
-        y: 291
-        width: 12
-        height: 10
+        x: 130
+        y: 298
+        width: 5
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7705,12 +7705,12 @@ TextureImporter:
       name: spots_lianas_291
       rect:
         serializedVersion: 2
-        x: 111
+        x: 150
         y: 295
-        width: 7
-        height: 7
+        width: 5
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7727,12 +7727,12 @@ TextureImporter:
       name: spots_lianas_292
       rect:
         serializedVersion: 2
-        x: 133
-        y: 289
-        width: 11
-        height: 9
+        x: 215
+        y: 298
+        width: 7
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7749,12 +7749,12 @@ TextureImporter:
       name: spots_lianas_293
       rect:
         serializedVersion: 2
-        x: 149
-        y: 294
-        width: 7
-        height: 6
+        x: 234
+        y: 298
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7771,12 +7771,12 @@ TextureImporter:
       name: spots_lianas_294
       rect:
         serializedVersion: 2
-        x: 233
-        y: 297
-        width: 6
-        height: 6
+        x: 298
+        y: 292
+        width: 9
+        height: 11
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7793,12 +7793,12 @@ TextureImporter:
       name: spots_lianas_295
       rect:
         serializedVersion: 2
-        x: 297
-        y: 291
-        width: 11
-        height: 13
+        x: 322
+        y: 297
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7815,12 +7815,12 @@ TextureImporter:
       name: spots_lianas_296
       rect:
         serializedVersion: 2
-        x: 321
-        y: 296
+        x: 5
+        y: 288
         width: 8
-        height: 7
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7837,12 +7837,12 @@ TextureImporter:
       name: spots_lianas_297
       rect:
         serializedVersion: 2
-        x: 4
-        y: 287
-        width: 10
-        height: 8
+        x: 22
+        y: 289
+        width: 5
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7859,12 +7859,12 @@ TextureImporter:
       name: spots_lianas_298
       rect:
         serializedVersion: 2
-        x: 21
-        y: 288
-        width: 7
-        height: 6
+        x: 49
+        y: 289
+        width: 13
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7881,12 +7881,12 @@ TextureImporter:
       name: spots_lianas_299
       rect:
         serializedVersion: 2
-        x: 48
-        y: 288
-        width: 15
-        height: 9
+        x: 79
+        y: 289
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7903,12 +7903,12 @@ TextureImporter:
       name: spots_lianas_300
       rect:
         serializedVersion: 2
-        x: 78
-        y: 288
-        width: 8
-        height: 7
+        x: 114
+        y: 290
+        width: 6
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7925,12 +7925,12 @@ TextureImporter:
       name: spots_lianas_301
       rect:
         serializedVersion: 2
-        x: 113
-        y: 289
-        width: 8
+        x: 134
+        y: 290
+        width: 9
         height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7947,12 +7947,12 @@ TextureImporter:
       name: spots_lianas_302
       rect:
         serializedVersion: 2
-        x: 145
-        y: 290
-        width: 6
-        height: 6
+        x: 146
+        y: 291
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7969,12 +7969,12 @@ TextureImporter:
       name: spots_lianas_303
       rect:
         serializedVersion: 2
-        x: 305
-        y: 288
-        width: 6
-        height: 6
+        x: 306
+        y: 289
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -7991,12 +7991,12 @@ TextureImporter:
       name: spots_lianas_304
       rect:
         serializedVersion: 2
-        x: 3
-        y: 260
-        width: 10
-        height: 23
+        x: 4
+        y: 261
+        width: 8
+        height: 21
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8013,12 +8013,12 @@ TextureImporter:
       name: spots_lianas_305
       rect:
         serializedVersion: 2
-        x: 19
-        y: 252
-        width: 10
-        height: 31
+        x: 20
+        y: 253
+        width: 8
+        height: 29
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8035,12 +8035,12 @@ TextureImporter:
       name: spots_lianas_306
       rect:
         serializedVersion: 2
-        x: 38
-        y: 244
-        width: 6
-        height: 39
+        x: 39
+        y: 245
+        width: 4
+        height: 37
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8057,12 +8057,12 @@ TextureImporter:
       name: spots_lianas_307
       rect:
         serializedVersion: 2
-        x: 52
-        y: 235
-        width: 10
-        height: 48
+        x: 53
+        y: 236
+        width: 8
+        height: 46
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8079,12 +8079,12 @@ TextureImporter:
       name: spots_lianas_308
       rect:
         serializedVersion: 2
-        x: 67
-        y: 228
-        width: 11
-        height: 55
+        x: 68
+        y: 229
+        width: 9
+        height: 53
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8101,12 +8101,12 @@ TextureImporter:
       name: spots_lianas_309
       rect:
         serializedVersion: 2
-        x: 100
-        y: 248
-        width: 37
-        height: 36
+        x: 101
+        y: 249
+        width: 35
+        height: 34
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8123,12 +8123,12 @@ TextureImporter:
       name: spots_lianas_310
       rect:
         serializedVersion: 2
-        x: 149
-        y: 255
-        width: 23
-        height: 28
+        x: 150
+        y: 256
+        width: 21
+        height: 26
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8145,12 +8145,12 @@ TextureImporter:
       name: spots_lianas_311
       rect:
         serializedVersion: 2
-        x: 177
-        y: 266
-        width: 14
-        height: 17
+        x: 178
+        y: 267
+        width: 12
+        height: 15
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8167,12 +8167,12 @@ TextureImporter:
       name: spots_lianas_312
       rect:
         serializedVersion: 2
-        x: 213
-        y: 246
-        width: 41
-        height: 41
+        x: 214
+        y: 247
+        width: 39
+        height: 39
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8189,12 +8189,12 @@ TextureImporter:
       name: spots_lianas_313
       rect:
         serializedVersion: 2
-        x: 283
-        y: 237
-        width: 48
-        height: 50
+        x: 284
+        y: 238
+        width: 33
+        height: 48
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8211,12 +8211,12 @@ TextureImporter:
       name: spots_lianas_314
       rect:
         serializedVersion: 2
-        x: 96
-        y: 238
-        width: 16
-        height: 15
+        x: 0
+        y: 213
+        width: 8
+        height: 21
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8233,12 +8233,12 @@ TextureImporter:
       name: spots_lianas_315
       rect:
         serializedVersion: 2
-        x: 143
-        y: 230
-        width: 33
-        height: 23
+        x: 16
+        y: 205
+        width: 8
+        height: 29
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8255,12 +8255,12 @@ TextureImporter:
       name: spots_lianas_316
       rect:
         serializedVersion: 2
-        x: 180
-        y: 233
-        width: 37
-        height: 21
+        x: 35
+        y: 197
+        width: 4
+        height: 37
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8277,12 +8277,12 @@ TextureImporter:
       name: spots_lianas_317
       rect:
         serializedVersion: 2
-        x: 0
-        y: 212
-        width: 9
-        height: 23
+        x: 86
+        y: 224
+        width: 14
+        height: 13
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8299,12 +8299,12 @@ TextureImporter:
       name: spots_lianas_318
       rect:
         serializedVersion: 2
-        x: 15
-        y: 204
-        width: 10
-        height: 31
+        x: 137
+        y: 225
+        width: 31
+        height: 21
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8321,12 +8321,12 @@ TextureImporter:
       name: spots_lianas_319
       rect:
         serializedVersion: 2
-        x: 34
-        y: 196
-        width: 6
-        height: 39
+        x: 182
+        y: 222
+        width: 35
+        height: 19
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8343,12 +8343,12 @@ TextureImporter:
       name: spots_lianas_320
       rect:
         serializedVersion: 2
-        x: 48
-        y: 171
-        width: 10
-        height: 48
+        x: 267
+        y: 193
+        width: 31
+        height: 34
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8365,12 +8365,12 @@ TextureImporter:
       name: spots_lianas_321
       rect:
         serializedVersion: 2
-        x: 64
-        y: 164
-        width: 11
-        height: 55
+        x: 302
+        y: 189
+        width: 30
+        height: 44
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8387,12 +8387,12 @@ TextureImporter:
       name: spots_lianas_322
       rect:
         serializedVersion: 2
-        x: 93
-        y: 184
-        width: 37
-        height: 36
+        x: 49
+        y: 172
+        width: 8
+        height: 46
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8409,12 +8409,12 @@ TextureImporter:
       name: spots_lianas_323
       rect:
         serializedVersion: 2
-        x: 142
-        y: 191
-        width: 23
-        height: 28
+        x: 65
+        y: 165
+        width: 9
+        height: 53
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8431,12 +8431,12 @@ TextureImporter:
       name: spots_lianas_324
       rect:
         serializedVersion: 2
-        x: 185
-        y: 202
-        width: 14
-        height: 17
+        x: 94
+        y: 185
+        width: 35
+        height: 34
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8453,12 +8453,12 @@ TextureImporter:
       name: spots_lianas_325
       rect:
         serializedVersion: 2
-        x: 220
-        y: 182
-        width: 41
-        height: 41
+        x: 143
+        y: 192
+        width: 21
+        height: 26
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8475,12 +8475,12 @@ TextureImporter:
       name: spots_lianas_326
       rect:
         serializedVersion: 2
-        x: 275
-        y: 191
-        width: 32
-        height: 46
+        x: 176
+        y: 193
+        width: 35
+        height: 19
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8497,12 +8497,12 @@ TextureImporter:
       name: spots_lianas_327
       rect:
         serializedVersion: 2
-        x: 6
-        y: 170
-        width: 12
-        height: 16
+        x: 221
+        y: 183
+        width: 39
+        height: 39
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8519,12 +8519,12 @@ TextureImporter:
       name: spots_lianas_328
       rect:
         serializedVersion: 2
-        x: 135
-        y: 166
-        width: 33
-        height: 23
+        x: 7
+        y: 171
+        width: 10
+        height: 14
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8541,12 +8541,12 @@ TextureImporter:
       name: spots_lianas_329
       rect:
         serializedVersion: 2
-        x: 188
-        y: 169
-        width: 37
-        height: 21
+        x: 87
+        y: 159
+        width: 14
+        height: 13
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8563,12 +8563,12 @@ TextureImporter:
       name: spots_lianas_330
       rect:
         serializedVersion: 2
-        x: 261
-        y: 152
-        width: 33
-        height: 36
+        x: 136
+        y: 167
+        width: 31
+        height: 21
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8585,12 +8585,12 @@ TextureImporter:
       name: spots_lianas_331
       rect:
         serializedVersion: 2
-        x: 307
-        y: 184
-        width: 18
-        height: 17
+        x: 249
+        y: 123
+        width: 13
+        height: 11
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8607,12 +8607,12 @@ TextureImporter:
       name: spots_lianas_332
       rect:
         serializedVersion: 2
-        x: 14
-        y: 122
-        width: 27
-        height: 37
+        x: 15
+        y: 123
+        width: 25
+        height: 35
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8629,12 +8629,12 @@ TextureImporter:
       name: spots_lianas_333
       rect:
         serializedVersion: 2
-        x: 86
-        y: 158
+        x: 224
+        y: 145
         width: 16
         height: 15
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8651,12 +8651,12 @@ TextureImporter:
       name: spots_lianas_334
       rect:
         serializedVersion: 2
-        x: 205
-        y: 148
-        width: 16
-        height: 13
+        x: 308
+        y: 152
+        width: 21
+        height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8670,37 +8670,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spots_lianas_335
-      rect:
-        serializedVersion: 2
-        x: 237
-        y: 145
-        width: 13
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 71964d5118f248740800000000000000
-      internalID: 5153296105082218775
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: spots_lianas_336
       rect:
         serializedVersion: 2
-        x: 307
-        y: 151
-        width: 12
-        height: 12
+        x: 53
+        y: 125
+        width: 22
+        height: 27
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8717,12 +8695,12 @@ TextureImporter:
       name: spots_lianas_337
       rect:
         serializedVersion: 2
-        x: 314
-        y: 156
-        width: 16
-        height: 13
+        x: 115
+        y: 128
+        width: 17
+        height: 25
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8739,12 +8717,12 @@ TextureImporter:
       name: spots_lianas_338
       rect:
         serializedVersion: 2
-        x: 52
-        y: 124
-        width: 24
-        height: 29
+        x: 153
+        y: 134
+        width: 35
+        height: 22
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8761,12 +8739,12 @@ TextureImporter:
       name: spots_lianas_339
       rect:
         serializedVersion: 2
-        x: 114
-        y: 127
-        width: 19
-        height: 27
+        x: 194
+        y: 125
+        width: 13
+        height: 9
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8783,12 +8761,12 @@ TextureImporter:
       name: spots_lianas_340
       rect:
         serializedVersion: 2
-        x: 152
-        y: 133
-        width: 37
-        height: 24
+        x: 93
+        y: 121
+        width: 10
+        height: 10
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8805,12 +8783,12 @@ TextureImporter:
       name: spots_lianas_341
       rect:
         serializedVersion: 2
-        x: 198
-        y: 143
-        width: 12
-        height: 12
+        x: 217
+        y: 124
+        width: 13
+        height: 9
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8827,12 +8805,12 @@ TextureImporter:
       name: spots_lianas_342
       rect:
         serializedVersion: 2
-        x: 229
-        y: 146
-        width: 11
-        height: 9
+        x: 315
+        y: 123
+        width: 10
+        height: 8
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8849,12 +8827,12 @@ TextureImporter:
       name: spots_lianas_343
       rect:
         serializedVersion: 2
-        x: 245
-        y: 149
-        width: 6
-        height: 6
+        x: 320
+        y: 119
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8871,12 +8849,12 @@ TextureImporter:
       name: spots_lianas_344
       rect:
         serializedVersion: 2
-        x: 249
-        y: 123
-        width: 37
-        height: 34
+        x: 95
+        y: 102
+        width: 21
+        height: 17
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8893,12 +8871,12 @@ TextureImporter:
       name: spots_lianas_345
       rect:
         serializedVersion: 2
-        x: 92
-        y: 120
-        width: 12
-        height: 12
+        x: 135
+        y: 113
+        width: 13
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8915,12 +8893,12 @@ TextureImporter:
       name: spots_lianas_346
       rect:
         serializedVersion: 2
-        x: 193
-        y: 124
-        width: 15
-        height: 11
+        x: 141
+        y: 111
+        width: 5
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8937,12 +8915,12 @@ TextureImporter:
       name: spots_lianas_347
       rect:
         serializedVersion: 2
-        x: 216
-        y: 123
-        width: 15
-        height: 11
+        x: 177
+        y: 102
+        width: 14
+        height: 14
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8959,12 +8937,12 @@ TextureImporter:
       name: spots_lianas_348
       rect:
         serializedVersion: 2
-        x: 314
-        y: 122
-        width: 12
+        x: 326
+        y: 109
+        width: 10
         height: 10
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -8981,12 +8959,12 @@ TextureImporter:
       name: spots_lianas_349
       rect:
         serializedVersion: 2
-        x: 319
-        y: 118
-        width: 6
-        height: 6
+        x: 33
+        y: 89
+        width: 21
+        height: 20
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9003,12 +8981,12 @@ TextureImporter:
       name: spots_lianas_350
       rect:
         serializedVersion: 2
-        x: 94
+        x: 139
         y: 101
-        width: 23
-        height: 19
+        width: 13
+        height: 11
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9025,12 +9003,12 @@ TextureImporter:
       name: spots_lianas_351
       rect:
         serializedVersion: 2
-        x: 134
-        y: 112
-        width: 15
-        height: 9
+        x: 143
+        y: 100
+        width: 5
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9047,12 +9025,12 @@ TextureImporter:
       name: spots_lianas_352
       rect:
         serializedVersion: 2
-        x: 138
-        y: 100
-        width: 15
+        x: 170
+        y: 97
+        width: 13
         height: 13
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9069,12 +9047,12 @@ TextureImporter:
       name: spots_lianas_353
       rect:
         serializedVersion: 2
-        x: 140
-        y: 110
-        width: 7
-        height: 6
+        x: 201
+        y: 89
+        width: 11
+        height: 13
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9091,12 +9069,12 @@ TextureImporter:
       name: spots_lianas_354
       rect:
         serializedVersion: 2
-        x: 176
-        y: 101
-        width: 16
-        height: 16
+        x: 284
+        y: 90
+        width: 15
+        height: 20
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9113,12 +9091,12 @@ TextureImporter:
       name: spots_lianas_355
       rect:
         serializedVersion: 2
-        x: 325
-        y: 108
-        width: 11
-        height: 12
+        x: 10
+        y: 90
+        width: 13
+        height: 10
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9135,12 +9113,12 @@ TextureImporter:
       name: spots_lianas_356
       rect:
         serializedVersion: 2
-        x: 9
+        x: 76
         y: 89
-        width: 15
-        height: 12
+        width: 10
+        height: 10
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9157,12 +9135,12 @@ TextureImporter:
       name: spots_lianas_357
       rect:
         serializedVersion: 2
-        x: 32
-        y: 88
-        width: 23
-        height: 22
+        x: 193
+        y: 90
+        width: 4
+        height: 8
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9179,12 +9157,12 @@ TextureImporter:
       name: spots_lianas_358
       rect:
         serializedVersion: 2
-        x: 75
-        y: 88
-        width: 12
-        height: 12
+        x: 198
+        y: 91
+        width: 4
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9201,12 +9179,12 @@ TextureImporter:
       name: spots_lianas_359
       rect:
         serializedVersion: 2
-        x: 142
-        y: 99
-        width: 7
-        height: 6
+        x: 209
+        y: 93
+        width: 4
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9223,12 +9201,12 @@ TextureImporter:
       name: spots_lianas_360
       rect:
         serializedVersion: 2
-        x: 169
-        y: 96
-        width: 15
-        height: 15
+        x: 251
+        y: 89
+        width: 13
+        height: 9
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9245,12 +9223,12 @@ TextureImporter:
       name: spots_lianas_361
       rect:
         serializedVersion: 2
-        x: 192
-        y: 89
+        x: 295
+        y: 94
         width: 6
-        height: 10
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9267,12 +9245,12 @@ TextureImporter:
       name: spots_lianas_362
       rect:
         serializedVersion: 2
-        x: 197
-        y: 90
-        width: 6
-        height: 7
+        x: 69
+        y: 73
+        width: 13
+        height: 14
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9289,12 +9267,12 @@ TextureImporter:
       name: spots_lianas_363
       rect:
         serializedVersion: 2
-        x: 200
-        y: 88
+        x: 274
+        y: 124
         width: 13
-        height: 15
+        height: 11
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9311,12 +9289,12 @@ TextureImporter:
       name: spots_lianas_364
       rect:
         serializedVersion: 2
-        x: 208
-        y: 92
-        width: 6
-        height: 7
+        x: 273
+        y: 159
+        width: 13
+        height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9333,12 +9311,12 @@ TextureImporter:
       name: spots_lianas_365
       rect:
         serializedVersion: 2
-        x: 250
-        y: 88
-        width: 15
-        height: 11
+        x: 105
+        y: 62
+        width: 35
+        height: 24
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9355,12 +9333,12 @@ TextureImporter:
       name: spots_lianas_366
       rect:
         serializedVersion: 2
-        x: 283
-        y: 89
-        width: 17
+        x: 151
+        y: 60
+        width: 23
         height: 22
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9377,12 +9355,12 @@ TextureImporter:
       name: spots_lianas_367
       rect:
         serializedVersion: 2
-        x: 294
-        y: 93
-        width: 8
-        height: 8
+        x: 205
+        y: 77
+        width: 13
+        height: 9
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9399,12 +9377,12 @@ TextureImporter:
       name: spots_lianas_368
       rect:
         serializedVersion: 2
-        x: 68
-        y: 72
-        width: 15
-        height: 16
+        x: 239
+        y: 77
+        width: 4
+        height: 8
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9421,12 +9399,12 @@ TextureImporter:
       name: spots_lianas_369
       rect:
         serializedVersion: 2
-        x: 106
-        y: 70
-        width: 6
-        height: 10
+        x: 244
+        y: 79
+        width: 4
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9443,12 +9421,12 @@ TextureImporter:
       name: spots_lianas_370
       rect:
         serializedVersion: 2
-        x: 111
-        y: 71
-        width: 6
-        height: 7
+        x: 247
+        y: 73
+        width: 11
+        height: 13
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9465,12 +9443,12 @@ TextureImporter:
       name: spots_lianas_371
       rect:
         serializedVersion: 2
-        x: 114
-        y: 69
-        width: 13
-        height: 15
+        x: 255
+        y: 77
+        width: 4
+        height: 5
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9484,59 +9462,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spots_lianas_372
-      rect:
-        serializedVersion: 2
-        x: 122
-        y: 65
-        width: 19
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9caa43239c693c250800000000000000
-      internalID: 5963776122443573961
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: spots_lianas_373
-      rect:
-        serializedVersion: 2
-        x: 163
-        y: 71
-        width: 12
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: dbff2f35d4e881360800000000000000
-      internalID: 7140613671967981501
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: spots_lianas_374
       rect:
         serializedVersion: 2
-        x: 204
-        y: 76
-        width: 15
-        height: 11
+        x: 5
+        y: 59
+        width: 21
+        height: 12
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9553,12 +9487,12 @@ TextureImporter:
       name: spots_lianas_375
       rect:
         serializedVersion: 2
-        x: 238
-        y: 76
-        width: 6
-        height: 10
+        x: 37
+        y: 51
+        width: 18
+        height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9572,59 +9506,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spots_lianas_376
-      rect:
-        serializedVersion: 2
-        x: 243
-        y: 78
-        width: 6
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 389ef2579d9c94080800000000000000
-      internalID: -9202602427743737469
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: spots_lianas_377
-      rect:
-        serializedVersion: 2
-        x: 246
-        y: 72
-        width: 13
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4f9d3b875d6802110800000000000000
-      internalID: 1234134549310724596
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: spots_lianas_378
       rect:
         serializedVersion: 2
-        x: 254
-        y: 76
-        width: 6
-        height: 7
+        x: 245
+        y: 9
+        width: 10
+        height: 11
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9641,12 +9531,12 @@ TextureImporter:
       name: spots_lianas_379
       rect:
         serializedVersion: 2
-        x: 4
-        y: 58
-        width: 23
-        height: 14
+        x: 301
+        y: 52
+        width: 26
+        height: 17
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9663,12 +9553,12 @@ TextureImporter:
       name: spots_lianas_380
       rect:
         serializedVersion: 2
-        x: 36
-        y: 50
-        width: 20
+        x: 204
+        y: 37
+        width: 21
         height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9685,12 +9575,12 @@ TextureImporter:
       name: spots_lianas_381
       rect:
         serializedVersion: 2
-        x: 105
-        y: 61
-        width: 8
-        height: 8
+        x: 238
+        y: 39
+        width: 15
+        height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9704,37 +9594,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spots_lianas_382
-      rect:
-        serializedVersion: 2
-        x: 152
-        y: 59
-        width: 12
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ee3d3d51c2388d420800000000000000
-      internalID: 2655016205702910958
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: spots_lianas_383
       rect:
         serializedVersion: 2
-        x: 157
-        y: 67
-        width: 6
-        height: 6
+        x: 259
+        y: 42
+        width: 19
+        height: 19
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9751,12 +9619,12 @@ TextureImporter:
       name: spots_lianas_384
       rect:
         serializedVersion: 2
-        x: 307
-        y: 56
-        width: 21
-        height: 14
+        x: 178
+        y: 35
+        width: 13
+        height: 11
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9770,59 +9638,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spots_lianas_385
-      rect:
-        serializedVersion: 2
-        x: 214
-        y: 43
-        width: 11
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b441d46cb0a8ef670800000000000000
-      internalID: 8574442523736216651
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: spots_lianas_386
-      rect:
-        serializedVersion: 2
-        x: 237
-        y: 40
-        width: 17
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f87e512fa004d2aa0800000000000000
-      internalID: -6184216297554450545
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: spots_lianas_387
       rect:
         serializedVersion: 2
-        x: 258
-        y: 53
-        width: 12
-        height: 8
+        x: 7
+        y: 28
+        width: 21
+        height: 13
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9836,59 +9660,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spots_lianas_388
-      rect:
-        serializedVersion: 2
-        x: 259
-        y: 48
-        width: 7
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 64c23828603d545f0800000000000000
-      internalID: -772979736111272890
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: spots_lianas_389
-      rect:
-        serializedVersion: 2
-        x: 265
-        y: 42
-        width: 13
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: eb02b2d4deb6c3b70800000000000000
-      internalID: 8880091232213868734
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: spots_lianas_390
       rect:
         serializedVersion: 2
-        x: 300
-        y: 51
-        width: 12
-        height: 13
+        x: 42
+        y: 16
+        width: 23
+        height: 29
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9905,12 +9685,12 @@ TextureImporter:
       name: spots_lianas_391
       rect:
         serializedVersion: 2
-        x: 6
-        y: 29
-        width: 11
-        height: 9
+        x: 123
+        y: 5
+        width: 21
+        height: 14
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9927,12 +9707,12 @@ TextureImporter:
       name: spots_lianas_392
       rect:
         serializedVersion: 2
-        x: 14
-        y: 28
-        width: 13
-        height: 14
+        x: 314
+        y: 26
+        width: 10
+        height: 10
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9946,37 +9726,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spots_lianas_393
-      rect:
-        serializedVersion: 2
-        x: 22
-        y: 32
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a208ee3aa2e11ece0800000000000000
-      internalID: -1377786842510884822
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: spots_lianas_394
       rect:
         serializedVersion: 2
-        x: 41
-        y: 27
-        width: 12
-        height: 9
+        x: 92
+        y: 4
+        width: 21
+        height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -9993,12 +9751,12 @@ TextureImporter:
       name: spots_lianas_395
       rect:
         serializedVersion: 2
-        x: 45
-        y: 34
-        width: 18
-        height: 12
+        x: 150
+        y: 7
+        width: 13
+        height: 9
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10015,12 +9773,12 @@ TextureImporter:
       name: spots_lianas_396
       rect:
         serializedVersion: 2
-        x: 45
-        y: 15
-        width: 20
-        height: 15
+        x: 282
+        y: 10
+        width: 21
+        height: 19
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10037,12 +9795,12 @@ TextureImporter:
       name: spots_lianas_397
       rect:
         serializedVersion: 2
-        x: 91
-        y: 28
-        width: 128
-        height: 23
+        x: 288
+        y: 23
+        width: 4
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10059,12 +9817,12 @@ TextureImporter:
       name: spots_lianas_398
       rect:
         serializedVersion: 2
-        x: 281
-        y: 9
-        width: 23
-        height: 21
+        x: 91
+        y: 28
+        width: 10
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10081,12 +9839,12 @@ TextureImporter:
       name: spots_lianas_399
       rect:
         serializedVersion: 2
-        x: 287
-        y: 22
-        width: 6
-        height: 6
+        x: 116
+        y: 29
+        width: 9
+        height: 7
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10103,12 +9861,12 @@ TextureImporter:
       name: spots_lianas_400
       rect:
         serializedVersion: 2
-        x: 313
-        y: 25
-        width: 12
-        height: 12
+        x: 139
+        y: 29
+        width: 7
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -10121,11 +9879,55 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: spots_lianas_401
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 27
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8281350a689d97043a2b468c3c92c67c
+      internalID: -1467958830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spots_lianas_402
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 5
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a70846bde40c7d4aaee9393d91ee47e
+      internalID: -459625031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 0e1fc7b286dd41f48ad0f9f3351ed747
     internalID: 0
     vertices: []
     indices: 
@@ -10133,7 +9935,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":16.0,"y":16.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       spots_lianas_0: -5628672178038069715
       spots_lianas_1: -3561406577302999068
@@ -10472,6 +10276,8 @@ TextureImporter:
       spots_lianas_4: -6747146020752343299
       spots_lianas_40: 8372793943768422002
       spots_lianas_400: 5147515289977848738
+      spots_lianas_401: -1467958830
+      spots_lianas_402: -459625031
       spots_lianas_41: -4567916148594023806
       spots_lianas_42: 7806660253944658839
       spots_lianas_43: -7084645787738215046

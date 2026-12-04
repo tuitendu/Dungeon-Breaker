@@ -23,6 +23,7 @@ GameObject:
   - component: {fileID: 5765366924488606922}
   - component: {fileID: -7307596087900808409}
   - component: {fileID: 6560003286968293563}
+  - component: {fileID: 5057527099220934532}
   m_Layer: 3
   m_Name: Player
   m_TagString: Player
@@ -91,7 +92,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 833178571
-  m_SortingLayer: 6
+  m_SortingLayer: 5
   m_SortingOrder: 50
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3919867996941566953, guid: d9cb59f5d5471cd4995a1c31241ae458, type: 3}
@@ -208,6 +209,7 @@ MonoBehaviour:
   speed: 0
   critRate: 0
   range: 0
+  statusEffectVulnerability: 0
   IsShielded: 0
 --- !u!114 &4641111817684174846
 MonoBehaviour:
@@ -239,6 +241,7 @@ MonoBehaviour:
   skill2Fill: {fileID: 0}
   skill3Fill: {fileID: 0}
   skill4Fill: {fileID: 0}
+  skill1FireDelay: 0.2
 --- !u!114 &6574166262629063884
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -259,6 +262,11 @@ MonoBehaviour:
   skill2Cooldown: 8
   skill3Cooldown: 10
   skill4Cooldown: 15
+  basicCooldownTransformed: 0.5
+  skill1CooldownTransformed: 3
+  skill2CooldownTransformed: 12
+  skill3CooldownTransformed: 15
+  skill4CooldownTransformed: 20
   range: 1.5
   spinningSwordPrefab: {fileID: 6945167439484741599, guid: b57098f62a6173946af164a2f727d0ea, type: 3}
   spinDuration: 4
@@ -266,6 +274,14 @@ MonoBehaviour:
   buffDuration: 5
   atkBuffMultiplier: 1.5
   defBuffMultiplier: 1.5
+  goldenCrescentPrefab: {fileID: 5541117070507870681, guid: 5856799d5d4a56d4e84ac6de82457410, type: 3}
+  goldenWaveSpeed: 12
+  holyBuffDuration: 8
+  holyBuffAuraPrefab: {fileID: 6664453008562869688, guid: e21e0c9a75661b34f8f65bfd98f4dd8a, type: 3}
+  holyGiantSwordPrefab: {fileID: 7901636622537722786, guid: 64c34dcae13fe63489a4fba7b73ff09f, type: 3}
+  holyExplosionRadius: 4
+  holyDamageMultiplier: 5
+  holyStunDuration: 2
 --- !u!114 &4204435098898176638
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -315,7 +331,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b0ccfef6d068c0f4bb8c6cf416c6893f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InventoryManager
-  inventorySize: 20
+  inventorySize: 12
   maxStackSize: 99
   slots: []
 --- !u!95 &5765366924488606922
@@ -358,6 +374,11 @@ MonoBehaviour:
   skill2Clip: {fileID: 8300000, guid: 7189dc962520a9f4a9ec6f1d1aca8cda, type: 3}
   skill3Clip: {fileID: 8300000, guid: b8a94a3fda6ca1a49bc099211669a7d4, type: 3}
   skill4Clip: {fileID: 0}
+  basicAttackTransformedClip: {fileID: 0}
+  skill1TransformedClip: {fileID: 8300000, guid: be2002174fbf54f4ead33de64b6eb49b, type: 3}
+  skill2TransformedClip: {fileID: 0}
+  skill3TransformedClip: {fileID: 8300000, guid: 41b2857595564f6489506fa96afdee8d, type: 3}
+  skill4TransformedClip: {fileID: 0}
   takeDamageClip: {fileID: 8300000, guid: c5e80e3b80e0ea54c8f127e3f5eda0f5, type: 3}
   deathClip: {fileID: 8300000, guid: 3a576274d55390141a614d390cec7eae, type: 3}
   healClip: {fileID: 8300000, guid: 1162a95fd1ebaf046b6102c5f8b29da2, type: 3}
@@ -460,3 +481,15 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &5057527099220934532
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7306894246845659974}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1308af653507adf4895896e21abbefb7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerStatusManager

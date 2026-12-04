@@ -56,21 +56,29 @@ public class ItemDatabase : ScriptableObject
     {
         if (_lookupById == null) BuildLookup();
         if (string.IsNullOrEmpty(id)) return null;
-        _lookupById.TryGetValue(id, out ItemData result);
-        return result;
+
+        if (_lookupById.TryGetValue(id, out ItemData result) && result != null) return result;
+
+        // Fallback: Tìm trong lookupByName hoặc dùng asset name
+        if (_lookupByName != null && _lookupByName.TryGetValue(id, out result) && result != null) return result;
+
+        // Dynamic fallback: Load từ thư mục Resources
+        ItemData[] allItems = Resources.LoadAll<ItemData>("");
+        foreach (var item in allItems)
+        {
+            if (item != null && (item.id == id || item.itemName == id || item.name == id))
+            {
+                _lookupById[id] = item;
+                return item;
+            }
+        }
+
+        return null;
     }
 
     /// <summary>Tìm item theo itemName (backward compat). Nếu không thấy, thử dùng id.</summary>
     public ItemData GetItemByName(string name)
     {
-        if (_lookupByName == null) BuildLookup();
-        if (string.IsNullOrEmpty(name)) return null;
-
-        if (_lookupByName.TryGetValue(name, out ItemData result)) return result;
-
-        // Fallback: thử tìm bằng id
-        if (_lookupById == null) BuildLookup();
-        _lookupById.TryGetValue(name, out result);
-        return result;
+        return GetItemById(name);
     }
 }

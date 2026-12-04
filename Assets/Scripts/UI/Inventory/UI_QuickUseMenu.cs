@@ -83,7 +83,8 @@ public class UI_QuickUseMenu : MonoBehaviour
             // Tạo UI slot
             if (itemSlotPrefab != null && itemsContainer != null)
             {
-                GameObject slotObj = Instantiate(itemSlotPrefab, itemsContainer);
+                GameObject slotObj = Instantiate(itemSlotPrefab);
+                slotObj.transform.SetParent(itemsContainer, false);
                 
                 // Setup display
                 var slotUI = slotObj.GetComponent<UI_QuickUseMenuSlot>();

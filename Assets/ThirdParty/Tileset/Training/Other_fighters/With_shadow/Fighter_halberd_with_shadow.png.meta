@@ -93,10 +93,10 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -148,12 +148,12 @@ TextureImporter:
       name: Fighter_halberd_with_shadow_0
       rect:
         serializedVersion: 2
-        x: 19
-        y: 353
-        width: 40
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 20
+        y: 354
+        width: 38
+        height: 26
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -170,12 +170,12 @@ TextureImporter:
       name: Fighter_halberd_with_shadow_1
       rect:
         serializedVersion: 2
-        x: 22
-        y: 321
-        width: 40
-        height: 29
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 23
+        y: 322
+        width: 38
+        height: 27
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -192,12 +192,12 @@ TextureImporter:
       name: Fighter_halberd_with_shadow_2
       rect:
         serializedVersion: 2
-        x: 24
-        y: 289
-        width: 40
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 25
+        y: 290
+        width: 38
+        height: 28
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -214,12 +214,12 @@ TextureImporter:
       name: Fighter_halberd_with_shadow_3
       rect:
         serializedVersion: 2
-        x: 14
-        y: 257
-        width: 65
-        height: 29
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 15
+        y: 258
+        width: 63
+        height: 27
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -236,12 +236,12 @@ TextureImporter:
       name: Fighter_halberd_with_shadow_4
       rect:
         serializedVersion: 2
-        x: 3
-        y: 225
-        width: 56
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 4
+        y: 226
+        width: 54
+        height: 26
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -255,59 +255,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Fighter_halberd_with_shadow_5
-      rect:
-        serializedVersion: 2
-        x: 1
-        y: 205
-        width: 9
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0db3f74106f88d470800000000000000
-      internalID: 8419637146192657360
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Fighter_halberd_with_shadow_6
-      rect:
-        serializedVersion: 2
-        x: 10
-        y: 207
-        width: 7
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 44f971968eda0b3b0800000000000000
-      internalID: -5498703931312201916
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: Fighter_halberd_with_shadow_7
       rect:
         serializedVersion: 2
-        x: 15
-        y: 193
-        width: 40
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 2
+        y: 194
+        width: 52
+        height: 26
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -321,59 +277,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Fighter_halberd_with_shadow_8
-      rect:
-        serializedVersion: 2
-        x: 2
-        y: 198
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: dce02db52d8a2bb80800000000000000
-      internalID: -8380450335145980211
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Fighter_halberd_with_shadow_9
-      rect:
-        serializedVersion: 2
-        x: 9
-        y: 195
-        width: 7
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 10a66b669b5a76fa0800000000000000
-      internalID: -5807490978760201727
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: Fighter_halberd_with_shadow_10
       rect:
         serializedVersion: 2
-        x: 0
-        y: 161
-        width: 59
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1
+        y: 162
+        width: 57
+        height: 26
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -390,12 +302,12 @@ TextureImporter:
       name: Fighter_halberd_with_shadow_11
       rect:
         serializedVersion: 2
-        x: 23
-        y: 129
-        width: 40
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 24
+        y: 130
+        width: 38
+        height: 26
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -412,12 +324,12 @@ TextureImporter:
       name: Fighter_halberd_with_shadow_12
       rect:
         serializedVersion: 2
-        x: 24
-        y: 97
-        width: 40
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 25
+        y: 98
+        width: 38
+        height: 26
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -434,12 +346,12 @@ TextureImporter:
       name: Fighter_halberd_with_shadow_13
       rect:
         serializedVersion: 2
-        x: 24
-        y: 65
-        width: 40
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 25
+        y: 66
+        width: 38
+        height: 26
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -456,12 +368,12 @@ TextureImporter:
       name: Fighter_halberd_with_shadow_14
       rect:
         serializedVersion: 2
-        x: 24
-        y: 33
-        width: 40
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 25
+        y: 34
+        width: 38
+        height: 26
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -478,12 +390,12 @@ TextureImporter:
       name: Fighter_halberd_with_shadow_15
       rect:
         serializedVersion: 2
-        x: 24
-        y: 1
-        width: 40
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 25
+        y: 2
+        width: 38
+        height: 26
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -500,7 +412,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 16a3023a3c120914497ec7fa4bcad38c
     internalID: 0
     vertices: []
     indices: 
@@ -508,7 +420,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.18000000715255738},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Fighter_halberd_with_shadow_0: -8067145210147172373
       Fighter_halberd_with_shadow_1: 491319619713687353

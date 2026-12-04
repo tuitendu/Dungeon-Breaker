@@ -1,0 +1,21 @@
+﻿Pet Panel Pixel V1 — Unity import QA
+Expected: 17 PNG | Single / Point / PPU16 / Uncompressed / No MipMaps / Clamp
+Border L/B/R/T in source pixels.
+PASS Pet_Portrait_Frame_160x160.png | size=160x160 | Border=0/0/0/0
+PASS Pet_Empty_Portrait_160x160.png | size=160x160 | Border=0/0/0/0
+PASS Pet_List_Slot_Normal_64x64.png | size=64x64 | Border=0/0/0/0
+PASS Pet_List_Slot_Selected_64x64.png | size=64x64 | Border=0/0/0/0
+PASS Pet_List_Slot_Locked_64x64.png | size=64x64 | Border=0/0/0/0
+PASS Companion_Active_32x32.png | size=32x32 | Border=0/0/0/0
+PASS Companion_Inactive_32x32.png | size=32x32 | Border=0/0/0/0
+PASS Icon_Pet_Level_32x32.png | size=32x32 | Border=0/0/0/0
+PASS Icon_Pet_Skill_32x32.png | size=32x32 | Border=0/0/0/0
+PASS Icon_Stat_Bonus_32x32.png | size=32x32 | Border=0/0/0/0
+PASS Rarity_Common_Frame_64x64.png | size=64x64 | Border=0/0/0/0
+PASS Rarity_Rare_Frame_64x64.png | size=64x64 | Border=0/0/0/0
+PASS Rarity_Epic_Frame_64x64.png | size=64x64 | Border=0/0/0/0
+PASS Rarity_Legendary_Frame_64x64.png | size=64x64 | Border=0/0/0/0
+PASS Switch_Pet_Normal_160x48.png | size=160x48 | Border=42/12/16/12
+PASS Switch_Pet_Pressed_160x48.png | size=160x48 | Border=42/12/16/12
+PASS Pet_Stat_Bonus_Panel_192x160.png | size=192x160 | Border=16/16/16/16
+SUMMARY: 17 PASS / 0 FAIL (17 expected)

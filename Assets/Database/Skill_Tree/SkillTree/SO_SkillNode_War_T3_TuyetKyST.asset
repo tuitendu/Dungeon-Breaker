@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67bb69559334c4c44ace75a02f9ec931, type: 3}
+  m_Name: SO_SkillNode_War_T3_TuyetKyST
+  m_EditorClassIdentifier: Assembly-CSharp::RPG.SkillTree.SkillTreeNodeData
+  nodeId: war_t3_tuyetkyst
+  nodeName: "TUY\u1ec6T K\u1ef8 S\u00c1T TH\u01af\u01a0NG"
+  description: "T\u0103ng 6% t\u1ed5ng t\u1ea5n c\u00f4ng v\u1eadt l\u00fd (ATK) cho m\u1ed7i c\u1ea5p n\u00e2ng."
+  icon: {fileID: 0}
+  branch: 0
+  tier: 3
+  maxLevel: 3
+  baseCostGold: 1200
+  isPassive: 0
+  passiveCostGold: 5000
+  prerequisites:
+  - {fileID: 11400000, guid: 187caa7f2cf076f4eb4ec251d841ca49, type: 2}
+  - {fileID: 11400000, guid: d459be17be4e48d4ba5476ef6af868d8, type: 2}
+  flatHp: 0
+  flatMp: 0
+  flatAtk: 0
+  flatMatk: 0
+  flatDef: 0
+  flatMdef: 0
+  flatGold: 0
+  flatExp: 0
+  percentHp: 0
+  percentMp: 0
+  percentAtk: 0.06
+  percentMatk: 0
+  percentDef: 0
+  percentMdef: 0
+  percentGold: 0
+  percentExp: 0
+  critRate: 0
+  critDamage: 0
+  knockbackChance: 0
+  hpRegen: 0
+  commonDropRate: 0
+  rareDropRate: 0
+  doubleGoldChance: 0
+  damageReduction: 0
+  lowHpDefBonus: 0
+  petBonusEffect: 0
+  incubatorTimeReduction: 0

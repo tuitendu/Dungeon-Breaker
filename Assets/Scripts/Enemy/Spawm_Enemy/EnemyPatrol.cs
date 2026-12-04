@@ -54,11 +54,22 @@ public class EnemyPatrol : MonoBehaviour
     private AIDestinationSetter  destinationSetter;
     private EnemyAttackController attackCtrl;
     private EnemyStats           enemyStats;
+    private Seeker               seeker;
 
     // Cache Player: tim 1 lan roi luu lai cho nhe
     private Transform playerTransform;
     private float playerColliderRadius = 0.2f;  // cache bán kính collider player
     private float selfColliderRadius   = 0.15f; // cache bán kính collider enemy
+
+    // =========================================================
+    //  PARTIAL PATH FALLBACK
+    // =========================================================
+    [Header("Partial Path Fallback")]
+    [Tooltip("Thoi gian (giay) giua moi lan request path moi khi Chase.\n" +
+             "Nho = phan ung nhanh hon nhung ton CPU hon. De 0.4-0.6 la hop ly.")]
+    public float repathInterval = 0.5f;
+
+    private bool    _isPartialPath  = false; // true khi A* chi tim duoc partial path
 
     // =========================================================
     //  KHOI TAO
@@ -69,6 +80,7 @@ public class EnemyPatrol : MonoBehaviour
         destinationSetter = GetComponent<AIDestinationSetter>();
         attackCtrl        = GetComponent<EnemyAttackController>();
         enemyStats        = GetComponent<EnemyStats>();
+        seeker            = GetComponent<Seeker>();
 
         // Tim Player 1 lan duy nhat (nen Player dung tag "Player")
         GameObject playerObj = GameObject.FindGameObjectWithTag("Player");
@@ -129,9 +141,6 @@ public class EnemyPatrol : MonoBehaviour
 
             // -------------------------------------------------
             case EnemyState.Chase:
-                // Cap nhat dich den lien tuc theo Player
-                destinationSetter.target = playerTransform;
-
                 if (distToPlayer > leashRange || distToHome > leashRange)
                     SetState(EnemyState.Return); // Qua xa -> Quay ve
                 break;
@@ -207,12 +216,12 @@ public class EnemyPatrol : MonoBehaviour
                 aiPath.canMove   = true;
                 aiPath.isStopped = false;
 
-                // endReachedDistance = AttackRange (edge-to-edge) + cả 2 bán kính collider
-                // Vì A* đo center-to-center, nhưng collider ngăn không cho 2 tâm chạm nhau.
-                // Nếu không cộng bán kính, A* nghĩ "chưa tới" và cứ chạy mãi.
+                // endReachedDistance = AttackRange (edge-to-edge) + ca 2 ban kinh collider
                 float attackRange = (enemyStats != null) ? enemyStats.AttackRange : 0.5f;
                 aiPath.endReachedDistance = attackRange + selfColliderRadius + playerColliderRadius;
-                destinationSetter.target  = playerTransform;
+
+                // Đặt target của AIDestinationSetter trực tiếp tới Player để A* tự động dẫn đường
+                destinationSetter.target = playerTransform;
                 break;
 
             case EnemyState.Return:
@@ -224,6 +233,65 @@ public class EnemyPatrol : MonoBehaviour
         }
 
         Debug.Log($"[{name}] Trang thai: {newState}");
+
+        // Khi thoat khoi Chase -> tra lai quyen cho AIDestinationSetter
+        if (newState != EnemyState.Chase)
+        {
+            _isPartialPath = false;
+        }
+    }
+
+    // =========================================================
+    //  PARTIAL PATH FALLBACK: REQUEST VA XU LY PATH
+    // =========================================================
+    /// <summary>
+    /// Gui yeu cau tim duong toi Player bang Seeker.
+    /// Neu A* khong the di toan bo (partial path), enemy van se
+    /// di den diem gan nhat co the de tan cong thay vi dung lai.
+    /// </summary>
+    private void RequestChasePathWithFallback()
+    {
+        if (seeker == null || playerTransform == null) return;
+        if (!seeker.IsDone()) return; // Cho request cu hoan thanh truoc
+
+        // Cho phep ket qua partial path (Aron's A* ho tro san)
+        seeker.startEndModifier.exactEndPoint = StartEndModifier.Exactness.SnapToNode;
+
+        seeker.StartPath(transform.position, playerTransform.position, OnChasePathComplete);
+    }
+
+    /// <summary>
+    /// Callback khi A* hoan thanh tinh toan duong di Chase.
+    /// Xu ly ca truong hop tim duoc day du lan partial path.
+    /// </summary>
+    private void OnChasePathComplete(Path p)
+    {
+        if (p.error)
+        {
+            // A* hoan toan khong tim duoc duong (vi du: enemy bi spawn ngoai graph)
+            // Khong lam gi, giu nguyen vi tri
+            _isPartialPath = false;
+            return;
+        }
+
+        // Kiem tra day la full path hay partial path
+        ABPath abPath = p as ABPath;
+        if (abPath != null)
+        {
+            bool wasPartial = _isPartialPath;
+            _isPartialPath = (abPath.CompleteState == PathCompleteState.Partial);
+
+            if (_isPartialPath && !wasPartial)
+                Debug.Log($"[{name}] Partial path: Player bi chan -> di den diem gan nhat");
+            else if (!_isPartialPath && wasPartial)
+                Debug.Log($"[{name}] Full path phuc hoi: Duoi Player binh thuong");
+        }
+
+        // Nạp path này vào AIPath nếu đã tính toán hoàn tất
+        if (p.IsDone() && p.PipelineState == PathState.Returned)
+        {
+            aiPath.SetPath(p);
+        }
     }
 
     // =========================================================

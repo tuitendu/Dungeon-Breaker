@@ -16,16 +16,36 @@ public class TopDownAnimator : MonoBehaviour
     private bool wasMoving = false;
 
     private EnemyStats enemyStats;
+    private bool _hasIsAttacking; // cache: Animator có parameter IsAttacking không
 
     private void Awake()
     {
         aiPath      = GetComponent<AIPath>();
         anim        = GetComponent<Animator>();
         enemyStats  = GetComponent<EnemyStats>();
+
+        // Kiểm tra 1 lần xem Animator có parameter 'IsAttacking' không
+        _hasIsAttacking = false;
+        if (anim != null)
+        {
+            foreach (var p in anim.parameters)
+            {
+                if (p.type == AnimatorControllerParameterType.Bool && p.name == "IsAttacking")
+                {
+                    _hasIsAttacking = true;
+                    break;
+                }
+            }
+        }
     }
 
     // Nguong de chuyen huong: truc nay phai > truc kia it nhat [threshold]%
+    // Keep serialized threshold compatible with existing enemy prefabs.
+    // Direction selection currently uses a fixed 0.1f dead-zone;
+    // changing it would require animation gameplay regression tests.
+#pragma warning disable CS0414
     [SerializeField] private float directionThreshold = 0.3f;
+#pragma warning restore CS0414
 
     private void Update()
     {
@@ -34,12 +54,12 @@ public class TopDownAnimator : MonoBehaviour
         if (!aiPath.enabled) return;  // aiPath bị tắt khi chết
 
         Vector2 velocity = aiPath.velocity;
-        bool isMovingNow = velocity.sqrMagnitude > 0.1f;
+        bool isMovingNow = aiPath.canMove && !aiPath.isStopped && velocity.sqrMagnitude > 0.1f;
 
         if (isMovingNow)
         {
             // Neu dang trong trang thai tan cong -> bo qua, de EnemyAttackController xu ly
-            if (anim.GetBool("IsAttacking")) return;
+            if (_hasIsAttacking && anim.GetBool("IsAttacking")) return;
 
             idleTimer = 0f;
             wasMoving = true;

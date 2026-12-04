@@ -14,6 +14,18 @@ public class PlayerMove : MonoBehaviour
 
     public Vector2 MoveInput => movement;
 
+    // ── Speed Multiplier (dùng cho debuff làm chậm, buff tốc độ…) ──────────
+    private float _speedMultiplier = 1f;
+
+    /// <summary>
+    /// Đặt hệ số nhân tốc độ. 1f = bình thường, 0.4f = chậm 60%.
+    /// Gọi SetSpeedMultiplier(1f) để khôi phục tốc độ gốc.
+    /// </summary>
+    public void SetSpeedMultiplier(float multiplier)
+    {
+        _speedMultiplier = Mathf.Clamp(multiplier, 0.05f, 2f);
+    }
+
     private void Awake()
     {
         rb     = GetComponent<Rigidbody2D>();
@@ -56,7 +68,7 @@ public class PlayerMove : MonoBehaviour
         if (stats != null && stats.IsDead) return;
 
         rb.MovePosition(
-            rb.position + movement * stats.speed * Time.fixedDeltaTime
+            rb.position + movement * stats.speed * _speedMultiplier * Time.fixedDeltaTime
         );
     }
 

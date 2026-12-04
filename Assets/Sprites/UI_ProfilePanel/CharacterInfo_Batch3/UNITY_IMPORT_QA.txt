@@ -1,0 +1,7 @@
+﻿Dungeon Breaker | Character Info Batch 3 | Unity import QA
+Expected: 3 native RGBA PNG, Point, PPU16, Single, No Compression, No MipMaps
+Border order L/B/R/T
+PASS Button_Plus_32x32.png | border L/B/R/T=0/0/0/0 | dimensions=32x32
+PASS Button_Confirm_160x48.png | border L/B/R/T=40/12/16/12 | dimensions=160x48
+PASS Button_Reset_160x48.png | border L/B/R/T=40/12/16/12 | dimensions=160x48
+SUMMARY: 3 PASS / 0 FAIL (3 expected)

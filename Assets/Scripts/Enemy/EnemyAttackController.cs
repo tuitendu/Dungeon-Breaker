@@ -32,6 +32,7 @@ public class EnemyAttackController : MonoBehaviour
     private bool inAttackRange;
     private Vector3 homePosition;
     public bool isLeashed = false;
+    private bool _hasIsAttacking; // cache: Animator có parameter IsAttacking không
 
     void Start()
     {
@@ -41,6 +42,20 @@ public class EnemyAttackController : MonoBehaviour
         enemyCol = GetComponent<Collider2D>();
 
         homePosition = transform.position;
+
+        // Kiểm tra 1 lần xem Animator có parameter 'IsAttacking' không
+        _hasIsAttacking = false;
+        if (anim != null)
+        {
+            foreach (var p in anim.parameters)
+            {
+                if (p.type == UnityEngine.AnimatorControllerParameterType.Bool && p.name == "IsAttacking")
+                {
+                    _hasIsAttacking = true;
+                    break;
+                }
+            }
+        }
 
         if (targetPlayer == null)
         {
@@ -98,7 +113,7 @@ public class EnemyAttackController : MonoBehaviour
         // isStopped = true buộc velocity = 0 NGAY LẬP TỨC
         // (canMove = false chỉ ngăn di chuyển mới, nhưng velocity cũ vẫn còn vài frame)
         aiPath.isStopped = inAttackRange;
-        anim.SetBool("IsAttacking", inAttackRange);
+        if (_hasIsAttacking) anim.SetBool("IsAttacking", inAttackRange);
 
         if (inAttackRange)
         {

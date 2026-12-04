@@ -8,6 +8,7 @@ public class Item_Roi : MonoBehaviour
     public float stopDelay = 0.5f; // Thời gian để tự động dừng physics
 
     private bool canPickup;
+    private bool isPickedUp;
     private Rigidbody2D rb;
 
     private void Start()
@@ -64,43 +65,70 @@ public class Item_Roi : MonoBehaviour
         Debug.Log("[Item_Roi] Physics stopped!");
     }
 
+    /// <summary>
+    /// Mô tả: Xử lý khi Player chạm vào item rơi trên đất để nhặt vào túi đồ.
+    /// Tham số:
+    ///   - other: Collider2D đi vào vùng trigger của item.
+    /// Trả về: Không.
+    /// Lỗi: Log lỗi nếu thiếu ItemData hoặc InventoryManager chưa khởi tạo.
+    /// Tác dụng phụ: Thêm item vào InventoryManager, khóa pickup chống nhặt trùng và hủy GameObject khi nhặt thành công.
+    /// </summary>
     private void OnTriggerEnter2D(Collider2D other)
     {
+        if (isPickedUp)
+        {
+            return;
+        }
+
         Debug.Log($"[Item_Roi] TRIGGER! Name: {other.name}, Tag: '{other.tag}', canPickup: {canPickup}");
-        
+
         if (!canPickup)
         {
             Debug.LogWarning("[Item_Roi] Cannot pickup - still in delay");
             return;
         }
-        
+
         if (!other.CompareTag("Player"))
         {
             Debug.LogWarning($"[Item_Roi] Not Player! Tag is: '{other.tag}'");
             return;
         }
 
-        Debug.Log("[Item_Roi] Player detected! Attempting pickup...");
-
-        // Add item to inventory
-        if (InventoryManager.Instance != null)
+        if (item == null)
         {
-            Debug.Log($"[Item_Roi] Adding {amount}x {item.itemName}...");
-            bool success = InventoryManager.Instance.AddItem(item, amount);
+            Debug.LogError("[Item_Roi] ItemData is NULL! Cannot pickup.");
+            return;
+        }
 
-            if (success)
+        if (InventoryManager.Instance == null)
+        {
+            Debug.LogError("[Item_Roi] InventoryManager.Instance is NULL!");
+            return;
+        }
+
+        Debug.Log("[Item_Roi] Player detected! Attempting pickup...");
+        Debug.Log($"[Item_Roi] Adding {amount}x {item.itemName}...");
+
+        // Khóa trước khi AddItem để chặn re-trigger cùng frame hoặc nhân bản nếu xảy ra ngoại lệ
+        isPickedUp = true;
+        bool success = InventoryManager.Instance.AddItem(item, amount);
+
+        if (success)
+        {
+            Collider2D triggerCollider = GetComponent<Collider2D>();
+            if (triggerCollider != null)
             {
-                Debug.Log($"[Item_Roi] SUCCESS! Picked up {amount}x {item.itemName}");
-                Destroy(gameObject);
+                triggerCollider.enabled = false;
             }
-            else
-            {
-                Debug.LogWarning($"[Item_Roi] FAILED! Inventory full!");
-            }
+
+            Debug.Log($"[Item_Roi] SUCCESS! Picked up {amount}x {item.itemName}");
+            Destroy(gameObject);
         }
         else
         {
-            Debug.LogError("[Item_Roi] InventoryManager.Instance is NULL!");
+            // Mở khóa lại nếu túi đầy để người chơi có thể nhặt sau khi dọn ô trống
+            isPickedUp = false;
+            Debug.LogWarning($"[Item_Roi] FAILED! Inventory full!");
         }
     }
 }

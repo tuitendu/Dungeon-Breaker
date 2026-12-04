@@ -20,6 +20,15 @@ public class BloodDrainZoneEffect : MonoBehaviour
     private readonly Dictionary<Collider2D, float> hitTimers = new();
 
     // ─── Damage khi player đứng trong trigger ────────────────────────────────
+    void OnTriggerEnter2D(Collider2D other)
+    {
+        if (!other.CompareTag("Player")) return;
+
+        PlayerStatusManager.Instance?.ApplyEffect(
+            StatusEffectType.BloodDrain,
+            StatusEffect.PERMANENT_DURATION);
+    }
+
     void OnTriggerStay2D(Collider2D other)
     {
         if (!other.CompareTag("Player")) return;
@@ -42,6 +51,10 @@ public class BloodDrainZoneEffect : MonoBehaviour
     {
         // Xóa timer khi player rời khỏi vùng
         hitTimers.Remove(other);
+
+        if (!other.CompareTag("Player")) return;
+
+        PlayerStatusManager.Instance?.RemoveEffect(StatusEffectType.BloodDrain);
     }
 
     // ─── Tạo sprite placeholder màu đỏ hình tròn (dùng khi chưa có asset) ──

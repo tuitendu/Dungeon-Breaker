@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a1acc81d6b6dc447acf6cc13abd31b5, type: 3}
+  m_Name: Map1_Lizaradman
+  m_EditorClassIdentifier: Assembly-CSharp::QuestData
+  questID: Quest_Map_kill_Liza
+  minMapID: 1
+  maxMapID: 2
+  unlocksMapID: 0
+  showOnQuestBoard: 1
+  questName: "Ti\xEAu di\u1EC7t Lizardman"
+  description: "Lizardman \u0111ang g\xE2y h\u1EA1i, h\xE3y ti\xEAu di\u1EC7t!"
+  questIcon: {fileID: -7501397537129375703, guid: 31e67db3fff14ab438b62f44fb33fdfd, type: 3}
+  questType: 1
+  resetAfterHours: 0.3
+  goalType: 0
+  targetID: Lizardman
+  requiredAmount: 2
+  goldReward: 1000
+  expReward: 1000
+  itemRewards:
+  - item: {fileID: 11400000, guid: 98ff886067360374594d331150d45365, type: 2}
+    quantity: 1
+  sortOrder: 0
+  category: Side

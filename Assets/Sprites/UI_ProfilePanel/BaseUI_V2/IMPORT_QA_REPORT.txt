@@ -1,0 +1,26 @@
+﻿Dungeon Breaker | ProfilePanel BaseUI V2 | Import validation
+Folder: Assets/Sprites/UI_ProfilePanel/BaseUI_V2/
+Expected: 19 RGBA PNG, Point, PPU 16, Sprite Single, Uncompressed, No MipMaps.
+Borders: Left / Bottom / Right / Top (pixels)
+
+PASS Tab_Normal.png | border 16/12/16/12 | importer: Point, PPU=16, compression=Uncompressed | sprite: 128x48, border=(16, 12, 16, 12)
+PASS Tab_Active.png | border 16/12/16/12 | importer: Point, PPU=16, compression=Uncompressed | sprite: 128x48, border=(16, 12, 16, 12)
+PASS Tab_Hover.png | border 16/12/16/12 | importer: Point, PPU=16, compression=Uncompressed | sprite: 128x48, border=(16, 12, 16, 12)
+PASS Tab_Pressed.png | border 16/12/16/12 | importer: Point, PPU=16, compression=Uncompressed | sprite: 128x48, border=(16, 12, 16, 12)
+PASS Tab_Disabled.png | border 16/12/16/12 | importer: Point, PPU=16, compression=Uncompressed | sprite: 128x48, border=(16, 12, 16, 12)
+PASS Window_9Slice.png | border 16/16/16/16 | importer: Point, PPU=16, compression=Uncompressed | sprite: 96x96, border=(16, 16, 16, 16)
+PASS CardFrame_9Slice.png | border 16/16/16/16 | importer: Point, PPU=16, compression=Uncompressed | sprite: 80x80, border=(16, 16, 16, 16)
+PASS Header_Strip.png | border 16/10/16/12 | importer: Point, PPU=16, compression=Uncompressed | sprite: 192x32, border=(16, 10, 16, 12)
+PASS Corner_TL.png | border 0/0/0/0 | importer: Point, PPU=16, compression=Uncompressed | sprite: 16x16, border=(0, 0, 0, 0)
+PASS Corner_TR.png | border 0/0/0/0 | importer: Point, PPU=16, compression=Uncompressed | sprite: 16x16, border=(0, 0, 0, 0)
+PASS Corner_BL.png | border 0/0/0/0 | importer: Point, PPU=16, compression=Uncompressed | sprite: 16x16, border=(0, 0, 0, 0)
+PASS Corner_BR.png | border 0/0/0/0 | importer: Point, PPU=16, compression=Uncompressed | sprite: 16x16, border=(0, 0, 0, 0)
+PASS Stat_Row.png | border 16/10/16/10 | importer: Point, PPU=16, compression=Uncompressed | sprite: 192x32, border=(16, 10, 16, 10)
+PASS Item_Slot.png | border 12/12/12/12 | importer: Point, PPU=16, compression=Uncompressed | sprite: 64x64, border=(12, 12, 12, 12)
+PASS Selection_Overlay.png | border 0/0/0/0 | importer: Point, PPU=16, compression=Uncompressed | sprite: 64x64, border=(0, 0, 0, 0)
+PASS Button_Primary.png | border 16/12/16/12 | importer: Point, PPU=16, compression=Uncompressed | sprite: 160x48, border=(16, 12, 16, 12)
+PASS Button_Secondary.png | border 16/12/16/12 | importer: Point, PPU=16, compression=Uncompressed | sprite: 160x48, border=(16, 12, 16, 12)
+PASS Button_Plus.png | border 0/0/0/0 | importer: Point, PPU=16, compression=Uncompressed | sprite: 32x32, border=(0, 0, 0, 0)
+PASS Button_Close.png | border 0/0/0/0 | importer: Point, PPU=16, compression=Uncompressed | sprite: 32x32, border=(0, 0, 0, 0)
+
+SUMMARY: 19 PASS / 0 FAIL (19 expected)

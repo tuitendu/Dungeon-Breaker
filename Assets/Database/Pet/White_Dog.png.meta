@@ -1,0 +1,871 @@
+fileFormatVersion: 2
+guid: 20843506d7204f04f9adfe734e6c5367
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3633352463325796807
+    second: White_Dog_0
+  - first:
+      213: 2458349203212776803
+    second: White_Dog_1
+  - first:
+      213: -6619090341326478933
+    second: White_Dog_2
+  - first:
+      213: -2080783921280715868
+    second: White_Dog_3
+  - first:
+      213: -408764212414524400
+    second: White_Dog_4
+  - first:
+      213: -4560630809634707769
+    second: White_Dog_5
+  - first:
+      213: 4203521419373295955
+    second: White_Dog_6
+  - first:
+      213: 1455831073167968707
+    second: White_Dog_7
+  - first:
+      213: -7042930304030529820
+    second: White_Dog_8
+  - first:
+      213: 944804842024977864
+    second: White_Dog_9
+  - first:
+      213: -1910085035635930930
+    second: White_Dog_10
+  - first:
+      213: 5890338631979265207
+    second: White_Dog_11
+  - first:
+      213: -5113182263655969785
+    second: White_Dog_12
+  - first:
+      213: -5131563518981508247
+    second: White_Dog_13
+  - first:
+      213: 2422504913875676846
+    second: White_Dog_14
+  - first:
+      213: -8271774115671930663
+    second: White_Dog_15
+  - first:
+      213: -5895380725811202378
+    second: White_Dog_16
+  - first:
+      213: 7159755703518752283
+    second: White_Dog_17
+  - first:
+      213: 9092663078345336020
+    second: White_Dog_18
+  - first:
+      213: -3467970269712222847
+    second: White_Dog_19
+  - first:
+      213: 1865819678136052318
+    second: White_Dog_20
+  - first:
+      213: 6739292373335955674
+    second: White_Dog_21
+  - first:
+      213: -4683976789102650429
+    second: White_Dog_22
+  - first:
+      213: 2129229658515067679
+    second: White_Dog_23
+  - first:
+      213: -9186560135606708582
+    second: White_Dog_24
+  - first:
+      213: 1145564575510492019
+    second: White_Dog_25
+  - first:
+      213: 4134701459501158962
+    second: White_Dog_26
+  - first:
+      213: 6355110559520648926
+    second: White_Dog_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: White_Dog_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1082
+        width: 154
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c91358a0d24c6230800000000000000
+      internalID: 3633352463325796807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White_Dog_1
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 0
+        width: 1179
+        height: 1192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 365bc5f439fcd1220800000000000000
+      internalID: 2458349203212776803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White_Dog_2
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 1148
+        width: 88
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba1240d67644424a0800000000000000
+      internalID: -6619090341326478933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White_Dog_3
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 1181
+        width: 25
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a3f7bd4c029f13e0800000000000000
+      internalID: -2080783921280715868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White_Dog_4
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 1189
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 014d3225d17c35af0800000000000000
+      internalID: -408764212414524400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White_Dog_5
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 1192
+        width: 39
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c66500217265b0c0800000000000000
+      internalID: -4560630809634707769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White_Dog_6
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 1180
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 359bd7fa578e55a30800000000000000
+      internalID: 4203521419373295955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White_Dog_7
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 1175
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c90721d5a6243410800000000000000
+      internalID: 1455831073167968707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White_Dog_8
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 1189
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e62d6a143c724e90800000000000000
+      internalID: -7042930304030529820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White_Dog_9
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 1195
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c5c7fe7ffe9c1d00800000000000000
+      internalID: 944804842024977864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White_Dog_10
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 1162
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec88128b7c30e75e0800000000000000
+      internalID: -1910085035635930930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White_Dog_11
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 1162
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc62e507cfaeb150800000000000000
+      internalID: 5890338631979265207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White_Dog_12
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 1136
+        width: 43
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c45fe62d35a09b0800000000000000
+      internalID: -5113182263655969785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White_Dog_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 580
+        width: 114
+        height: 370
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 963f0ccea2609c8b0800000000000000
+      internalID: -5131563518981508247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White_Dog_14
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 947
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaea23a52677e9120800000000000000
+      internalID: 2422504913875676846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White_Dog_15
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 931
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d88a1d7441c43d80800000000000000
+      internalID: -8271774115671930663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White_Dog_16
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 626
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b6b65607766f2ea0800000000000000
+      internalID: -5895380725811202378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White_Dog_17
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 429
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1eefcad0ef8c5360800000000000000
+      internalID: 7159755703518752283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White_Dog_18
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 263
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d4651f05e0af2e70800000000000000
+      internalID: 9092663078345336020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White_Dog_19
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 268
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 185ff2ee96b4fdfc0800000000000000
+      internalID: -3467970269712222847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White_Dog_20
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 194
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5aab3a9c19b4e910800000000000000
+      internalID: 1865819678136052318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White_Dog_21
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 194
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad8503e05b6c68d50800000000000000
+      internalID: 6739292373335955674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White_Dog_22
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 134
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cb9c555deb2ffeb0800000000000000
+      internalID: -4683976789102650429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White_Dog_23
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 106
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f135401e71b8c8d10800000000000000
+      internalID: 2129229658515067679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White_Dog_24
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 65
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96d569aa38c28080800000000000000
+      internalID: -9186560135606708582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White_Dog_25
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 18
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 373f29679ecd5ef00800000000000000
+      internalID: 1145564575510492019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White_Dog_26
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 8
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2321bd12219616930800000000000000
+      internalID: 4134701459501158962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: White_Dog_27
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 7
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edeef801263e13850800000000000000
+      internalID: 6355110559520648926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      White_Dog_0: 3633352463325796807
+      White_Dog_1: 2458349203212776803
+      White_Dog_10: -1910085035635930930
+      White_Dog_11: 5890338631979265207
+      White_Dog_12: -5113182263655969785
+      White_Dog_13: -5131563518981508247
+      White_Dog_14: 2422504913875676846
+      White_Dog_15: -8271774115671930663
+      White_Dog_16: -5895380725811202378
+      White_Dog_17: 7159755703518752283
+      White_Dog_18: 9092663078345336020
+      White_Dog_19: -3467970269712222847
+      White_Dog_2: -6619090341326478933
+      White_Dog_20: 1865819678136052318
+      White_Dog_21: 6739292373335955674
+      White_Dog_22: -4683976789102650429
+      White_Dog_23: 2129229658515067679
+      White_Dog_24: -9186560135606708582
+      White_Dog_25: 1145564575510492019
+      White_Dog_26: 4134701459501158962
+      White_Dog_27: 6355110559520648926
+      White_Dog_3: -2080783921280715868
+      White_Dog_4: -408764212414524400
+      White_Dog_5: -4560630809634707769
+      White_Dog_6: 4203521419373295955
+      White_Dog_7: 1455831073167968707
+      White_Dog_8: -7042930304030529820
+      White_Dog_9: 944804842024977864
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

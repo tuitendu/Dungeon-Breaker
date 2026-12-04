@@ -1,0 +1,42 @@
+﻿Dungeon Breaker Skill Tree Batch 1 | Prefab Integration QA
+Only branch icons and node visuals changed. Existing TMP & upgrade logic preserved.
+PASS BranchTab 0 -> Branch_Warrior_32x32
+PASS BranchTab 1 -> Branch_Luck_32x32
+PASS BranchTab 2 -> Branch_Defense_32x32
+PASS BranchTab 3 -> Branch_Mystic_32x32
+PASS Static Node NodeUI_war_t1_cobap frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_war_t1_luyenkiem frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_war_t1_nhanchien frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_war_t2_chimangsau frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_war_t2_luoisacben frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_war_t2_thoibay frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_war_t3_bannangchien frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_war_t3_tuyetkyst frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_luck_t1_conmatloi frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_luck_t1_nhatexp frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_luck_t1_nhatvang frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_luck_t2_hochoinhanh frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_luck_t2_tayvang frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_luck_t2_vanhoi frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_luck_t3_haoquangmayman frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_luck_t3_phuquy frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_luck_t3_thientai frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_def_t1_giapday frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_def_t1_giapphep frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_def_t1_thechat frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_def_t2_daday frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_def_t2_hoiphuc frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_def_t2_ychisat frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_def_t3_battu frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_def_t3_thanhdong frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_mystic_t1_linhhonpet frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_mystic_t1_phepthuat frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_mystic_t1_tritue frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_mystic_t2_dongchaymana frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_mystic_t2_ketnoilinhhon frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_mystic_t2_phepthuatsau frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_mystic_t3_incubatorslot frame=Node_Locked_64x64 button=linked
+PASS Static Node NodeUI_mystic_t3_thanphap frame=Node_Locked_64x64 button=linked
+PASS Assets/Resources/UISkillTreeNode.prefab Node UISkillTreeNode frame=Node_Locked_64x64 button=linked
+PASS Assets/Database/Skill_Tree/UISkillTreeNode.prefab Node UISkillTreeNode frame=Node_Locked_64x64 button=linked
+SUMMARY: 0 ERRORS, 4 branch icons, 33 static nodes, 2 dynamic prefab templates

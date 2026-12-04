@@ -8,6 +8,8 @@ using TMPro;
 /// </summary>
 public class ShopUI : MonoBehaviour
 {
+    public static event System.Action<ItemData, int> OnItemPurchased;
+
     public static ShopUI Instance { get; private set; }
 
     [Header("Shop Panel")]
@@ -106,6 +108,7 @@ public class ShopUI : MonoBehaviour
         // Trừ vàng
         _wallet.RemoveGold(shopItem.price);
         Debug.Log($"[ShopUI] Mua thành công: {shopItem.item.itemName} x{shopItem.amount} (-{shopItem.price} vàng)");
+        OnItemPurchased?.Invoke(shopItem.item, shopItem.amount);
     }
 
     // ==================== Private ====================

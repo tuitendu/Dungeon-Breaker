@@ -9,6 +9,11 @@ public class EquipmentItemData : ItemData
     [Header("Equipment Info")]
     [Tooltip("Vị trí trang bị")]
     public EquipmentSlot equipSlot = EquipmentSlot.Weapon;
+
+    [Header("Set Bonus")]
+    [Tooltip("ID bộ giáp mà item này thuộc về. Để trống nếu không thuộc bộ nào.\n" +
+             "Ví dụ: 'KnightSet', 'ShadowSet'. Các item cùng setID = cùng 1 bộ.")]
+    public string setID = "";
     
     [Header("Stat Bonuses")]
     [Tooltip("Tăng HP tối đa")]

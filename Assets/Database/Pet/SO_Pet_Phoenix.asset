@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 000d5cf5531bbeb4387e031bca340dff, type: 3}
+  m_Name: SO_Pet_Phoenix
+  m_EditorClassIdentifier: Assembly-CSharp::RPG.Pet.PetData
+  petType: 4
+  petName: "Chu T\u01B0\u1EDBc"
+  description: "Chu T\u01B0\u1EDBc buff 30% M\xE1u t\u1ED1i \u0111a (HP), 30% Th\u1EC3
+    l\u1EF1c & N\u0103ng l\u01B0\u1EE3ng (MP), t\u0103ng 30% t\u1EC9 l\u1EC7 d\xEDnh
+    hi\u1EC7u \u1EE9ng t\u1EEB chi\xEAu qu\xE1i."
+  icon: {fileID: 21300000, guid: 23644e8831764136b3be6abf14fc6d2b, type: 3}
+  prefab: {fileID: 3430772911416219364, guid: 40ecee058832d3543bcfbced78fb1b1b, type: 3}
+  hpPercent: 30
+  mpPercent: 30
+  atkPercent: 0
+  defPercent: 0
+  mdefPercent: 0
+  speedPercent: 0
+  critRatePercent: 0
+  statusEffectVulnerabilityPercent: 30

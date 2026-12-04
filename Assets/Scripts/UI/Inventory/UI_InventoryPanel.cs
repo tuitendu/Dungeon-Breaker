@@ -79,11 +79,12 @@ public class UI_InventoryPanel : MonoBehaviour
 
     private void OnEnable()
     {
-        // Subscribe to inventory events
+        // Subscribe to inventory events and refresh UI immediately
         if (InventoryManager.Instance != null)
         {
             InventoryManager.Instance.OnInventoryChanged += RefreshUI;
-            Debug.Log("[UI_InventoryPanel] OnEnable: Subscribed to event");
+            RefreshUI();
+            Debug.Log("[UI_InventoryPanel] OnEnable: Subscribed to event & Refreshed UI");
         }
         else
         {
@@ -115,7 +116,8 @@ public class UI_InventoryPanel : MonoBehaviour
         // Generate new slots
         for (int i = 0; i < inventorySize; i++)
         {
-            GameObject slotObj = Instantiate(slotPrefab, slotContainer);
+            GameObject slotObj = Instantiate(slotPrefab);
+            slotObj.transform.SetParent(slotContainer, false);
             slotObj.name = $"Slot_{i}";
 
             UI_InventorySlot uiSlot = slotObj.GetComponent<UI_InventorySlot>();
@@ -184,17 +186,33 @@ public class UI_InventoryPanel : MonoBehaviour
         {
             RefreshUI();
         }
+
+        // Ẩn bảng thông tin item khi đóng/mở túi đồ để tránh hiển thị thừa
+        if (UI_ItemInfoPanel.Instance != null)
+        {
+            UI_ItemInfoPanel.Instance.Hide();
+        }
     }
 
     public void ShowInventory()
     {
         gameObject.SetActive(true);
         RefreshUI();
+
+        if (UI_ItemInfoPanel.Instance != null)
+        {
+            UI_ItemInfoPanel.Instance.Hide();
+        }
     }
 
     public void HideInventory()
     {
         gameObject.SetActive(false);
+
+        if (UI_ItemInfoPanel.Instance != null)
+        {
+            UI_ItemInfoPanel.Instance.Hide();
+        }
     }
 
     private void OnValidate()

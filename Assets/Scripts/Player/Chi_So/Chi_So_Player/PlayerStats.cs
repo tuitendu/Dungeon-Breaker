@@ -4,6 +4,8 @@ using System.Collections;
 
 public class PlayerStats : MonoBehaviour
 {
+    public static PlayerStats Instance { get; private set; }
+
     public PlayerStatsData baseStats;
 
     public int currentHealth;
@@ -26,6 +28,9 @@ public class PlayerStats : MonoBehaviour
     public float critRate;
     public float range;
 
+    [SerializeField] private float statusEffectVulnerability = 0f;
+    public float StatusEffectVulnerability => statusEffectVulnerability;
+
     // ─── State ──────────────────────────────────────────────────
     private bool isDead = false;
     public bool IsDead => isDead;
@@ -41,6 +46,12 @@ public class PlayerStats : MonoBehaviour
 
     void Awake()
     {
+        if (Instance != null && Instance != this)
+        {
+            // Duplicate Instance
+        }
+        Instance = this;
+
         LoadStats();
         anim = GetComponent<Animator>();
     }
@@ -57,6 +68,9 @@ public class PlayerStats : MonoBehaviour
     public void RecomputeStats()
     {
         if (baseStats == null) return;
+
+        int previousMaxHp = HP;
+        int previousMaxMp = MP;
 
         // 1. Lấy chỉ số gốc
         HP = baseStats.maxHP;
@@ -95,6 +109,56 @@ public class PlayerStats : MonoBehaviour
             }
         }
 
+        // 2.5. Cộng thêm chỉ số phân bổ từ StatPointManager
+        if (StatPointManager.Instance != null)
+        {
+            HP += StatPointManager.Instance.AllocatedHp * StatPointManager.Instance.HpPerPoint;
+            MP += StatPointManager.Instance.AllocatedMp * StatPointManager.Instance.MpPerPoint;
+            ATK += StatPointManager.Instance.AllocatedAtk * StatPointManager.Instance.AtkPerPoint;
+            MATK += StatPointManager.Instance.AllocatedMatk * StatPointManager.Instance.MatkPerPoint;
+            DEF += StatPointManager.Instance.AllocatedDef * StatPointManager.Instance.DefPerPoint;
+            MDEF += StatPointManager.Instance.AllocatedMdef * StatPointManager.Instance.MdefPerPoint;
+            speed += StatPointManager.Instance.AllocatedSpeed * StatPointManager.Instance.SpeedPerPoint;
+            critRate += StatPointManager.Instance.AllocatedCritRate * StatPointManager.Instance.CritRatePerPoint;
+        }
+
+        // 2.6. Cộng thêm chỉ số từ Skill Tree (Flat trước, Percent sau - TRƯỚC khi nhân Pet)
+        if (RPG.SkillTree.SkillTreeManager.Instance != null)
+        {
+            RPG.SkillTree.SkillTreeManager.Instance.ApplyAllBonuses(this);
+        }
+
+        // 3. Nhân phần trăm chỉ số từ Pet đang tích hoạt
+        if (RPG.Pet.PetManager.Instance != null && RPG.Pet.PetManager.Instance.ActivePetData != null)
+        {
+            RPG.Pet.PetData activePet = RPG.Pet.PetManager.Instance.ActivePetData;
+            HP = Mathf.RoundToInt(HP * (1f + activePet.HpPercent / 100f));
+            MP = Mathf.RoundToInt(MP * (1f + activePet.MpPercent / 100f));
+            ATK = Mathf.RoundToInt(ATK * (1f + activePet.AtkPercent / 100f));
+            MATK = Mathf.RoundToInt(MATK * (1f + activePet.AtkPercent / 100f));
+            DEF = Mathf.RoundToInt(DEF * (1f + activePet.DefPercent / 100f));
+            MDEF = Mathf.RoundToInt(MDEF * (1f + activePet.MdefPercent / 100f));
+            speed = speed * (1f + activePet.SpeedPercent / 100f);
+            critRate = critRate * (1f + activePet.CritRatePercent / 100f);
+            statusEffectVulnerability = activePet.StatusEffectVulnerabilityPercent / 100f;
+        }
+        else
+        {
+            statusEffectVulnerability = 0f;
+        }
+
+        // Cập nhật current health/mana khi max tăng
+        if (previousMaxHp > 0)
+        {
+            int hpDelta = HP - previousMaxHp;
+            if (hpDelta > 0) currentHealth += hpDelta;
+        }
+        if (previousMaxMp > 0)
+        {
+            int mpDelta = MP - previousMaxMp;
+            if (mpDelta > 0) currentMana += mpDelta;
+        }
+
         // Đảm bảo HP và MP hiện tại không vượt quá Max mới
         if (currentHealth > HP) currentHealth = HP;
         if (currentMana   > MP) currentMana   = MP;
@@ -119,11 +183,19 @@ public class PlayerStats : MonoBehaviour
         if (currentHealth <= 0) currentHealth = HP;
         if (currentMana   <= 0) currentMana   = MP;
 
-        healthBar.SetMaxHealth(HP);
-        healthBar.SetHealth(currentHealth, true);
+        if (healthBar != null)
+        {
+            healthBar.SetMaxHealth(HP);
+            healthBar.SetHealth(currentHealth, true);
+        }
+        else Debug.LogWarning("[PlayerStats] HealthBar reference missing in the active scene.");
 
-        manaBar.SetMaxMana(MP);
-        manaBar.SetMana(currentMana, true);
+        if (manaBar != null)
+        {
+            manaBar.SetMaxMana(MP);
+            manaBar.SetMana(currentMana, true);
+        }
+        else Debug.LogWarning("[PlayerStats] ManaBar reference missing in the active scene.");
     }
 
     void Update()
@@ -215,8 +287,27 @@ public class PlayerStats : MonoBehaviour
             rb.angularVelocity = 0f;
         }
 
-        // Khoá input (Playermove sẽ check IsDead)
-        if (anim != null) anim.SetBool("IsDead", true);
+        // Khoá input & kích hoạt Animation Chết
+        if (anim != null) 
+        {
+            anim.SetBool("IsMoving", false); // Ép ngắt trạng thái di chuyển ngay
+            anim.SetBool("IsDead", true);
+            
+            // Xóa các Trigger tấn công/bị đánh cũ
+            anim.ResetTrigger("IsHurt");
+            anim.ResetTrigger("IsAttackBase");
+
+            // Thử gửi thêm Trigger "Die" / "Death" phòng trường hợp Animator dùng Trigger
+            foreach (var p in anim.parameters)
+            {
+                if (p.name == "Die") anim.SetTrigger("Die");
+                if (p.name == "Death") anim.SetTrigger("Death");
+            }
+
+            // Fallback ép chuyển State "Die" hoặc "Death" nếu có state tên đó
+            if (anim.HasState(0, Animator.StringToHash("Die"))) anim.Play("Die");
+            else if (anim.HasState(0, Animator.StringToHash("Death"))) anim.Play("Death");
+        }
 
         // Bắt đầu quá trình hồi sinh ngầm
         StartCoroutine(HandleDeathRoutine());
@@ -238,41 +329,55 @@ public class PlayerStats : MonoBehaviour
         if (anim != null) 
         {
             anim.SetBool("IsDead", false);
-            anim.Play("Idle"); // Ép về Idle để tránh bị kẹt animation Die ở frame đầu
+            // Ép về Idel/Idle tương thích với tên State trong Animator Controller
+            if (anim.HasState(0, Animator.StringToHash("Idel"))) anim.Play("Idel");
+            else if (anim.HasState(0, Animator.StringToHash("Idle"))) anim.Play("Idle");
         }
 
         currentHealth = HP;
         currentMana = MP;
         RefreshUI();
 
-        // 4. Lấy toạn độ Respawn Cố Định (từ cấu hình GameSaveManager)
-        if (GameSaveManager.Instance != null)
+        // 4. Hồi sinh tại điểm Spawn an toàn của Scene hiện tại (Chết ở map nào hồi sinh ngay tại map đó)
+        Vector3 spawnPos = Vector3.zero;
+
+        // Ưu tiên 1: Tọa độ Respawn Position được cấu hình trong GameSaveManager của Map này
+        if (GameSaveManager.Instance != null && GameSaveManager.Instance.respawnPosition != Vector2.zero)
         {
-            // Đưa player về điểm Hồi Sinh Setup sẵn
-            transform.position = new Vector3(GameSaveManager.Instance.respawnPosition.x, GameSaveManager.Instance.respawnPosition.y, transform.position.z);
-            GameSaveManager.Instance.currentMapID = GameSaveManager.Instance.respawnMapID;
+            spawnPos = new Vector3(GameSaveManager.Instance.respawnPosition.x, GameSaveManager.Instance.respawnPosition.y, transform.position.z);
         }
+        // Ưu tiên 2: Điểm DefaultSpawnPoint của MapBoundaryManager
+        else if (MapBoundaryManager.Current != null && MapBoundaryManager.Current.DefaultSpawnPoint != null)
+        {
+            spawnPos = MapBoundaryManager.Current.DefaultSpawnPoint.position;
+        }
+        // Ưu tiên 3: Tìm SceneSpawnPoint trong Scene
         else
         {
-            // Fallback (nhỡ mất tham chiếu)
-            transform.position = Vector3.zero;
+            SceneSpawnPoint spawn = FindFirstObjectByType<SceneSpawnPoint>();
+            if (spawn != null)
+            {
+                spawnPos = spawn.transform.position;
+            }
         }
 
-        Debug.Log($"[PlayerStats] Player đã hồi sinh tại Checkpoint {GameSaveManager.Instance?.respawnMapID}!");
+        transform.position = spawnPos;
+        Debug.Log($"[PlayerStats] Player đã hồi sinh tại Map '{UnityEngine.SceneManagement.SceneManager.GetActiveScene().name}' toạ độ: {spawnPos}!");
 
-        // 5. Mẹo xử lý Camera & Giữ nguyên đồ:
-        // Quá trình này sẽ:
-        // - SaveGame(): Lưu LẠI Gold/Item hiện đang có, nhưng với tọa độ SafeArea và HP 100% vừa set.
-        // - LoadGame(): Kích hoạt lại hoàn hảo Cinemachine Confiner và Camera Position cho Map đó.
+        // 5. Lưu lại dữ liệu game và cập nhật Camera Confiner
         if (GameSaveManager.Instance != null)
         {
+            GameSaveManager.Instance.currentMapID = UnityEngine.SceneManagement.SceneManager.GetActiveScene().name;
+            GameSaveManager.Instance.respawnMapID = UnityEngine.SceneManagement.SceneManager.GetActiveScene().name;
             GameSaveManager.Instance.SaveGame();
-            GameSaveManager.Instance.LoadGame();
+            GameSaveManager.Instance.LoadGame(restorePosition: false);
         }
 
-        yield return new WaitForSeconds(0.5f);
+        MapBoundaryManager.Current?.ApplyBoundaryToCamera();
 
-        // 6. Tắt màn đen, chơi tiếp
+        yield return new WaitForSeconds(0.3f);
+
+        // 6. Tắt màn đen, tiếp tục chơi
         if (SceneFadeManager.Instance != null)
         {
             yield return StartCoroutine(SceneFadeManager.Instance.FadeRoutine(0f, 1f));

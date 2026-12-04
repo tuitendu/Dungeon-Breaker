@@ -95,27 +95,33 @@ public class UI_QuickUseButton : MonoBehaviour,
     }
     
     /// <summary>
-    /// Update hiển thị button
+    /// Mô tả: Cập nhật hiển thị icon, số lượng và nền cho nút Quick Use.
+    /// Tham số:
+    ///   - item: Dữ liệu vật phẩm tiêu hao hiện tại (hoặc null nếu không có).
+    ///   - count: Số lượng vật phẩm còn lại trong túi.
+    /// Trả về: Không.
+    /// Tác dụng phụ: Bật/tắt các thành phần UI con (iconImage, countText, background).
     /// </summary>
     public void UpdateDisplay(ConsumableItemData item, int count)
     {
-        if (item != null && count > 0)
+        bool hasValidItem = item != null && count > 0;
+
+        if (iconImage != null)
         {
-            iconImage.sprite = item.icon;
-            iconImage.enabled = true;
-            
-            countText.text = $"x{count}";
-            countText.enabled = true;
-            
-            background.enabled = true;
+            iconImage.sprite = hasValidItem ? item.icon : null;
+            iconImage.enabled = hasValidItem && item.icon != null;
         }
-        else
+
+        if (countText != null)
         {
-            // Không có item → ẩn button
-            iconImage.sprite = null;
-            iconImage.enabled = false;
-            countText.enabled = false;
-            background.enabled = false;
+            if (hasValidItem)
+                countText.text = $"x{count}";
+            countText.enabled = hasValidItem;
+        }
+
+        if (background != null)
+        {
+            background.enabled = hasValidItem;
         }
     }
 }

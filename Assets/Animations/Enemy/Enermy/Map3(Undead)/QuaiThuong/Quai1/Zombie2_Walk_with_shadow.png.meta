@@ -1,0 +1,754 @@
+fileFormatVersion: 2
+guid: a56582aa0627b044fbc4caa3238ebe9f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8660880214337052626
+    second: Zombie2_Walk_with_shadow_0
+  - first:
+      213: 2617844788002345558
+    second: Zombie2_Walk_with_shadow_1
+  - first:
+      213: 3839890709510120889
+    second: Zombie2_Walk_with_shadow_2
+  - first:
+      213: 5273093393623837472
+    second: Zombie2_Walk_with_shadow_3
+  - first:
+      213: -2791569474541580489
+    second: Zombie2_Walk_with_shadow_4
+  - first:
+      213: -2280235015301983157
+    second: Zombie2_Walk_with_shadow_5
+  - first:
+      213: 1365758374881521499
+    second: Zombie2_Walk_with_shadow_6
+  - first:
+      213: -6255659340746773998
+    second: Zombie2_Walk_with_shadow_7
+  - first:
+      213: -8709021297168296414
+    second: Zombie2_Walk_with_shadow_8
+  - first:
+      213: -4021373641507634720
+    second: Zombie2_Walk_with_shadow_9
+  - first:
+      213: -2266374303693245853
+    second: Zombie2_Walk_with_shadow_10
+  - first:
+      213: -4314166374536148986
+    second: Zombie2_Walk_with_shadow_11
+  - first:
+      213: -2503044777883728280
+    second: Zombie2_Walk_with_shadow_12
+  - first:
+      213: 4580490096392467969
+    second: Zombie2_Walk_with_shadow_13
+  - first:
+      213: -4834901979995822775
+    second: Zombie2_Walk_with_shadow_14
+  - first:
+      213: -1090634625388743777
+    second: Zombie2_Walk_with_shadow_15
+  - first:
+      213: -2788896198834559862
+    second: Zombie2_Walk_with_shadow_16
+  - first:
+      213: -8923173945460720703
+    second: Zombie2_Walk_with_shadow_17
+  - first:
+      213: 6989406958134951344
+    second: Zombie2_Walk_with_shadow_18
+  - first:
+      213: 1370485336069739230
+    second: Zombie2_Walk_with_shadow_19
+  - first:
+      213: 5369534850372102547
+    second: Zombie2_Walk_with_shadow_20
+  - first:
+      213: -1960761880178303647
+    second: Zombie2_Walk_with_shadow_21
+  - first:
+      213: 2282092023606298958
+    second: Zombie2_Walk_with_shadow_22
+  - first:
+      213: 2455769973379610244
+    second: Zombie2_Walk_with_shadow_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Zombie2_Walk_with_shadow_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 210
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e202b36155f5ec780800000000000000
+      internalID: -8660880214337052626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie2_Walk_with_shadow_1
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 210
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 652dcf9f6f3745420800000000000000
+      internalID: 2617844788002345558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie2_Walk_with_shadow_2
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 210
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b56ca471480a4530800000000000000
+      internalID: 3839890709510120889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie2_Walk_with_shadow_3
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 210
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02b6862e08acd2940800000000000000
+      internalID: 5273093393623837472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie2_Walk_with_shadow_4
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 210
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73f00207a5a5249d0800000000000000
+      internalID: -2791569474541580489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie2_Walk_with_shadow_5
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 210
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b449484b55afa50e0800000000000000
+      internalID: -2280235015301983157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie2_Walk_with_shadow_6
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 146
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5fe3df710624f210800000000000000
+      internalID: 1365758374881521499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie2_Walk_with_shadow_7
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 146
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a2fe639fe6f29a0800000000000000
+      internalID: -6255659340746773998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie2_Walk_with_shadow_8
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 146
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 226d8f8c547532780800000000000000
+      internalID: -8709021297168296414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie2_Walk_with_shadow_9
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 146
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e181dcaaf53138c0800000000000000
+      internalID: -4021373641507634720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie2_Walk_with_shadow_10
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 146
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3627a4c14983c80e0800000000000000
+      internalID: -2266374303693245853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie2_Walk_with_shadow_11
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 146
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60886df2a800124c0800000000000000
+      internalID: -4314166374536148986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie2_Walk_with_shadow_12
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 82
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86608554906634dd0800000000000000
+      internalID: -2503044777883728280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie2_Walk_with_shadow_13
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 82
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 106faa4697b219f30800000000000000
+      internalID: 4580490096392467969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie2_Walk_with_shadow_14
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 82
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 945248ef34af6ecb0800000000000000
+      internalID: -4834901979995822775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie2_Walk_with_shadow_15
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 82
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9376fd26994dd0f0800000000000000
+      internalID: -1090634625388743777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie2_Walk_with_shadow_16
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 82
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a846701fea9db49d0800000000000000
+      internalID: -2788896198834559862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie2_Walk_with_shadow_17
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 82
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cbfac7d2948a2480800000000000000
+      internalID: -8923173945460720703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie2_Walk_with_shadow_18
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 18
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bdf642d89c5ff060800000000000000
+      internalID: 6989406958134951344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie2_Walk_with_shadow_19
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 18
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed2915ae621f40310800000000000000
+      internalID: 1370485336069739230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie2_Walk_with_shadow_20
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 18
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39962855f7b648a40800000000000000
+      internalID: 5369534850372102547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie2_Walk_with_shadow_21
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 18
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16d58d26579f9c4e0800000000000000
+      internalID: -1960761880178303647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie2_Walk_with_shadow_22
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 18
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e494ecbba9e9baf10800000000000000
+      internalID: 2282092023606298958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie2_Walk_with_shadow_23
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 18
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 486bc5197c5a41220800000000000000
+      internalID: 2455769973379610244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Zombie2_Walk_with_shadow_0: -8660880214337052626
+      Zombie2_Walk_with_shadow_1: 2617844788002345558
+      Zombie2_Walk_with_shadow_10: -2266374303693245853
+      Zombie2_Walk_with_shadow_11: -4314166374536148986
+      Zombie2_Walk_with_shadow_12: -2503044777883728280
+      Zombie2_Walk_with_shadow_13: 4580490096392467969
+      Zombie2_Walk_with_shadow_14: -4834901979995822775
+      Zombie2_Walk_with_shadow_15: -1090634625388743777
+      Zombie2_Walk_with_shadow_16: -2788896198834559862
+      Zombie2_Walk_with_shadow_17: -8923173945460720703
+      Zombie2_Walk_with_shadow_18: 6989406958134951344
+      Zombie2_Walk_with_shadow_19: 1370485336069739230
+      Zombie2_Walk_with_shadow_2: 3839890709510120889
+      Zombie2_Walk_with_shadow_20: 5369534850372102547
+      Zombie2_Walk_with_shadow_21: -1960761880178303647
+      Zombie2_Walk_with_shadow_22: 2282092023606298958
+      Zombie2_Walk_with_shadow_23: 2455769973379610244
+      Zombie2_Walk_with_shadow_3: 5273093393623837472
+      Zombie2_Walk_with_shadow_4: -2791569474541580489
+      Zombie2_Walk_with_shadow_5: -2280235015301983157
+      Zombie2_Walk_with_shadow_6: 1365758374881521499
+      Zombie2_Walk_with_shadow_7: -6255659340746773998
+      Zombie2_Walk_with_shadow_8: -8709021297168296414
+      Zombie2_Walk_with_shadow_9: -4021373641507634720
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
